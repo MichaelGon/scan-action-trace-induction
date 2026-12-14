@@ -1,0 +1,53 @@
+INFO:root:Added example rules: 8.
+INFO:root:Partition 0 step 0 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 8}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 1 step 0 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 16}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 2 step 0 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 24}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 3 step 0 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 32}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 4 step 0 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 40}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 5 step 0 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 48}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 6 step 0 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 56}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 7 step 0 {'num_rules_to_add': 3, 'num_rules_to_remove': 3, 'num_rules': 64}
+INFO:root:Partition 7 step 1 {'num_rules_to_add': 8, 'num_rules_to_remove': 11, 'num_rules': 61}
+INFO:root:Partition 7 step 2 {'num_rules_to_add': 22, 'num_rules_to_remove': 37, 'num_rules': 46}
+INFO:root:Partition 7 step 3 {'num_rules_to_add': 9, 'num_rules_to_remove': 28, 'num_rules': 27}
+INFO:root:Partition 7 step 4 {'num_rules_to_add': 3, 'num_rules_to_remove': 14, 'num_rules': 16}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 8 step 0 {'num_rules_to_add': 3, 'num_rules_to_remove': 10, 'num_rules': 17}
+INFO:root:Partition 8 step 1 {'num_rules_to_add': 2, 'num_rules_to_remove': 2, 'num_rules': 17}
+INFO:root:Partition 8 step 2 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 17}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 9 step 0 {'num_rules_to_add': 2, 'num_rules_to_remove': 8, 'num_rules': 19}
+INFO:root:Partition 9 step 1 {'num_rules_to_add': 2, 'num_rules_to_remove': 2, 'num_rules': 19}
+INFO:root:Partition 9 step 2 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 19}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 10 step 0 {'num_rules_to_add': 2, 'num_rules_to_remove': 8, 'num_rules': 21}
+INFO:root:Partition 10 step 1 {'num_rules_to_add': 2, 'num_rules_to_remove': 2, 'num_rules': 21}
+INFO:root:Partition 10 step 2 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 21}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 11 step 0 {'num_rules_to_add': 1, 'num_rules_to_remove': 10, 'num_rules': 20}
+INFO:root:Partition 11 step 1 {'num_rules_to_add': 1, 'num_rules_to_remove': 1, 'num_rules': 20}
+INFO:root:Partition 11 step 2 {'num_rules_to_add': 0, 'num_rules_to_remove': 1, 'num_rules': 19}
+INFO:root:Partition 11 step 3 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 19}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 12 step 0 {'num_rules_to_add': 0, 'num_rules_to_remove': 8, 'num_rules': 19}
+INFO:root:Partition 12 step 1 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 19}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 13 step 0 {'num_rules_to_add': 0, 'num_rules_to_remove': 8, 'num_rules': 19}
+INFO:root:Partition 13 step 1 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 19}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 14 step 0 {'num_rules_to_add': 2, 'num_rules_to_remove': 9, 'num_rules': 20}
+INFO:root:Partition 14 step 1 {'num_rules_to_add': 0, 'num_rules_to_remove': 1, 'num_rules': 19}
+INFO:root:Partition 14 step 2 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 19}
+INFO:root:Added example rules: 8.
+INFO:root:Partition 15 step 0 {'num_rules_to_add': 2, 'num_rules_to_remove': 8, 'num_rules': 21}
+INFO:root:Partition 15 step 1 {'num_rules_to_add': 1, 'num_rules_to_remove': 1, 'num_rules': 21}
+INFO:root:Partition 15 step 2 {'num_rules_to_add': 1, 'num_rules_to_remove': 1, 'num_rules': 21}
+INFO:root:Partition 15 step 3 {'num_rules_to_add': 1, 'num_rules_to_remove': 1, 'num_rules': 21}
+INFO:root:Partition 15 step 4 {'num_rules_to_add': 0, 'num_rules_to_remove': 0, 'num_rules': 21}

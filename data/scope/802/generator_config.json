@@ -1,0 +1,32 @@
+{
+  "seed": 802,
+  "association": "right",
+  "primitives": {
+    "w661": "A459",
+    "w259": "A784",
+    "w663": "A868",
+    "w454": "A924"
+  },
+  "prefixes": {
+    "w426": 5,
+    "w950": 3
+  },
+  "suffixes": {
+    "w418": 2,
+    "w289": 4
+  },
+  "reverse": {
+    "w989": false,
+    "w778": true
+  },
+  "training_depths": [
+    1,
+    2,
+    3
+  ],
+  "test_depths": [
+    4,
+    5,
+    6
+  ]
+}

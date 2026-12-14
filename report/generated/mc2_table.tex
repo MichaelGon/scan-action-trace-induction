@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+System & MCD1 & MCD2 & MCD3\\
+\midrule
+DeepSeek-2.5 & 76.6 & 88.4 & 57.5\\
+Qwen-plus & 78.2 & 94.9 & 59.4\\
+GPT-4o & 82.4 & 90.8 & 67.1\\
+Trace, 64 uniform pairs & 100.0 & 100.0 & 100.0\\
+\bottomrule
+\end{tabular}
+\caption{Exact match (\%) on the 1,000 released MC\textsuperscript{2} queries per split. LLM results use complete MC\textsuperscript{2} at minimum coverage (\citealp[Table 3]{xu2025}). Trace means are over ten uniform draws.}
+\label{tab:mc2}
+\end{table}

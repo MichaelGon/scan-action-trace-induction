@@ -1,0 +1,100 @@
+REVISION='81f9869d0b94dc8496e5b4f303e870fed395bf5e' seed=41 HASH_SEED='0' CONFIG=InductionConfig(sample_size=500, max_iterations=10000, min_delta=0, terminal_codelength=32, non_terminal_codelength=1, parse_sample=10, allow_repeated_target_nts=True, seed_exact_match=True, balance_parens=True) memoize=True
+Added 128 seed rules for examples.
+Seed rules after adding exact match rules for sampled examples: 128.
+Updating rule 1 of 128.
+Updating rule 11 of 128.
+Updating rule 21 of 128.
+Updating rule 31 of 128.
+Updating rule 41 of 128.
+Updating rule 51 of 128.
+Updating rule 61 of 128.
+Updating rule 71 of 128.
+Updating rule 81 of 128.
+Updating rule 91 of 128.
+Updating rule 101 of 128.
+Updating rule 111 of 128.
+Updating rule 121 of 128.
+Updates complete.
+Iteration 0.
+Candidate rules:
+NT_1 twice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (478.0)
+NT_1 right twice ### I_TURN_RIGHT I_WALK I_TURN_RIGHT NT_1 (254.0)
+Targets encoding delta for NT_1 twice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK: -0.0
+Adding rule: NT_1 twice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Removing rule: turn opposite left twice and walk opposite right twice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 9.
+Updates complete.
+Iteration 1.
+Candidate rules:
+NT_1 right twice ### I_TURN_RIGHT I_WALK I_TURN_RIGHT NT_1 (254.0)
+run and walk opposite right ### I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+run left thrice and walk opposite right ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+walk opposite right twice after run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+Targets encoding delta for NT_1 right twice ### I_TURN_RIGHT I_WALK I_TURN_RIGHT NT_1: -0.0
+Adding rule: NT_1 right twice ### I_TURN_RIGHT I_WALK I_TURN_RIGHT NT_1
+Removing rule: turn left twice after walk right twice ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_LEFT I_TURN_LEFT
+Number of current_rules: 128
+Updating rule 1 of 11.
+Updating rule 11 of 11.
+Updates complete.
+Iteration 2.
+Candidate rules:
+look opposite right twice after walk ### I_WALK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK (160.0)
+run around right after walk ### I_WALK I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (160.0)
+run and walk opposite right ### I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+run left thrice and walk opposite right ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+walk opposite right twice after run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+Targets encoding delta for look opposite right twice after walk ### I_WALK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK: -0.0
+Adding rule: look opposite right twice after walk ### I_WALK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+Removing rule: look opposite right twice after walk right twice ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+Number of current_rules: 128
+Updating rule 1 of 1.
+Updates complete.
+Iteration 3.
+Candidate rules:
+run around right after walk ### I_WALK I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (160.0)
+run and walk opposite right ### I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+run left thrice and walk opposite right ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+walk opposite right twice after run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+Targets encoding delta for run around right after walk ### I_WALK I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN: -0.0
+Adding rule: run around right after walk ### I_WALK I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN
+Removing rule: run around right after walk right twice ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN
+Number of current_rules: 128
+Updating rule 1 of 1.
+Updates complete.
+Iteration 4.
+Candidate rules:
+run and walk opposite right ### I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+run left thrice and walk opposite right ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+walk opposite right twice after run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+Targets encoding delta for run and walk opposite right ### I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK: -0.0
+Adding rule: run and walk opposite right ### I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Removing rule: run and walk opposite right twice ### I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 1.
+Updates complete.
+Iteration 5.
+Candidate rules:
+run left thrice and walk opposite right ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+walk opposite right twice after run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+Targets encoding delta for run left thrice and walk opposite right ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK: -0.0
+Adding rule: run left thrice and walk opposite right ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Removing rule: run left thrice and walk opposite right twice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 1.
+Updates complete.
+Iteration 6.
+Candidate rules:
+walk opposite right twice after run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+Targets encoding delta for walk opposite right twice after run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK: -0.0
+Adding rule: walk opposite right twice after run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Removing rule: walk opposite right twice after run opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 1.
+Updates complete.
+Iteration 7.
+Candidate rules:
+Breaking as no candidate exceeds minimum threshold.
+Induced 128 rules from sample of 128 examples.
+Checking 0 remaining examples.

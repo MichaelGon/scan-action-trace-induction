@@ -1,0 +1,23 @@
+{
+  "rows": 7706,
+  "labeled": 7706,
+  "correct": 111,
+  "accuracy": 0.01440436023877498,
+  "loss": null,
+  "truncated": 212,
+  "seed": 42,
+  "best_epoch": 9,
+  "parameters": 170058,
+  "minutes": 0.14622232499999985,
+  "threads": 2,
+  "max_actions": 64,
+  "eval_batch_size": 128,
+  "checkpoint": {
+    "path": "results/transformer/jump/seed-42/train/checkpoint.pt",
+    "sha256": "1af0b9b8dc5d598a512409c3dceb7af0d71c7432119d188b1f89e078247de6d3"
+  },
+  "test_input": {
+    "path": "data/scan/add_prim_split/tasks_test_addprim_jump.txt",
+    "sha256": "8147ae2651422c701162e174d9d66158daa57858a26b30317ac61797118ac7a5"
+  }
+}

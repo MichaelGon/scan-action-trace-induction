@@ -1,0 +1,243 @@
+\documentclass[a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{1.2em}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.84}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\newcommand{\code}[1]{\texttt{#1}}
+\input{generated/numbers}
+\title{Learning Action Traces\\for Compositional Generalization in SCAN}
+\author{Mikhail Goncharov\\NLP Course, Autumn 2026}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+An instruction such as \code{jump around right twice} has an action plan that can be written as a sequence of positions in the input. I learn these traces from command--action pairs by grounding action words and recovering subprograms inside longer commands. The induced transducer matches all \ScoredRows{} test rows on eleven official SCAN splits. Inferring clause order from position masks gives 100\% on all three MCD tests with 64 uniformly sampled pairs per split in ten draws. On the first five draws I reinduce two published grammars from exactly the same pairs. Trace accuracy exceeds the NQG derivability bound in 14 of 15 cases and the CSL bound in all 15. A trained pointer model isolates the difficulty of decoding without a trace. Eight synthetic languages test the extrapolation of learned scope to longer chains. \CodeLocation
+\end{abstract}
+
+\section{Introduction}
+If \code{walk twice} is in training and \code{jump twice} is held out, knowing the action for \code{jump} should be enough to follow the second instruction. Sequence likelihood offers no guarantee that a model will make this substitution. SCAN separates this problem from vocabulary size and real-world ambiguity by using short commands with executable targets \citep{lake2018}. The add-primitive and length splits test different failures. In the first, the primitive is available by itself. In the second, the output requires more actions than any training target.
+
+I represent the output as an action trace, a list of positions of source words. The trace for \code{walk left twice} is \((2,1,2,1)\). It can be applied to \code{run right twice} once the two replacement words are grounded. Reusing the trace is only part of the task. MCD1 and MCD3 illustrate a harder case in which a useful short trace has no standalone training example. The method recovers these traces by taking apart longer aligned examples.
+
+The experiments ask three questions. Can paired data identify these programs with the authors' grammar held out? How many labelled rows are needed once the training commands can be viewed without their targets? Can a neural model learn the alignment as well as action labels, or does the induced program account for most of the transfer? A second induction method and controlled removals of trace composition and projection distinguish the effect of the representation from simply memorizing short commands.
+
+\subsection{Team}
+Individual submission by Mikhail Goncharov.
+
+\section{Related Work}
+\citet{lake2018} show that recurrent sequence models can fit the random SCAN split while generalizing poorly to new combinations of an isolated primitive. \citet{loula2018} hold out templates such as \code{around right}, which require reusing familiar direction and manner words together. \citet{keysers2020} define maximum compound divergence (MCD). The three selected splits keep primitive distributions relatively close and shift the distribution of their compositions.
+
+LANE learns a hierarchical decomposition and composition policy by reinforcement learning. It reaches 100\% exact match on each SCAN MCD split \citep[Table 2]{liu2020}. The present method has a narrower program space. Output events copy the action of an input position and local traces can be reordered or repeated. This restriction makes it possible to recover a missing subprogram algebraically and measure which supervision recovered it.
+
+NQG induces quasi-synchronous rules and learns to score their derivations. Without the T5 fallback it covers the reported SCAN MCD test and attains 100\% exact match \citep[Tables 2 and 5]{shaw2021}. CSL learns latent states for synchronous derivations and samples new pairs. CSL matches 100\% on MCD, while T5 trained with its augmented pairs obtains 99.4\% \citep[Tables 1 and 7]{qiu2022}. Both induce grammars from paired data. The trace constraints in this project specialize the rule space to commands whose actions can be anchored to individual words.
+
+\citet{nye2020} meta-train on synthetic rule systems, then search for a program that satisfies the selected SCAN examples. Their test-time search starts from 100 supports, upweights short examples and resamples if a program cannot be found within the timeout. The trace model fits each split directly from its command--action pairs. CPG reaches 100\% on its Add Jump and Length evaluations with 14 labelled pairs selected to cover types in the supplied grammar \citep[Figure 5]{klinger2024}. The released CPG Add Jump test has 7,702 rows. The official file in this project has 7,706.
+
+\citet{lake2023} meta-train on episodes whose lexical meanings change and give the model ten study examples drawn from the corresponding training corpus at prediction time. \citet{han2024} train on trajectories drawn from the full training corpus and condition each query on a freshly drawn support sequence. Their from-scratch Meta-ICL with label shuffling reports 71.2\%, 74.8\%, and 38.7\% on MCD1--3 \citep[Table 1]{han2024}. That variant works best with training trajectories of length 25, 25 and 50, with the held-out query receiving 24, 24 and 49 supports. Here the label budget counts distinct examples for the entire fit.
+
+\citet{jiang2021} train two additional output streams to represent progress through compounds. Their best runs attain 100\% on each MCD test. They report reduced-label results on MCD1 and MCD2 development data at 418 pairs. The pointer learner here obtains alignment targets from a program induced from the same paired rows. \citet{xu2025} select demonstrations separately for each query by matching its primitive components at different depths of a constituency parse. They release 1,000 MCD test indices per split. \citet{soulos2024} test a different problem, applying learned operations to an entirely unseen primitive. Their zero-shot SCAN variant uses a shared input and output vocabulary, making it possible to copy an unseen lexical item through a learned structure.
+
+\section{Model Description}
+\subsection{Grounding emitting words}
+Let \(x=(x_1,\ldots,x_m)\) and \(y=(y_1,\ldots,y_n)\). An action trace \(a=(a_1,\ldots,a_n)\) points into \(x\). Its execution is \(y_j=\ell(x_{a_j})\), where \(\ell\) is the map from emitting words to actions. Neither map nor trace is annotated in the input data.
+
+For each word type \(w\), I intersect the action sets of all its training occurrences:
+\[
+  C(w)=\bigcap_{i:w\in x^{(i)}} \{y^{(i)}_j\}_j.
+\]
+A singleton set makes the word a candidate emitter. Co-occurrence can still be misleading. For example, if all training uses of a manner word turn left, that word can share the same singleton as the direction word. For a given action, I find a minimum set of candidate words that hits every training command containing that action and at least one such candidate. Only words in every minimum cover are retained. The fact that left turns also occur without the manner word can therefore remove the spurious emitter. With few or ambiguous examples the model can leave a word ungrounded.
+
+\subsection{From alignment templates to programs}
+Replace every emitting word in a training command by a slot, keeping every other word literally. For each output event, record the positions in the input that could have emitted its action. Intersect these position sets across training examples of the same shape. An alignment that was ambiguous for two occurrences of the same primitive can become determinate when those primitives are replaced by different words in another command. The implementation uses bit masks for these sets. An empty set or a disagreement on trace length invalidates the template.
+
+For a word that separates two identifiable phrases, I compare concatenation of the two predicted action sequences in both orders against the training target. The chosen order must match all eligible observations, with at least three matches and more matches than its reverse. If removing a boundary word leaves a known template, I test whether the original action sequence repeats the shorter phrase's actions. In the full model the same count above one must explain at least three observations. The operation families and contiguous spans are supplied assumptions. The word classes, production templates and word-to-action dictionary are learned from the paired strings.
+
+When few training commands stand alone, scoring both orders from complete templates can fail. The masked infix extension tries a word that occurs once in a command and has never appeared at a command boundary. For one order to be feasible, the action sequence must have a cut with a nonempty prefix alignable to the first side and a nonempty suffix alignable to the second. The last prefix position allowed by its masks and the first suffix position allowed by its masks delimit all such cuts. The reverse order swaps the two sides. With at least three examples that force the same order and no eligible example that contradicts it, the rule can be used to project clause templates. This test uses the paired targets and the lexical anchors even when both clause templates are absent.
+
+Projection uses the inverse of an accepted composition. If each event in a two-phrase trace belongs entirely to one side and the events occur in the learned order, the two runs of positions give separate phrase templates. For a repetition, partition the parent trace into equally sized blocks and intersect the corresponding alignment sets. This can extract \code{[action] around [direction]} from a training phrase with an extra repetition word even when the unmodified phrase is absent. In the sparse setting I also compare pairs of projected clause templates to recover a missing repetition rule. The neural model sees the original paired sentences with induced positions as auxiliary targets.
+
+At inference a memoized span computation tries a learned binary rule, then a repeat at a boundary, and finally a template. A narrowly defined deletion rule can reuse a template when the training evidence identifies a literal as a silent substitute for an emitter. Trace positions are shifted back to the full input when subphrases are joined. The result can be executed deterministically or passed to the neural transducer. Unresolved slots, a conflicting template or an unsupported shape can leave the result empty. The central generalization assumptions are stable lexical grounding and reusable contiguous programs.
+
+\subsection{Trainable pointer transducer}
+A bidirectional GRU encodes source tokens. A length head predicts log sequence length from mean-pooled states. Each output position supplies a sinusoidal step representation and a fractional position inside the proposed length. The attention query combines these features with the pooled source, and the keys come from projected encoder states. A separate lexical head reads the embedding of a source word so it can emit the same action across contexts. Its predictive distribution is
+\[
+    p_\theta(y_j\mid x,\hat n)=\sum_{i=1}^{m}
+      p_\theta(a_j=i\mid x, j, \hat n)\,p_\theta(y_j\mid x_i).
+\]
+The loss includes marginal action cross-entropy, a smooth L1 loss for log length weighted by 0.5, and cross-entropy for the induced alignment and its lexical label. On each training row I use the induced alignment only if executing it reproduces the observed target. The two auxiliary terms have weight 0.7. The no-alignment run removes both auxiliary losses and keeps the marginal action and length objectives.
+
+With a compiled trace, the neural head chooses the action at each supplied position. The length-only and free modes both take the argmax of the marginal action distribution at each step. Length-only receives the compiler's predicted length. Free rounds the length head's prediction and caps it at 64 actions.
+
+\subsection{Which training commands to label}
+I compare uniform sampling, length-matched sampling and a policy that builds coverage using the training command strings. Let \(F(x)\) be the distinct unigrams, bigrams and trigrams in a command with boundary markers. The coverage policy chooses the next query by maximizing
+\[
+  \frac{1}{|x|}\sum_{f\in F(x)}\frac{1}{\sqrt{\mathrm{df}(f)}(1+c(f))^2},
+\]
+where \(\mathrm{df}(f)\) is its frequency in the unlabelled pool and \(c(f)\) counts chosen commands containing it. The length divisor favors short examples. The length-matched control draws random training commands within each source length to reproduce the coverage selection's length histogram exactly. Both policies use command strings during selection. The fitter receives only the selected pairs. The saved indices specify every run.
+
+\section{Dataset}
+\subsection{SCAN and MCD}
+The first eight splits use the files distributed by the SCAN authors at commit \code{c4b756cbc010} \citep{lake2018,loula2018}. The Google Research \href{https://github.com/google-research/google-research/tree/master/cfq\#scan-mcd-splits}{published MCD indices} address rows of the original \code{tasks.txt} \citep{keysers2020}. The generated split files follow the order of the index lists. The source archive and original text have pinned SHA-256 values in \code{prepare\_data.py}. The original BSD notice accompanies the data. Tokenization splits on whitespace and keeps every target's token order. Train and test have disjoint commands within each of the eleven splits. The same command can occur in different splits.
+
+\input{generated/data_table}
+
+Training duplicates are preserved in both neural models. When holding out validation, all repetitions of a command stay together. The structural learners merge duplicate pairs after checking consistency. MCD uses its official 1,046-row development set per split. For the other neural runs, approximately 10\% of unique training commands form validation, selected with seed 1729. Length is especially diagnostic. Training targets contain at most 22 action tokens and the test extends to 48.
+
+\subsection{A new chain-scope diagnostic}
+I generated eight small languages with anonymous input and output symbols. In each language, a permutation of \((2,3,4,5)\) assigns counts to two prefix and two suffix repeaters. One connector places the left argument first and the other places the right argument first. Four worlds fold to the left and four to the right, alternating by seed. The generator computes reference actions by folding lists of evaluated clauses independently of the trained learner. The random seeds, lexicons, fold directions and all pairs are in \code{data/scope}.
+
+There are 1,420 training and 240 development commands in each language. Training reaches three clauses. Each of the 4-, 5-, and 6-clause test sets contains 600 held-out commands per language. The learner compares the two associations on training chains where they disagree. The fixed-right control uses the same induced rules and always folds from the right. I also fit the direct Transformer for 12 epochs in each language with validation checkpoint selection. The diagnostic isolates scope within automatically generated commands.
+
+\section{Experiments}
+\subsection{Metrics}
+The main metric is exact match of the entire action sequence, including length and order. The denominator is all rows of the published evaluation file, including commands on which the induced model abstains. I count successful decoding separately as coverage. For the neural comparison I also count the number of predictions with the correct length. These diagnostics distinguish a missed endpoint from a wrong action or clause order.
+
+\subsection{Experiment Setup}
+The primary structural fit is repeated separately from the train file of each split. The saved artifact includes the lexicon, template masks and rule support. An additional process placed in a temporary directory with only learner code and the designated train file reproduces the trace predictions. Renaming input and output alphabets and refitting each split tests whether any original spelling is necessary for the result.
+
+The pointer study has three initializations (42, 43 and 44) for each of Simple, Add Jump, Length and MCD1--3. The four Length and MCD ablations use the same three seeds. The encoder has width 96, batch size 128, and uses AdamW with learning rate 0.003, gradient clipping at 1.0, and 40 epochs. Both variants select by free validation exact match and break ties by lower training loss. For completed runs the saved epochs were checked against this rule. The direct Transformer selects by validation exact match and then validation loss. Tests are scored from saved checkpoints.
+
+The runs used Python 3.9.6 and PyTorch 2.8.0 on an ARM64 Mac, with one or two CPU threads per process. The \NeuralRuns{} neural fits took \TrainMinutes{} minutes summed over runs, including validation where used. The NQG and CSL searches took another \GrammarMinutes{} minutes, for \CombinedMinutes{} minutes across these fits. Counting rules for exact ranking took another 2.44 CPU seconds. Some jobs ran concurrently.
+
+\subsection{Baselines and ablations}
+\textbf{Direct Transformer.} An encoder--decoder with 170,058 parameters, two layers per stack, a bidirectional encoder and a causal decoder learns on raw pairs. Width is 64 with four heads and feed-forward width 128. It uses AdamW at 0.002, 100 warmup steps, batch size 128 and greedy decoding with EOS. The six main splits have a nine-epoch run, with extra seeds on MCD2. A 30-epoch control on Simple and MCD2 tests whether additional optimization helps.
+
+\textbf{Induced synchronous grammar.} A second learner abstracts one or two spans in training strings and unifies the allowed output sequences into a common template with copyable slots. It can derive child outputs by reversing concatenation. Its decoder works with continuous spans and can retain observed facts. This control also learns from pairs and supplies a stronger comparator than a sequence model alone.
+
+\textbf{Retrieval and reduced traces.} Word unigram--trigram TF--IDF retrieves a training command's output by cosine similarity. The flat-template ablation shares the lexicon and template book with the full model, with only whole-shape lookup at prediction time. Removing projection retains rule execution and drops extraction of subphrase alignments. The sparse-label experiments use seeds 40--44 for each selection policy. A second set of seeds 60--64 repeats uniform sampling at 64 and 128 pairs after fixing the masked infix induction rule.
+
+\section{Results}
+\subsection{Full-data generalization}
+\input{generated/structural_table}
+The trace transducer and the induced synchronous grammar solve all eight original splits. MCD separates them. On MCD1 and MCD3 the grammar covers roughly half the examples, and the trace model without projection has the same coverage. Projection adds three templates on each split and closes the gap. For instance, on MCD1 the test command \code{jump around left thrice after run left} produces \((7,6)\) followed by twelve copies of \((3,1)\). Without projection a subprogram in the first clause is missing and the decoder abstains. A whole-shape lookup remains strong on Add Jump because the change is lexical. It predicts none of the Length outputs, where previously unseen compositions are required. The renamed-alphabet runs recover every official prediction independently.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Published method & MCD1 & MCD2 & MCD3 & Mean\\
+\midrule
+LANE \citep[Table 2]{liu2020} & 100.0 & 100.0 & 100.0 & 100.0\\
+AuxSeq, best \citep[Table 2]{jiang2021} & 100.0 & 100.0 & 100.0 & 100.0\\
+AuxSeq, mean \citep[Table 2]{jiang2021} & 99.9 & 90.1 & 98.2 & 96.1\\
+NQG \citep[Table 2]{shaw2021} & -- & -- & -- & 100.0\\
+CSL \citep[Table 7]{qiu2022} & -- & -- & -- & 100.0\\
+T5 + CSL-Aug. \citep[Table 7]{qiu2022} & -- & -- & -- & 99.4\\
+Trace induction, this project & 100.0 & 100.0 & 100.0 & 100.0\\
+\bottomrule
+\end{tabular}
+\caption{Exact-match percentages on the official SCAN MCD tests. The dashes indicate sources reporting an aggregate in the cited table. The AuxSeq mean column is computed from its reported split means.}
+\label{tab:published}
+\end{table}
+
+Table~\ref{tab:published} places the full-data result at the published ceiling on the same MCD tests. Table~\ref{tab:original-references} gives split-level references for the original SCAN evaluations. Numbers from methods with additional resources or different evaluations are identified alongside the scores.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrp{8.0cm}}
+\toprule
+Original split & Here & Published test exact match (\%)\\
+\midrule
+Simple & 100.00 & LANE 100 \citep[Table 1]{liu2020}, Synth 100 (sampled) \citep[Table 1]{nye2020}\\
+Add Jump & 100.00 & LANE 100, NQG 100, Synth 100 (sampled) \citep{liu2020,shaw2021,nye2020}\\
+Turn Left & 100.00 & NQG 100, CGPS 99.7 \citep[Table 2]{shaw2021,li2019}\\
+Length & 100.00 & NQG 100, LANE 100, Synth 100 (sampled) \citep{shaw2021,liu2020,nye2020}\\
+Around Right & 100.00 & LANE 100, Synth 100 (sampled) \citep{liu2020,nye2020}\\
+Jump Around Right & 100.00 & CGPS \(100.0\pm0.0\) \citep[Table 3]{li2019}\\
+Opposite Right & 100.00 & MLC 99.94 using training support per query \citep[Table 2]{lake2023}\\
+Primitive Right & 100.00 & CGPS \(99.7\pm0.5\) \citep[Table 3]{li2019}\\
+\bottomrule
+\end{tabular}
+\caption{Published reference numbers on the original SCAN splits. LANE's values are means over five runs in its Table~1. NQG includes a learned derivation scorer. The released Synth evaluator samples 500 queries with replacement per episode. CGPS reports means over runs. MLC's mean error is converted to exact match.}
+\label{tab:original-references}
+\end{table}
+
+\subsection{Cost of labelling}
+\input{generated/label_table}
+With 128 labels chosen by coverage, the sparse trace learner matches every test output. Ties in selection give three distinct sets on MCD1 and five each on MCD2 and MCD3. The selected rows make up 1.53\% of the 8,365-row training pool. Random samples with the same length histogram also solve MCD1 and MCD3 and give four perfect runs on MCD2, where the mean is 84.06\%. For the sparse learner, much of the gain over uniform sampling therefore comes from seeing shorter commands. On the same coverage rows, removing sparse repeat recovery cuts mean test EM to 0.10\%, 1.34\%, and 0.48\%.
+
+Masked infix induction changes which examples are helpful. At 64 uniform pairs, all ten draws per split reach 1,045/1,045. Every draw is distinct. Uniform draws sample the whole training pool. At 64 pairs they average 6.65--7.20 input tokens, compared with 4.12--4.58 for coverage. With this extension, the shorter coverage draws at 64 pairs still leave MCD1 and MCD3 almost entirely unsolved. Longer compound commands can jointly reveal clause order and the subphrases whose standalone examples are missing. Figure~\ref{fig:budget} shows where the uniform curve rises and where 32 pairs remain insufficient on development data.
+
+At 418 uniform labels, the fitter reaches 100\% on the MCD1 and MCD2 development sets in all five runs. The figures in \citet[Table 3]{jiang2021} are 97.80\% and 89.58\% at that budget. This development comparison shares split, label count and metric. The auxiliary targets, sampled indices and model selection procedures differ. The next comparison fixes the labelled rows themselves.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{generated/label_budget.pdf}
+\caption{Development exact match across five draws, with one sample standard deviation clipped to 0--100\%. The solid line changes the inference rule and keeps the uniform draws. The three other curves use the sparse trace learner.}
+\label{fig:budget}
+\end{figure}
+
+\subsection{Published grammar learners on the same pairs}
+I run NQG and CSL grammar induction from the authors' code at commit \code{81f9869d0b94} \citep{shaw2021,qiu2022}. Each case passes the same labelled training pairs to the trace learner and the grammar searches. NQG uses the published cap of 500 induction examples, terminal description length 32 and repeated target slots. CSL sorts and partitions its examples into 16 groups and applies up to five greedy steps within each partition. I use its SCAN induction and parser settings. The grammars are frozen for evaluation.
+
+For each query I check whether the frozen grammar can derive the reference action sequence. Each linked source slot is preserved on the target side, so the authors' parsers can prune by reference substrings without dropping a correct derivation. The derivable fraction bounds exact match for any scorer confined to that grammar, including NQG's BERT ranker and CSL's stand-alone latent derivation model. The published NQG hybrid falls back to T5 only when NQG emits no output. SCAN uses no target-grammar filter, so a complete source parse blocks the fallback. Adding unparsed queries to the derivable count allows a perfect prediction for each fallback case. All bounds use the test labels solely for scoring.
+
+\input{generated/qcfg_table}
+
+With 64 uniform pairs the trace learner exceeds the NQG bound on 14 of 15 split--seed combinations and ties on the remaining MCD2 draw. Mean derivable fractions are 18.83\%, 37.74\% and 0.00\%. A perfect fallback can repair most of this gap under uniform sampling, because the induced QCFG often fails to parse at all. The 418-pair coverage experiment is different. On MCD1 the hybrid bound is 76.61\%, and some failure cases have a valid but incorrect derivation. For example, on seed 42 all 1,045 commands have a derivation while 228 references are unreachable. The trace learner solves all five MCD1 draws. The advantage also survives on MCD3 at 418 coverage pairs. The length-matched control and the 418 uniform check have a 100\% hybrid bound, illustrating the role of sampling policy and budget.
+
+\begin{samepage}
+CSL's grammar bound at 64 uniform pairs is 6.14\%, 17.74\%, and 0.00\%, below the trace result in every draw. At 128 coverage pairs the corresponding bounds are 0.00\%, 92.25\%, and 0.00\%. Matching lengths reduces the gap. On MCD2 at 128 pairs, the length-matched trace variant averages 84.06\% and the CSL bound is 92.73\%. In one draw the trace learner fails to recover a repetition rule. These results concern CSL's grammar-based parser. CSL with synthetic data augmentation gives a separately trained T5 a wider output space.
+\end{samepage}
+
+\input{generated/hybrid_table}
+I tested the NQG hybrid rule with a learned scorer that allows exact decoding at all budgets. For each training pair the scorer first recovers a fewest-rule derivation consistent with its actions. It counts uses of rule (r) globally and in context (c), the two words immediately outside its source span. With (G) the induced grammar and (N) the total number of counted applications, it uses
+\[
+   p_0(r)=\frac{N(r)+1}{N+|G|},\qquad
+   p(r\mid c)=\frac{N(r,c)+4p_0(r)}{N(c)+4}.
+\]
+A derivation is scored by summing integer weights \(\operatorname{round}(10^6\log p(r\mid c))\). The best derivation at each source span can be reused because enclosing rules depend on its span and accept any child output. Best-tree decoding therefore covers every derivation without listing action sequences. I checked the chart against exhaustive enumeration on grammars with repeated and reversed child slots. A 96,826-parameter Transformer with the same width-48 setup as the likelihood-ranking pilot serves as the fallback. It trains from scratch for 100 epochs on the selected rows, with batch size 16 and no test-based checkpoint selection.
+
+At 128 uniform pairs on MCD2 the exact hybrid scores 100\% on two draws and 0.86\% on the third. The third grammar never produces a root parse, so those predictions come from the Transformer alone. At 418 coverage pairs on the same split, learned ranking raises mean accuracy from 6.73\% to 84.31\%. On MCD1 and MCD3 the hybrid remains below the trace learner in all three conditions in Table~\ref{tab:hybrid}. The exact-search experiment reuses six fallback checkpoints from the archived likelihood pilot.
+
+\subsection{Evaluation on the MC2 test subset}
+\input{generated/mc2_table}
+I checked the command strings and expanded action targets against the \href{https://huggingface.co/datasets/xzyxzy/MC2}{release} from \citet{xu2025}. Their selection yields 1,000 queries from each official test. Across the ten uniform draws at 64 pairs, the masked infix learner solves every released query. The strongest minimum-coverage results in the paper are 82.4\%, 94.9\%, and 67.1\% on those queries. The trace model fits one set of 64 paired labels per split. The released MC\textsuperscript{2} prompts draw different demonstrations for different queries, using 1,696, 1,805, and 1,698 distinct training pairs over the full evaluation of each split. The comparison holds the queries fixed while the supervision protocols differ.
+
+I also matched the total labelled set by fitting one trace model on the union of each split's published demonstrations. This gives 1,000/1,000 on each split. Five cross-fitted runs per split omit the demonstration lists attached to the 200 queries being scored. They all give 200/200. Their label selection still uses other test inputs. I also fit one trace model from each individual query's demonstration rows, the most restrictive comparison. It solves 0, 2 and 1 queries on the three splits. The model benefits from learning common rules across examples, while MC\textsuperscript{2} uses a pretrained model with a fresh prompt for each query.
+
+\subsection{An unseen primitive in a shared vocabulary}
+I reconstruct the zero-shot lexical test of \citet[Appendix A.5]{soulos2024} from the original Add Jump files and the authors' preprocessing. Removing all copies of the isolated primitive leaves a pool of 13,203 training pairs. The authors' published validation fraction is one quarter. I draw 3,300 validation pairs with seed 42, leaving 9,903 for fitting. The authors' original zero-shot validation indices are unavailable, so the comparison uses the same held-out queries and a reconstructed training split. The output alphabet is shared with the input. All 7,706 original test commands remain in order.
+
+Every inferred emitting word in this training split maps to itself. For a test command the model can temporarily assign an unseen word its own spelling, provided the trace uses that position as an action. It still has to find a learned trace that accounts for the command. Encoding the predicted actions as a left-aligned uniform-depth tree (LAUD) gives 7,706 exact trees out of 7,706. The published LAUD configuration of sDTM reports 98\% in its best run and \(75\pm22\)\% over five runs. The 99\% row in that paper uses a different, parsed output representation. With shared renaming of both alphabets the copy model still scores 100\%. With distinct alphabets, or with copying turned off, it abstains on every test command. The experiment measures reuse of a copying convention supported by the training vocabulary.
+
+\subsection{Learning to emit and order actions}
+\input{generated/neural_table}
+The aligned pointer model is exact on every run in Table~\ref{tab:neural} when the compiler supplies the full trace. On Length, receiving its length alone yields 0.59\% mean exact match. In free decoding, removing alignment supervision changes mean exact match by less than one percentage point on each split in Table~\ref{tab:alignment}. Three seeds give a descriptive comparison. Aligned training does help the lexical head use a complete trace. For instance, the no-alignment MCD1 run with seed 43 decodes only 273 of 1,045 references even with the trace. On Simple, extending direct Transformer training from 9 to 30 epochs raises test exact match from 52.75\% to 91.44\%. On MCD2 the same extension and seed give 4.31\% and 5.36\%, respectively.
+
+\input{generated/alignment_table}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{generated/validation.pdf}
+\caption{Free exact match on validation for seed 42. The dashed series removes alignment and lexical supervision. A separate checkpoint is saved for each split, seed and variant.}
+\label{fig:curves}
+\end{figure}
+
+\subsection{Scope in the new languages}
+\input{generated/scope_table}
+The learner identifies the fold direction from the three-clause training commands of all eight worlds. Table~\ref{tab:scope} covers 14,400 held-out chains of length four to six. The fixed-right control matches the learned fold in right-associating worlds. In the other worlds it succeeds only when the two orders give the same output. The direct Transformer reaches the 64-action limit without EOS on 4,342 of 14,400 inputs. For example, the second test chain in world 801 has a 14-action target. The baseline outputs the same action for each of its first fourteen steps and continues to the limit.
+
+\subsection{Limitations}
+The anchor criterion assumes that an emitting word consistently contributes an action. Optional actions, homonyms, or composition that changes the identity of an action can break that assumption. Template projection relies on monotone blocks after an allowed order change. Useful evidence is sparse when clauses share many action names. The coverage policy assumes access to the unlabelled official training pool. The synthetic scope experiment offers a binary choice of global association in the same broad family of concatenation and repetition. Wider claims would require evaluation on a dataset with natural variation and denotations that cannot be copied from atomic words.
+
+\section{Conclusion}
+The important distinction is what the fitter can recover from a compound. If it needs a template for each clause before it can infer their order, short commands matter. If it infers order from position masks first, ordinary random draws provide enough paired examples to recover the missing subphrases. On the complete MCD tests the result ties the published accuracy ceiling. The smaller-budget comparisons show which induced rules reach that ceiling with fewer labels. The neural results show how much work is still done by the explicit action trace.
+
+\begingroup
+\small
+\bibliographystyle{apalike}
+\bibliography{references}
+\endgroup
+\end{document}

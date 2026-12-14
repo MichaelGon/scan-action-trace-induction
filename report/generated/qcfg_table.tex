@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrlrrrrr}
+\toprule
+Split & Labels & Policy & Runs & Trace & NQG bound & CSL bound & Hybrid bound\\
+\midrule
+MCD1 & 64 & Uniform & 5 & 100.00 & 18.83 & 6.14 & 100.00\\
+MCD2 & 64 & Uniform & 5 & 100.00 & 37.74 & 17.74 & 99.12\\
+MCD3 & 64 & Uniform & 5 & 100.00 & 0.00 & 0.00 & 100.00\\
+MCD1 & 128 & Uniform & 5 & 100.00 & 20.00 & 15.25 & 100.00\\
+MCD2 & 128 & Uniform & 5 & 100.00 & 60.00 & 58.45 & 99.96\\
+MCD3 & 128 & Uniform & 5 & 100.00 & 40.00 & 40.00 & 100.00\\
+MCD1 & 128 & Same lengths & 5 & 100.00 & 98.85 & 92.86 & 100.00\\
+MCD2 & 128 & Same lengths & 5 & 84.06 & 93.84 & 92.73 & 100.00\\
+MCD3 & 128 & Same lengths & 5 & 100.00 & 97.34 & 90.37 & 100.00\\
+MCD1 & 128 & Text coverage & 5 & 100.00 & 0.00 & 0.00 & 100.00\\
+MCD2 & 128 & Text coverage & 5 & 100.00 & 100.00 & 92.25 & 100.00\\
+MCD3 & 128 & Text coverage & 5 & 100.00 & 0.00 & 0.00 & 99.62\\
+MCD1 & 418 & Text coverage & 5 & 100.00 & 67.16 & -- & 76.61\\
+MCD2 & 418 & Text coverage & 5 & 100.00 & 100.00 & -- & 100.00\\
+MCD3 & 418 & Text coverage & 5 & 100.00 & 0.00 & -- & 99.43\\
+MCD1 & 418 & Uniform & 1 & 100.00 & 100.00 & -- & 100.00\\
+MCD2 & 418 & Uniform & 1 & 100.00 & 100.00 & -- & 100.00\\
+MCD3 & 418 & Uniform & 1 & 100.00 & 100.00 & -- & 100.00\\
+\bottomrule
+\end{tabular}
+\caption{Exact match (\%) under identical labelled rows. Trace uses masked infix induction. Each bound allows perfect ranking. The NQG hybrid also receives a perfect answer where the induced grammar finds no parse. Seed 42 is the single-run control.}
+\label{tab:qcfg}
+\end{table}

@@ -1,0 +1,386 @@
+{
+  "selection_rule": [
+    "maximize free validation exact match",
+    "minimize train loss",
+    "keep the earliest epoch if both tie"
+  ],
+  "historical_runs_verified": 22,
+  "changed_epochs": 0,
+  "identical_artifacts": 132,
+  "runs": {
+    "aligned/jump/seed-42": {
+      "legacy_criterion_epoch": 38,
+      "uniform_criterion_epoch": 38,
+      "saved_epoch": 38,
+      "free_dev_exact_match": 0.9878787878787879,
+      "selected_train_loss": 0.00013321531289483835,
+      "digests": {
+        "metrics.json": "2adabead77712948311cf79cf80ece9e5d5dc759e7d529bb239359df2fe0c5fb",
+        "training.json": "4b3390a8649b017c36fee8d3b58e9afb5b66e3b3debad71fe3e5544f72eb24c0",
+        "predictions.jsonl": "71edfc977603642c0231d3f00102274f08bd99937807f7d26e245ac7c5f0901f",
+        "weights.pt": "b85a810114bbb29d28441736eae301dcd177d1ba14bb0326b6beeac63deda7f8",
+        "evaluate.log": "063fc0362e0df1bc253946064a109361a3bbca09e3f1b65fbcfb671ddc1027ac",
+        "train.log": "1d4312d814526044e6581c2f0ec5c6784397d0bce82af0909e440351f2df8d3a"
+      },
+      "checkpoint_payload_epoch": 38,
+      "saved_score_epoch": 38
+    },
+    "aligned/jump/seed-43": {
+      "legacy_criterion_epoch": 39,
+      "uniform_criterion_epoch": 39,
+      "saved_epoch": 39,
+      "free_dev_exact_match": 0.990909090909091,
+      "selected_train_loss": 0.0001766667281293174,
+      "digests": {
+        "metrics.json": "aeb85dd16adbd8f310a66b079c490ac5df1a916dbe67d56aab18e1ce9d9f36d7",
+        "training.json": "1ea309d971175b8069dda6196d47107a3a9263b9947c038b6c3213e2a35e7897",
+        "predictions.jsonl": "d36c3f9b44f641b075be6ed21c250b4c0b0ad2e0ee8e7007d8ed1058dbb9707c",
+        "weights.pt": "6a2cd7e31198ebddc742834e35000c65ff0656a9c042a5fa9dfacfb52d9b1def",
+        "evaluate.log": "99c27f1410f615f392f16fc6187044d6fcf30abe03e0304d83e17c617448d7bd",
+        "train.log": "d58f20fe192ee4f0f1210a03fe759a7c527e191675e0b3ac1dc3ae219e5ae068"
+      },
+      "checkpoint_payload_epoch": 39,
+      "saved_score_epoch": 39
+    },
+    "aligned/jump/seed-44": {
+      "legacy_criterion_epoch": 39,
+      "uniform_criterion_epoch": 39,
+      "saved_epoch": 39,
+      "free_dev_exact_match": 0.9825757575757575,
+      "selected_train_loss": 0.00014119690343648655,
+      "digests": {
+        "metrics.json": "6236b3d1cfbcaada492a10c1c34b0dfc2f5c5e34e90c9b4cebd873bf0fc28dc6",
+        "training.json": "2ee7fe78b919669bc21964d8eb6e0c230455a4d912a13c17c56183add28dd00b",
+        "predictions.jsonl": "9ff2251d08ad3aa9086b7d546a269bafbbe7b3d88109cf89a90a365c0f3843a8",
+        "weights.pt": "72e565cdd6eb486d12ebce06eeec18d77da40d3dd9977ddb4a0d98e5b4f46ac7",
+        "evaluate.log": "e994c970c3d92b8b90c3730855883c51bf75a3518fecf765fb3ed270bf5d4719",
+        "train.log": "63e7d0cc4159f1a19db5869756f46773870bc0ac7ff629847d5cddf3b8859221"
+      },
+      "checkpoint_payload_epoch": 39,
+      "saved_score_epoch": 39
+    },
+    "aligned/length/seed-42": {
+      "legacy_criterion_epoch": 28,
+      "uniform_criterion_epoch": 28,
+      "saved_epoch": 28,
+      "free_dev_exact_match": 0.985285462036492,
+      "selected_train_loss": 0.00015217915302786193,
+      "digests": {
+        "metrics.json": "d987fafa7ffdd94e28faa1ac69bb262f950c76d647f223b6bbd47f957c4fb626",
+        "training.json": "3e9db4e85e8b273e18e2c5de084f441c746711983d39e8e66a0597a186756097",
+        "predictions.jsonl": "e88ce592e75a241de1f89e6f36872202ace80add8ec3b0d3f7af525e6a39a099",
+        "weights.pt": "7370a4b76b181ea33ce9fbdd30ec42b597484d3ecc9ab703eddbf6be0ea7cef4",
+        "evaluate.log": "31cdf03d95ea38436f1582c4ab90c88a626202e95b473dc67aea5aba24f0b630",
+        "train.log": "ab69dc1b8bf4240e2891182eee97a2a725a29b79656ddbb7f26a137cc88ecc78"
+      },
+      "checkpoint_payload_epoch": 28,
+      "saved_score_epoch": 28
+    },
+    "aligned/length/seed-43": {
+      "legacy_criterion_epoch": 26,
+      "uniform_criterion_epoch": 26,
+      "saved_epoch": 26,
+      "free_dev_exact_match": 0.9823425544437905,
+      "selected_train_loss": 0.00014002955158727858,
+      "digests": {
+        "metrics.json": "387b5fe7b42c2a541e0814cfd5bbf38fe2e1dd6623a668f5e8cafc06a04107b8",
+        "training.json": "7fa383d8049b383f97f8f38ba60a6ac77ee9507002cbcd9d6989a2eb828a6a53",
+        "predictions.jsonl": "9fa53cc69d9db1a96a4770d1a10ee30244a48badbfa5e083d5c6e52703fd9847",
+        "weights.pt": "cc7306be300d22c20820598b193c0b3512700991a55d6b6dfc5c02043ab87b2a",
+        "evaluate.log": "8cc492728e7faa6e16b6200eca6a294b9e1a1f793e47ed1b39cbb334b1c5fc7a",
+        "train.log": "ba11e2660c95bb0f7ab047b12906e147ec095cd7f4d4560fd5b8aed43b3b795b"
+      },
+      "checkpoint_payload_epoch": 26,
+      "saved_score_epoch": 26
+    },
+    "aligned/length/seed-44": {
+      "legacy_criterion_epoch": 40,
+      "uniform_criterion_epoch": 40,
+      "saved_epoch": 40,
+      "free_dev_exact_match": 0.9994114184814596,
+      "selected_train_loss": 7.661848442942907e-05,
+      "digests": {
+        "metrics.json": "d50fedc06368200e8e5d7a8677dfba688952bca9087d1b4c89d05fa4c4d7fecc",
+        "training.json": "7c14e9a1ad363ac3954593a993ff41f31428f6ec1c54cfc15c1c2e6d4095fcc0",
+        "predictions.jsonl": "5d198334d1915740a22a8ab830b20a7b27246d7b579b97ce096e33b95ac328e8",
+        "weights.pt": "abdcce44477b26ad786c949a27e927966305b51ed4bee337b22f4186e6ccf783",
+        "evaluate.log": "cea9d8000955e3aa11cce43494e146cce8ab5f84122376e8d8e05564ba7f4eed",
+        "train.log": "124aac4f9f5a9a18589e6bad23ce611701f7bd544bd106f99009fca513bbe5ea"
+      },
+      "checkpoint_payload_epoch": 40,
+      "saved_score_epoch": 40
+    },
+    "aligned/mcd1/seed-42": {
+      "legacy_criterion_epoch": 7,
+      "uniform_criterion_epoch": 7,
+      "saved_epoch": 7,
+      "free_dev_exact_match": 0.0994263862332696,
+      "selected_train_loss": 0.5920963892805597,
+      "digests": {
+        "metrics.json": "c48181ae33dc06a4ce7d8525c47fde101fb74efafc29ad91fa3acf5f051581d4",
+        "training.json": "1482d0464a9785204fa018202b68bdfe27d87d5c2b3a76b5da0ac374c6839151",
+        "predictions.jsonl": "8bcd269627e113e2d6e3f53ba9828ae8d243df37d5bb022b4b4ef5a4bf71e8b4",
+        "weights.pt": "8a0e13f804fa69d4bc8cfb4a1adbd02db4995fc3877f262c605e9e57c7ab7eee",
+        "evaluate.log": "8ea0a4e05a25de4eb26cd633cc6a42a38e4f1c9f9643533838a59a7c7c2bbee4",
+        "train.log": "4f76731a60a83962fbc918f33fa69fec31aa62ef23102b86e34665946ed95e9f"
+      },
+      "checkpoint_payload_epoch": 7,
+      "saved_score_epoch": 7
+    },
+    "aligned/mcd1/seed-43": {
+      "legacy_criterion_epoch": 37,
+      "uniform_criterion_epoch": 37,
+      "saved_epoch": 37,
+      "free_dev_exact_match": 0.06692160611854685,
+      "selected_train_loss": 0.00023354530909312448,
+      "digests": {
+        "metrics.json": "5b111fbf668ed91fb8bc722f89354db6b61d5f00cbbb87e36ae343f02da5a47b",
+        "training.json": "f3d5ee658806c64f039de8735954ae1960db6699155ab7f25d280502528ac360",
+        "predictions.jsonl": "cb1b9cb3821894c23395de82d5a9e758af41830e195500b36362526e709486f6",
+        "weights.pt": "a1ad2fdbd863442a3120ae6a247c314c96ae25ca45d31213b2bfb30d02aee8a7",
+        "evaluate.log": "4201aabb15b4437568e5cb489a2f96cd73567391f869278b5d97346cf8c3f1d1",
+        "train.log": "39e2ad46d94b57447f4872774e2a3fc72752e0ec060be6deefd88e32331a73d5"
+      },
+      "checkpoint_payload_epoch": 37,
+      "saved_score_epoch": 37
+    },
+    "aligned/mcd1/seed-44": {
+      "legacy_criterion_epoch": 4,
+      "uniform_criterion_epoch": 4,
+      "saved_epoch": 4,
+      "free_dev_exact_match": 0.05353728489483748,
+      "selected_train_loss": 0.8446491016004873,
+      "digests": {
+        "metrics.json": "767fe2cee0c4ab8f8d124503640acd8e273efd7a20bcfe8c6c462566e485dfd0",
+        "training.json": "979a18f75663cedd7a31a9cd5843b50fe1d157a5956d1572942b3e208e87eded",
+        "predictions.jsonl": "c078571944beb40db2b764cc461a3a0d34895467def3cca443ca8cf7b126b089",
+        "weights.pt": "651e37f29abbc703a499b65a10241749e6e8b56c54b7e92a85d8b7af0e9684ed",
+        "evaluate.log": "92fa46d57d212b2560fb377bfd90226e5cccc305bb7734b8568f0d031bc97f73",
+        "train.log": "4a4404b69a9d1c5f18266f870f9f9f63ab43af89137ac570fe46f340e5d03eab"
+      },
+      "checkpoint_payload_epoch": 4,
+      "saved_score_epoch": 4
+    },
+    "aligned/mcd2/seed-42": {
+      "legacy_criterion_epoch": 4,
+      "uniform_criterion_epoch": 4,
+      "saved_epoch": 4,
+      "free_dev_exact_match": 0.040152963671128104,
+      "selected_train_loss": 0.8459078166417853,
+      "digests": {
+        "metrics.json": "2c4470e944d2af6ebb6c7350461293f613e114332353c45ee2dbe5969ab2a10e",
+        "training.json": "767cf90cb9b54b5f491af473ac398df9dc935a0ce635e31a8f1abc1421794506",
+        "predictions.jsonl": "3c2fbc1ee45f7f11bf3a74344ffdd17845ce3dab09c34fdd99f3a2bdf99cfab8",
+        "weights.pt": "744a8fb02de338581eaa3234caa79867130ffdda21a81f42f3a8746602df41f4",
+        "evaluate.log": "971a75dbb3a3e3e54e647fb537d4538508957369277e18bd76520da0a07845d3",
+        "train.log": "0a70e521c9381ffdc389e9479d590f87f44c7110f1c812c89ba40ae019e0c5fa"
+      },
+      "checkpoint_payload_epoch": 4,
+      "saved_score_epoch": 4
+    },
+    "aligned/mcd2/seed-43": {
+      "legacy_criterion_epoch": 22,
+      "uniform_criterion_epoch": 22,
+      "saved_epoch": 22,
+      "free_dev_exact_match": 0.04875717017208413,
+      "selected_train_loss": 0.0007027904788901706,
+      "digests": {
+        "metrics.json": "5ae17f32924baf28d7c07fa7a4ce2083641f7b1c508c78c69454bde50eceab19",
+        "training.json": "75ab8c4141a7c5820f874e12525a397d6c7506b03cc821000cd67840cbbe062f",
+        "predictions.jsonl": "47faa4372fc49ec76d41f4c755cce2f1b78041337da4eb8e4ffe1b18a5e1ff5b",
+        "weights.pt": "a2fcd287ed551aded740de1b86cc8813af02d9740f5aa15f915ba3146cb5170d",
+        "evaluate.log": "7c4c4353345ede9a10eaa49de72ebfd6a88acf852f4caa54c0ab5a6471b420c6",
+        "train.log": "cf8170303ebdd91f518f0b400ff4e020740c87150497c741df7ba73808bb66ed"
+      },
+      "checkpoint_payload_epoch": 22,
+      "saved_score_epoch": 22
+    },
+    "aligned/mcd2/seed-44": {
+      "legacy_criterion_epoch": 9,
+      "uniform_criterion_epoch": 9,
+      "saved_epoch": 9,
+      "free_dev_exact_match": 0.05162523900573614,
+      "selected_train_loss": 0.35804007408224175,
+      "digests": {
+        "metrics.json": "5248fc0f3a19f292535477322e5ab1b72cb94a58369367aa11933e4ade290d41",
+        "training.json": "27aeae9f3bec842a606f1e79c09df82bfd946ab1d4c1d059ab679b5a08d619e7",
+        "predictions.jsonl": "ff68a3d41b0f01bfc42d6b6405565872ce6f6d291c8fc434143735eeccb06066",
+        "weights.pt": "064a3a6e073a636dec3f9a6eb04cf9ae6db77b83398a62ae9b7436acb05c1c83",
+        "evaluate.log": "b847bdafd85ebc35a34ebf33f72ed1b1f9c6e0bb14cbcef6c2a444e63883c504",
+        "train.log": "fb95b57a9eb66e4ba850b76d99214b402ce0f4acab915a2a9b31366c638e2d29"
+      },
+      "checkpoint_payload_epoch": 9,
+      "saved_score_epoch": 9
+    },
+    "aligned/mcd3/seed-42": {
+      "legacy_criterion_epoch": 9,
+      "uniform_criterion_epoch": 9,
+      "saved_epoch": 9,
+      "free_dev_exact_match": 0.04780114722753346,
+      "selected_train_loss": 0.20516495360312031,
+      "digests": {
+        "metrics.json": "55efb2b6f41a026c2a04b2e80f14db79790027bd4d4a59e77079120feb17e0de",
+        "training.json": "1e00d803df23e74cb3827078b2ddd3e6e781eb1b62de284329009aa7af81a148",
+        "predictions.jsonl": "06eefb7acd2b974319a16daf154169798c256029e12a2efe9e0e9166490d66ad",
+        "weights.pt": "3166b01fce873513c50e43cf7b3ab3b1e7f45142dfb6dde0b87cefefc88dc0f2",
+        "evaluate.log": "66963357da43279456f91cd7469236671e339665de55d9e04e3df7b8c23fc4a8",
+        "train.log": "c72b264e2f2be5ba9a7cfa7be3ae229be55cdd83c5c256e71f7765f1b3f59087"
+      },
+      "checkpoint_payload_epoch": 9,
+      "saved_score_epoch": 9
+    },
+    "aligned/mcd3/seed-43": {
+      "legacy_criterion_epoch": 11,
+      "uniform_criterion_epoch": 11,
+      "saved_epoch": 11,
+      "free_dev_exact_match": 0.03824091778202677,
+      "selected_train_loss": 0.01169212738322556,
+      "digests": {
+        "metrics.json": "69a3b9daab62add173982f53f700237002ef88e76e2a0a6957987dbd3f5ae5f1",
+        "training.json": "5b592cb4643d81fdb959499b6f6953bddaab2e40a9d47787fe9bebafd58a7668",
+        "predictions.jsonl": "4ca14bdde05cf974abd95ea7c37d9c09c9044b74a8cd7fc21dd33944f6384239",
+        "weights.pt": "c3042fc9675f545e7c617f9decf04d9f92a7cf4ac97f9accc780dcc424078ce1",
+        "evaluate.log": "995b2039ef5afdec7ed5a7fd8231fd7f3477f84739bca65cd272cc0892683ce4",
+        "train.log": "da5a090dc97885fca47975c368a4ea921e142c2d7bb4d9d1379b1a76e25cc40c"
+      },
+      "checkpoint_payload_epoch": 11,
+      "saved_score_epoch": 11
+    },
+    "aligned/mcd3/seed-44": {
+      "legacy_criterion_epoch": 38,
+      "uniform_criterion_epoch": 38,
+      "saved_epoch": 38,
+      "free_dev_exact_match": 0.03154875717017208,
+      "selected_train_loss": 0.0001747566255936633,
+      "digests": {
+        "metrics.json": "adf3b5075db886a29dfd13c0f6e4770965e92b9c8845cd550c148eaec64f7bc6",
+        "training.json": "9b3b68c035a8745db88d71c8a0a784e8f74d34d2a74a5778a9fc2b1790179efd",
+        "predictions.jsonl": "91b1cd6f350666cec88857520d69205dd82bdfa8dc023f6f3c5f7bf375e771ed",
+        "weights.pt": "cc191605c8750ab273549b09d7e9796bbb7286f864083606f5ec12afc1033640",
+        "evaluate.log": "ef586fe229b27d1f1cdbf95d005305bdcb91c0e4d5e47198def5f63ea9d97979",
+        "train.log": "cc207af563a8a01441a88ae64bafaf01a467d7e434a2dd194dc506f917701320"
+      },
+      "checkpoint_payload_epoch": 38,
+      "saved_score_epoch": 38
+    },
+    "aligned/simple/seed-42": {
+      "legacy_criterion_epoch": 40,
+      "uniform_criterion_epoch": 40,
+      "saved_epoch": 40,
+      "free_dev_exact_match": 0.9970113568439928,
+      "selected_train_loss": 9.861215369253394e-05,
+      "digests": {
+        "metrics.json": "32bc977a574cefe6f41c03b730dfc37a39fbe273f0e1365a9f3335d2b138f266",
+        "training.json": "abbbde9147689bc1834c5a5809b3a4db7ac99f1d6aa6b12da5e55971bbe3a5ab",
+        "predictions.jsonl": "0cc94062af3069c0048d5581d687c9bcd67de0f4a6d66166da4e45f78b99d94c",
+        "weights.pt": "81aa53ab87dd86e157b3f847a9811b8362dbfa7e23b380b0e7fb8c622eff6b7d",
+        "evaluate.log": "1c3ec2819b1e6a6d5f1b4cbaa04464c3a146da66582f133928e51f6720d1c064",
+        "train.log": "e7d6e0709c31f33f62afd08bdff1d2f7df6b3920e2827a0e5d1f356594740fad"
+      },
+      "checkpoint_payload_epoch": 40,
+      "saved_score_epoch": 40
+    },
+    "aligned/simple/seed-43": {
+      "legacy_criterion_epoch": 38,
+      "uniform_criterion_epoch": 38,
+      "saved_epoch": 38,
+      "free_dev_exact_match": 0.9916317991631799,
+      "selected_train_loss": 0.00011505196522714475,
+      "digests": {
+        "metrics.json": "58ee54ae56adf73569b43253d9a17724bbc21ecacd8d29d9175f2d8b050222da",
+        "training.json": "0e4727ade36c57a8fe89a4a44c6f775d4474897d35b7a01c60737d067dc7782e",
+        "predictions.jsonl": "0d84bc73d8e219654d9b9c84d8a7f4970008422b7ca8b5e4e71422d2ca9de495",
+        "weights.pt": "cc1bca4b2ec552b4576acea9383c151609a15f27902b7dfbbb593db6e8a26c47",
+        "evaluate.log": "d2f8dbc7f6ee927cb417cfda854c1afd6a256db75d616f0f64b35042d816d6f9",
+        "train.log": "abc06ae251f31b07500011376bfee55bdc23b2463520cf7c89a577a42d115298"
+      },
+      "checkpoint_payload_epoch": 38,
+      "saved_score_epoch": 38
+    },
+    "aligned/simple/seed-44": {
+      "legacy_criterion_epoch": 32,
+      "uniform_criterion_epoch": 32,
+      "saved_epoch": 32,
+      "free_dev_exact_match": 0.9946204423191871,
+      "selected_train_loss": 0.00014068634917836466,
+      "digests": {
+        "metrics.json": "3d4aac96d7e518fdacf9999f0c819a6e4280031c7fc2c6cf5a39649e85100e80",
+        "training.json": "05af17e94467de85479964178b8af0bffbe6a4d07abd9d0f3460e8e7f7a90699",
+        "predictions.jsonl": "3db6f86a22a95fb2b08b2cd6ed8c44ed3fb672ada1504fc9cd4e133bc6a2dd55",
+        "weights.pt": "b4517a562b65fbca57919c8c44a99bae7c4228c84fd54d36bc76b8972d8fab85",
+        "evaluate.log": "6fdd238749071859b05547331fb49432bd6878a2fe9058871d90a0472a7836af",
+        "train.log": "f346f66bc68d9f6cdf84cd082813cbd379c104c2784c73a1a919aec0f6c4d0b3"
+      },
+      "checkpoint_payload_epoch": 32,
+      "saved_score_epoch": 32
+    },
+    "no_alignment/length/seed-42": {
+      "legacy_criterion_epoch": 28,
+      "uniform_criterion_epoch": 28,
+      "saved_epoch": 28,
+      "free_dev_exact_match": 0.9911712772218952,
+      "selected_train_loss": 0.00011581520413663082,
+      "digests": {
+        "metrics.json": "72202e100b4ae3a60e09d71424ae8e79d4325a88d32846030893a018334942cf",
+        "training.json": "219142102bef86a9dda97340c76ceba0d1d800b314c902f55dd7c15513416327",
+        "predictions.jsonl": "12180dfa7d5b16408945fad3fcd8ca5a1e0fc6a8e2162cd5a931235d9e504b4a",
+        "weights.pt": "ea17dd1213bafdc5e0dc509d2bfd363a9b4265dc04220cf72c0cd0c63f8f9882",
+        "evaluate.log": "18800f776d78c146c15b18641aec519b6bf6d69f20cb8866a0183ceedbe4c267",
+        "train.log": "da8ad9dadf05aedfe69b9d21eb65d9fe623db1daef21f6674800a7753798bbcd"
+      },
+      "checkpoint_payload_epoch": 28,
+      "saved_score_epoch": 28
+    },
+    "no_alignment/mcd1/seed-42": {
+      "legacy_criterion_epoch": 39,
+      "uniform_criterion_epoch": 39,
+      "saved_epoch": 39,
+      "free_dev_exact_match": 0.13097514340344169,
+      "selected_train_loss": 0.00014278265130296974,
+      "digests": {
+        "metrics.json": "5bbfc98ee5a2fd707a3a589f39e79cbe21576c1243b7150414574d55f40f6914",
+        "training.json": "c9477718343e06214914ab1e61673044bef5a5265da19cc8d7533bb234a0407a",
+        "predictions.jsonl": "c58bab47cd712121c427635c3a881f3f4e7100220042202774f51a19486d6e83",
+        "weights.pt": "9e30e9e3e9b503d672e2ed57490eebdbb2d25a3bdf2009e9f76a9790df2fedc9",
+        "evaluate.log": "d6c36bccf04616082f7d436fbbc037261d1b85835322439e1adf2bd8f92ccda9",
+        "train.log": "906c0517e4bee2ee1018a2e873c036622d146bcaf96ff078856e376689172c01"
+      },
+      "checkpoint_payload_epoch": 39,
+      "saved_score_epoch": 39
+    },
+    "no_alignment/mcd2/seed-42": {
+      "legacy_criterion_epoch": 11,
+      "uniform_criterion_epoch": 11,
+      "saved_epoch": 11,
+      "free_dev_exact_match": 0.033460803059273424,
+      "selected_train_loss": 0.030647088976736136,
+      "digests": {
+        "metrics.json": "1e1e919bc7f4f796322d5b7c681c7fbf2266cd168daf50a0090124d98edcf4d0",
+        "training.json": "f4131390fb779276ec3843f450a7116d9caa1af2cf3ec78da1100e7347409982",
+        "predictions.jsonl": "46e14d44ddc3cefcbc4f0a55c0137c65c2bee63a9f5a99f8e3db7a3be4d73477",
+        "weights.pt": "34d68fe3581febb3937027ebe98beeb57a0ace0808ae55d08cc37caedac9ff1a",
+        "evaluate.log": "b24de9b7c0d17d756a9d4d51c665f631ae756038fa4af965ec1186d60e0c4669",
+        "train.log": "3bf7f55bfbeeaf6fc3c544a925f9375838724d3cb8f2cdd79058fb7426688842"
+      },
+      "checkpoint_payload_epoch": 11,
+      "saved_score_epoch": 11
+    },
+    "no_alignment/mcd3/seed-42": {
+      "legacy_criterion_epoch": 7,
+      "uniform_criterion_epoch": 7,
+      "saved_epoch": 7,
+      "free_dev_exact_match": 0.045889101338432124,
+      "selected_train_loss": 0.1852755880808303,
+      "digests": {
+        "metrics.json": "391ef1342b51daca4ae0a92408642c3c65b45242e9c26e1fba39f97773032ef9",
+        "training.json": "97120308b6bd80427b2260b2d027c2a8ee60b5b07571dd18b1db48659c7299d0",
+        "predictions.jsonl": "e408172aae66e7bccb768dfad5527c489aa2cfcf7ddecfde7ab05f838fa80b7e",
+        "weights.pt": "ea0ddab758d7c0c8b5991fa5116260a53d4ba839cf47b4a7d18dd64ee097c79d",
+        "evaluate.log": "8814217490fe39c01663360e24886e7eb2f40a14fd4c4f54c010287bd77448de",
+        "train.log": "bc3e2ffbd06b1cfaaab263b36b007133fa4608e9cbdc0fa390a34c84fcd4f2ab"
+      },
+      "checkpoint_payload_epoch": 7,
+      "saved_score_epoch": 7
+    }
+  }
+}

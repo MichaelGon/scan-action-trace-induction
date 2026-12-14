@@ -1,0 +1,23 @@
+{
+  "rows": 1045,
+  "labeled": 1045,
+  "correct": 53,
+  "accuracy": 0.05071770334928229,
+  "loss": null,
+  "truncated": 34,
+  "seed": 42,
+  "best_epoch": 9,
+  "parameters": 170058,
+  "minutes": 0.029259585416666668,
+  "threads": 2,
+  "max_actions": 64,
+  "eval_batch_size": 128,
+  "checkpoint": {
+    "path": "results/transformer/mcd1/seed-42/train/checkpoint.pt",
+    "sha256": "55e71d5bd91456e5e5f0c957acde859db3a48343ee5078c05e73a8b441cd8696"
+  },
+  "test_input": {
+    "path": "data/mcd/mcd1_test.txt",
+    "sha256": "8fb88a6fb2ecd6ebeed9c91ecdbf80830d76448f441296cd699f20b8eaa144e0"
+  }
+}

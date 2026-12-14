@@ -1,0 +1,23 @@
+{
+  "rows": 1800,
+  "labeled": 1800,
+  "correct": 2,
+  "accuracy": 0.0011111111111111111,
+  "loss": null,
+  "truncated": 457,
+  "seed": 42,
+  "best_epoch": 9,
+  "parameters": 169608,
+  "minutes": 0.10248058263333333,
+  "threads": 2,
+  "max_actions": 64,
+  "eval_batch_size": 128,
+  "checkpoint": {
+    "path": "results/scope_transformer/801/fit/checkpoint.pt",
+    "sha256": "49d5897f95a1d23d3902563ca7f8f9dc06671725497990e6bf44aeaa4a594bc5"
+  },
+  "test_input": {
+    "path": "data/scope/801/test.txt",
+    "sha256": "74f78700dbd2f7ecbd5f1c09f41bae057bd940a896810e4de8f34a178d22c628"
+  }
+}

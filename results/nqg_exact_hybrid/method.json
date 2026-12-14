@@ -1,0 +1,90 @@
+{
+  "latent_supervision": "For each selected command/action pair, recover the fewest-rule gold-compatible derivation. Training cells retain the best tree per token-aligned substring of the gold action sequence. All linked target slots are non-deleting. Ties use rule and source-span tree order. Use the selected compatible trees to count each rule and each rule in its anchor context.",
+  "anchor": "The tokens immediately to the left and right of the source span, with sentence boundary markers.",
+  "formula": "p0(r)=(N(r)+1)/(N+|G|); p(r|c)=(N(r,c)+4*p0(r))/(N(c)+4); s(d,x)=sum_{(r,i,j) in d} round(1000000*log(p(r|c(x,i,j)))).",
+  "exact_search": "Keep the best derivation in each source chart cell by integer additive score, then number of rules, then tree order. Each ancestor's score is independent of the child's output. Every child source span is strictly shorter. Render the winning tree once after the chart. The objective maximizes over derivations.",
+  "gold_usage": "Only selected train pairs constrain the training charts. Test gold measures exact match after decoding. The existing full-grammar oracle is a separate archived diagnostic.",
+  "fallback": "Use frozen greedy Transformer actions exactly when the Viterbi source chart has no root.",
+  "exactness_checks": [
+    {
+      "command": [
+        "a",
+        "b"
+      ],
+      "enumerated_derivations": [
+        [
+          "x x z",
+          7
+        ],
+        [
+          "y y z",
+          10
+        ],
+        [
+          "x z",
+          6
+        ]
+      ],
+      "viterbi_output": "y y z",
+      "viterbi_score": 10
+    },
+    {
+      "command": [
+        "a",
+        "plus",
+        "b"
+      ],
+      "enumerated_derivations": [
+        [
+          "z x z",
+          6
+        ],
+        [
+          "z y z",
+          9
+        ],
+        [
+          "z y z",
+          7
+        ]
+      ],
+      "viterbi_output": "z y z",
+      "viterbi_score": 9
+    },
+    {
+      "command": [
+        "q"
+      ],
+      "enumerated_derivations": [
+        [
+          "x",
+          4
+        ],
+        [
+          "y",
+          4
+        ]
+      ],
+      "viterbi_output": "x",
+      "viterbi_score": 4
+    },
+    {
+      "command": [
+        "b",
+        "q"
+      ],
+      "enumerated_derivations": [],
+      "viterbi_output": null,
+      "viterbi_score": null
+    },
+    {
+      "gold_constrained_training_rows": 2,
+      "selected_counts": {
+        "3": 1,
+        "0": 2,
+        "5": 1,
+        "2": 1
+      }
+    }
+  ]
+}

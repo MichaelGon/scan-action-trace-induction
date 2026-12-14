@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/google-research/language",
+  "revision": "81f9869d0b94dc8496e5b4f303e870fed395bf5e",
+  "license": "Apache-2.0",
+  "archive_sha256": "a461fbb567c98c33b9bbd35b5a1441a48553662712e411584dbb91e67c5b7d5f",
+  "files": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "vendor/language/compgen/nqg/common/cky/cfg_parser.py": "62584d2e51935359d0419ba50500550b9eb1c301d5fdeb9f36839db4f6bd37f6",
+    "vendor/language/compgen/nqg/common/cky/cfg_rule.py": "790892f26c9d9328230bad8d3b8cdb3371d935f04454636fceb254abe1328ed9",
+    "vendor/language/compgen/nqg/common/cky/cky_utils.py": "afcb50bdeb7b337b5764d87fc98e5c06dafe2a2b1645ba548b6d3fa257d9dc3f",
+    "vendor/language/compgen/nqg/common/cky/trie_utils.py": "a851dc3defa3fc5dfa249a7fe6f046319c78eda66c13e71a3d4e0ded53075e4b",
+    "vendor/language/compgen/nqg/model/induction/codelength_utils.py": "d8b83ea90053ee4a77b37aaeae8c0f773d39394fed9c876211c82ab9f3b34157",
+    "vendor/language/compgen/nqg/model/induction/derivation_utils.py": "a6eb94305606f715ac07d135b60ac28f669b2ac053f9e594a3356f437ddafc81",
+    "vendor/language/compgen/nqg/model/induction/exact_match_utils.py": "978766e726a6b828f7b0cb24b6042fe1b2a82d9f197ea557d28861fb6ba8cc33",
+    "vendor/language/compgen/nqg/model/induction/induction_utils.py": "f6c83bcef9047fd4123c22e5008921fc3fdf4a99aebda1b4c57ae7b0b60376f8",
+    "vendor/language/compgen/nqg/model/induction/rule_utils.py": "b809c84d5d3e7347ffc46a826480373285db0982772913c67f13d0c2837fd43f",
+    "vendor/language/compgen/nqg/model/induction/split_utils.py": "7b39d918aaff09e30d61b040ca2d028b57d491557d93af2db4f2424219d52c65",
+    "vendor/language/compgen/nqg/model/parser/configs/scan_config.json": "f481109365404f4ebc02d4dac0ac7670a1af3f2dc99097d1689ffbfaeeb084aa",
+    "vendor/language/compgen/nqg/model/qcfg/qcfg_parser.py": "59949f5b976158f3a2f2c46ab0d9aee042f1eb35c7ba09fe26016b347027fe78",
+    "vendor/language/compgen/nqg/model/qcfg/qcfg_rule.py": "427c07ee1a9d091c3fcb88c4e18a26e26615d1910cfaafbba70a782548f649df"
+  }
+}

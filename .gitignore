@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.DS_Store
+data/download/
+report/*.aux
+report/*.log
+report/*.out
+report/*.bbl
+report/*.blg

@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrrrrr}
+\toprule
+Split & Train & Unique train & Test & Max. train actions & Max. test\\
+\midrule
+Simple & 16\,728 & 16\,728 & 4\,182 & 48 & 48\\
+Add Jump & 14\,670 & 13\,204 & 7\,706 & 48 & 48\\
+Turn Left & 21\,890 & 19\,702 & 1\,208 & 48 & 27\\
+Length & 16\,990 & 16\,990 & 3\,920 & 22 & 48\\
+Around Right & 15\,225 & 15\,225 & 4\,476 & 48 & 48\\
+Jump Around Right & 18\,528 & 18\,528 & 1\,173 & 48 & 48\\
+Opposite Right & 15\,225 & 15\,225 & 4\,476 & 48 & 33\\
+Primitive Right & 15\,225 & 15\,225 & 4\,476 & 48 & 30\\
+MCD1 & 8\,365 & 8\,365 & 1\,045 & 48 & 40\\
+MCD2 & 8\,365 & 8\,365 & 1\,045 & 48 & 32\\
+MCD3 & 8\,365 & 8\,365 & 1\,045 & 32 & 48\\
+\bottomrule
+\end{tabular}
+\caption{Official train and test sizes. Length is measured in action tokens.}
+\label{tab:data}
+\end{table}

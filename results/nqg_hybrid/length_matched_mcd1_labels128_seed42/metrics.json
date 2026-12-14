@@ -1,0 +1,63 @@
+{
+  "case": "length_matched_mcd1_labels128_seed42",
+  "split": "mcd1",
+  "labels": 128,
+  "seed": 42,
+  "policy": "length_matched",
+  "parameters": 96826,
+  "fit_wall_seconds": 6.404098124999999,
+  "fit_cpu_seconds": 6.392586,
+  "score_wall_seconds": 62.507394541000004,
+  "checkpoint_sha256": "62fff04240778effb1d9ccc0078b6a4364e445c29094e07a6913796b0105b86b",
+  "grammar_sha256": "4d9dc1f80891e882501bed8ec3e9f22368d91a5a701b8f3c9feb13d28f146f4d",
+  "selected_train_tsv_sha256": "e0b654d0558b119031a193ade660922516bcdea2ce40c65d1aad89e04105437b",
+  "test_sha256": "8fb88a6fb2ecd6ebeed9c91ecdbf80830d76448f441296cd699f20b8eaa144e0",
+  "scores": {
+    "nqg_deterministic": {
+      "correct": 99,
+      "rows": 1045,
+      "exact_match": 0.09473684210526316
+    },
+    "nqg_ranker": {
+      "correct": 334,
+      "rows": 1045,
+      "exact_match": 0.3196172248803828
+    },
+    "fallback": {
+      "correct": 18,
+      "rows": 1045,
+      "exact_match": 0.01722488038277512
+    },
+    "hybrid": {
+      "correct": 334,
+      "rows": 1045,
+      "exact_match": 0.3196172248803828
+    },
+    "nqg_oracle": {
+      "correct": 1045,
+      "rows": 1045,
+      "exact_match": 1.0
+    },
+    "fallback_on_uncovered": {
+      "correct": 0,
+      "rows": 0,
+      "exact_match": null
+    },
+    "ranker_on_covered": {
+      "correct": 334,
+      "rows": 1045,
+      "exact_match": 0.3196172248803828
+    },
+    "nqg_covered": 1045,
+    "nqg_ambiguous": 1012,
+    "candidate_total": 73263,
+    "candidate_max_per_input": 528,
+    "fallback_missing_eos": 6
+  },
+  "ranker_search": {
+    "mode": "exhaustive",
+    "candidate_cap": null,
+    "capped_inputs": 0,
+    "scored_candidates": 73230
+  }
+}

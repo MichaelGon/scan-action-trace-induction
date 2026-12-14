@@ -1,0 +1,6 @@
+{
+  "kind": "new_fit",
+  "fit_cpu_seconds": 5.357023,
+  "checkpoint_sha256": "acc4896a412d8ea004de85a9e6078118828c6884add4f7c89e5327012bdc2af1",
+  "selected_train_tsv_sha256": "e444eadfdb67db9e5343c7d05c3afa44a6b097eb701aec140385f75e9eda2ed1"
+}

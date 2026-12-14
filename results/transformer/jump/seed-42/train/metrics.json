@@ -1,0 +1,44 @@
+{
+  "best_epoch": 9,
+  "validation": {
+    "rows": 1320,
+    "labeled": 1320,
+    "correct": 498,
+    "accuracy": 0.37727272727272726,
+    "loss": 0.12465858343477401,
+    "truncated": 36
+  },
+  "train_rows": 13350,
+  "train_input": {
+    "path": "data/scan/add_prim_split/tasks_train_addprim_jump.txt",
+    "sha256": "e3c78485692e028eed4205e1b8b3fd0e785ef2c12d45b5b89204dadf5b239e23"
+  },
+  "validation_input": {
+    "mode": "holdout",
+    "seed": 1729,
+    "fraction": 0.1
+  },
+  "parameters": 170058,
+  "config": {
+    "width": 64,
+    "heads": 4,
+    "encoder_layers": 2,
+    "decoder_layers": 2,
+    "ff_width": 128,
+    "dropout": 0.1
+  },
+  "seed": 42,
+  "threads": 2,
+  "epochs": 9,
+  "steps": 945,
+  "lr": 0.002,
+  "warmup_steps": 100,
+  "batch_size": 128,
+  "eval_batch_size": 128,
+  "max_actions": 64,
+  "minutes": 1.56984922985,
+  "checkpoint": {
+    "path": "results/transformer/jump/seed-42/train/checkpoint.pt",
+    "sha256": "1af0b9b8dc5d598a512409c3dceb7af0d71c7432119d188b1f89e078247de6d3"
+  }
+}

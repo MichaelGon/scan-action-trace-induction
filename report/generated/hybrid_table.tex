@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrlrrrr}
+\toprule
+Split & Pairs & Selection & NQG & Ranked NQG & Free decode & Hybrid\\
+\midrule
+MCD1 & 64 & Uniform & 7.24 & 31.39 & 0.41 & 31.71 $\pm$ 54.34\\
+MCD2 & 64 & Uniform & 13.62 & 60.51 & 0.35 & 60.61 $\pm$ 52.28\\
+MCD3 & 64 & Uniform & 0.00 & 0.00 & 0.61 & 0.61 $\pm$ 0.15\\
+MCD1 & 128 & Uniform & 3.16 & 33.33 & 0.83 & 33.78 $\pm$ 57.35\\
+MCD2 & 128 & Uniform & 9.89 & 66.67 & 0.70 & 66.95 $\pm$ 57.24\\
+MCD3 & 128 & Uniform & 3.25 & 62.17 & 0.73 & 62.42 $\pm$ 53.80\\
+MCD1 & 418 & Coverage & 1.34 & 7.27 & 1.75 & 8.01 $\pm$ 5.55\\
+MCD2 & 418 & Coverage & 6.73 & 84.31 & 3.19 & 84.31 $\pm$ 15.79\\
+MCD3 & 418 & Coverage & 0.00 & 0.00 & 2.68 & 2.68 $\pm$ 1.20\\
+\bottomrule
+\end{tabular}
+\caption{Mean test exact match (\%) over three matched seeds. The hybrid column adds the sample standard deviation. Ranked NQG uses exact Viterbi with learned rule weights. Free decode uses the Transformer alone.}
+\label{tab:hybrid}
+\end{table}

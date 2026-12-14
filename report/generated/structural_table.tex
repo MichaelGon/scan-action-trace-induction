@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrrrrr}
+\toprule
+Split & Trace & Flat & No projection & Sync. grammar & TF--IDF\\
+\midrule
+Simple & 100.00 & 99.67 & 100.00 & 100.00 & 0.02\\
+Add Jump & 100.00 & 100.00 & 100.00 & 100.00 & 0.00\\
+Turn Left & 100.00 & 97.02 & 100.00 & 100.00 & 0.00\\
+Length & 100.00 & 0.00 & 100.00 & 100.00 & 0.00\\
+Around Right & 100.00 & 83.91 & 100.00 & 100.00 & 0.00\\
+Jump Around Right & 100.00 & 100.00 & 100.00 & 100.00 & 0.00\\
+Opposite Right & 100.00 & 83.91 & 100.00 & 100.00 & 0.00\\
+Primitive Right & 100.00 & 83.91 & 100.00 & 100.00 & 0.00\\
+MCD1 & 100.00 & 0.67 & 49.76 & 49.76 & 0.00\\
+MCD2 & 100.00 & 0.00 & 100.00 & 100.00 & 0.38\\
+MCD3 & 100.00 & 0.86 & 47.56 & 47.56 & 0.10\\
+\bottomrule
+\end{tabular}
+\caption{Full-test exact match (\%). Flat disables composition and uses only templates. No projection retains composition and removes subphrase extraction.}
+\label{tab:structural}
+\end{table}

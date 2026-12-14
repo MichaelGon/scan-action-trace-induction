@@ -1,0 +1,44 @@
+{
+  "best_epoch": 9,
+  "validation": {
+    "rows": 1672,
+    "labeled": 1672,
+    "correct": 915,
+    "accuracy": 0.5472488038277512,
+    "loss": 0.09562293870264035,
+    "truncated": 116
+  },
+  "train_rows": 15056,
+  "train_input": {
+    "path": "data/scan/simple_split/tasks_train_simple.txt",
+    "sha256": "941bb8a088c5f53ceff12fde902dc008933cf0c4203cc672c47b5f79d73262dd"
+  },
+  "validation_input": {
+    "mode": "holdout",
+    "seed": 1729,
+    "fraction": 0.1
+  },
+  "parameters": 170058,
+  "config": {
+    "width": 64,
+    "heads": 4,
+    "encoder_layers": 2,
+    "decoder_layers": 2,
+    "ff_width": 128,
+    "dropout": 0.1
+  },
+  "seed": 42,
+  "threads": 2,
+  "epochs": 9,
+  "steps": 1062,
+  "lr": 0.002,
+  "warmup_steps": 100,
+  "batch_size": 128,
+  "eval_batch_size": 128,
+  "max_actions": 64,
+  "minutes": 1.8820653180666664,
+  "checkpoint": {
+    "path": "results/transformer/simple/seed-42/train/checkpoint.pt",
+    "sha256": "8c2c0320e488ccb96973dacef8a666b233915b128b4c54fc35b1a93b9e48fa31"
+  }
+}

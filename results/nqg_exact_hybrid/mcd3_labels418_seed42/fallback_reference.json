@@ -1,0 +1,7 @@
+{
+  "kind": "v3_reuse",
+  "source": "results/nqg_hybrid/mcd3_labels418_seed42",
+  "fit_cpu_seconds": 0.0,
+  "checkpoint_sha256": "23365a2075a74542c04ed3c3ff46cec0b7e65b96a78a87233cd543d9b74719de",
+  "selected_train_tsv_sha256": "fefca307cc101798e3d9f3e13a2f58362a53d8304f459e99c4585b75eb1e90cb"
+}

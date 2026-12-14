@@ -1,0 +1,44 @@
+{
+  "best_epoch": 12,
+  "validation": {
+    "rows": 240,
+    "labeled": 240,
+    "correct": 4,
+    "accuracy": 0.016666666666666666,
+    "loss": 0.5909641810825893,
+    "truncated": 77
+  },
+  "train_rows": 1420,
+  "train_input": {
+    "path": "data/scope/802/train.txt",
+    "sha256": "78a7ded5b66a445b990262a5e021e6679be702ea45c85a0915b67a2a1a114214"
+  },
+  "validation_input": {
+    "mode": "file",
+    "path": "data/scope/802/dev.txt",
+    "sha256": "7af3afedbe25227088d9488de74ff52148c594e1604103c04a4f7747df84896c"
+  },
+  "parameters": 169608,
+  "config": {
+    "width": 64,
+    "heads": 4,
+    "encoder_layers": 2,
+    "decoder_layers": 2,
+    "ff_width": 128,
+    "dropout": 0.1
+  },
+  "seed": 42,
+  "threads": 2,
+  "epochs": 12,
+  "steps": 144,
+  "lr": 0.002,
+  "warmup_steps": 100,
+  "batch_size": 128,
+  "eval_batch_size": 128,
+  "max_actions": 64,
+  "minutes": 0.38167352708333335,
+  "checkpoint": {
+    "path": "results/scope_transformer/802/fit/checkpoint.pt",
+    "sha256": "9a34320f99354d6400f5d7ffa0bbac31299436147024ef1f4bf60262eeb6490e"
+  }
+}

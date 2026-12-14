@@ -1,0 +1,51 @@
+{
+  "scan_revision": "c4b756cbc010d75c912f16c42c8f15dc6b7e6c8f",
+  "sources": {
+    "tasks.txt": "d824c7d9e9149ba497e25f701981dac79954e04bf670d22e5c209f076ac6c89f",
+    "scan-splits.tar.gz": "e8fff9d88699abd1b88e8eeb44d199bc9706fb21dd9887c3a928dcb11f140785"
+  },
+  "mcd": {
+    "mcd1": {
+      "train": {
+        "rows": 8365,
+        "sha256": "45308b9f65cca718891c09da057c6187a9398199110723b22c62979a631a18c9"
+      },
+      "dev": {
+        "rows": 1046,
+        "sha256": "3c0281a6820769c78a080dc66f05275151c42af9f61bcb400991d99d554a358b"
+      },
+      "test": {
+        "rows": 1045,
+        "sha256": "8fb88a6fb2ecd6ebeed9c91ecdbf80830d76448f441296cd699f20b8eaa144e0"
+      }
+    },
+    "mcd2": {
+      "train": {
+        "rows": 8365,
+        "sha256": "806f80f2cb6a38d6e3c0dff789bb44a5982f5474f1367b37f9888345234939a1"
+      },
+      "dev": {
+        "rows": 1046,
+        "sha256": "e523f5b2611a44c138c485d1048242453f92dddcafc356756d28ce703b16b06f"
+      },
+      "test": {
+        "rows": 1045,
+        "sha256": "04fcfa7cf7432535b58be50469cd79d5c043ef98bc9a4feb84b78cb20e1247f1"
+      }
+    },
+    "mcd3": {
+      "train": {
+        "rows": 8365,
+        "sha256": "7600c9cdd829b62fd420b77f40ccda28cbb36f5e3541ce50b95a77439b52fea4"
+      },
+      "dev": {
+        "rows": 1046,
+        "sha256": "6a3d775de4004c2c9c894954c1210bedeeaae78c18215b157fd3c7561756e428"
+      },
+      "test": {
+        "rows": 1045,
+        "sha256": "e17a3c01ed71c5f51b280cdad2785fcc6ce089b2c235f2e4a97a3191dc2517e0"
+      }
+    }
+  }
+}

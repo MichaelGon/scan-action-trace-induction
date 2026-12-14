@@ -1,0 +1,240 @@
+{
+  "split": "simple",
+  "data": {
+    "train_rows": 16728,
+    "unique_train_commands": 16728,
+    "test_rows": 4182,
+    "unique_test_commands": 4182,
+    "train_max_actions": 48,
+    "test_max_actions": 48,
+    "train_sha256": "941bb8a088c5f53ceff12fde902dc008933cf0c4203cc672c47b5f79d73262dd",
+    "test_sha256": "1fe1c8f5a19d0dc40e41bab94278f45f66f3dc415a978bd29855a23440610fc6",
+    "command_overlap": 0
+  },
+  "metrics": {
+    "trace": {
+      "correct": 4182,
+      "count": 4182,
+      "em": 1.0,
+      "coverage": 1.0,
+      "length_matches": 4182
+    },
+    "flat_templates": {
+      "correct": 4168,
+      "count": 4182,
+      "em": 0.9966523194643712,
+      "coverage": 0.9966523194643712,
+      "length_matches": 4168
+    },
+    "without_projection": {
+      "correct": 4182,
+      "count": 4182,
+      "em": 1.0,
+      "coverage": 1.0,
+      "length_matches": 4182
+    },
+    "induced_sync_grammar": {
+      "correct": 4182,
+      "count": 4182,
+      "em": 1.0,
+      "coverage": 1.0,
+      "length_matches": 4182
+    },
+    "ngram_retrieval": {
+      "correct": 1,
+      "count": 4182,
+      "em": 0.00023912003825920613,
+      "coverage": 1.0,
+      "length_matches": 301
+    },
+    "renamed_trace": {
+      "correct": 4182,
+      "count": 4182,
+      "em": 1.0,
+      "coverage": 1.0,
+      "length_matches": 4182
+    }
+  },
+  "fit_seconds": {
+    "trace": 0.8733333339999998,
+    "without_projection": 0.8562653339999997,
+    "induced_sync_grammar": 15.693333209000002,
+    "ngram_retrieval": 0.2306191670000004
+  },
+  "trace_rules": {
+    "lexicon": {
+      "right": "I_TURN_RIGHT",
+      "jump": "I_JUMP",
+      "left": "I_TURN_LEFT",
+      "run": "I_RUN",
+      "walk": "I_WALK",
+      "look": "I_LOOK"
+    },
+    "template_count": 903,
+    "new_projected_templates": 1,
+    "conflicting_templates": 0,
+    "infix": {
+      "and": {
+        "reverse": false,
+        "support": 7879
+      },
+      "after": {
+        "reverse": true,
+        "support": 7930
+      }
+    },
+    "repetition": [
+      {
+        "token": "twice",
+        "prefix": false,
+        "count": 2,
+        "support": 24
+      },
+      {
+        "token": "thrice",
+        "prefix": false,
+        "count": 3,
+        "support": 28
+      }
+    ],
+    "silent_slots": {
+      "turn": 13
+    }
+  },
+  "grammar_rules": 10,
+  "grammar_facts": 10,
+  "by_output_length": {
+    "1": {
+      "correct": 3,
+      "rows": 3
+    },
+    "2": {
+      "correct": 8,
+      "rows": 8
+    },
+    "3": {
+      "correct": 78,
+      "rows": 78
+    },
+    "4": {
+      "correct": 179,
+      "rows": 179
+    },
+    "5": {
+      "correct": 237,
+      "rows": 237
+    },
+    "6": {
+      "correct": 227,
+      "rows": 227
+    },
+    "7": {
+      "correct": 231,
+      "rows": 231
+    },
+    "8": {
+      "correct": 287,
+      "rows": 287
+    },
+    "9": {
+      "correct": 260,
+      "rows": 260
+    },
+    "10": {
+      "correct": 359,
+      "rows": 359
+    },
+    "11": {
+      "correct": 208,
+      "rows": 208
+    },
+    "12": {
+      "correct": 322,
+      "rows": 322
+    },
+    "13": {
+      "correct": 108,
+      "rows": 108
+    },
+    "14": {
+      "correct": 157,
+      "rows": 157
+    },
+    "15": {
+      "correct": 131,
+      "rows": 131
+    },
+    "16": {
+      "correct": 45,
+      "rows": 45
+    },
+    "17": {
+      "correct": 99,
+      "rows": 99
+    },
+    "18": {
+      "correct": 142,
+      "rows": 142
+    },
+    "19": {
+      "correct": 94,
+      "rows": 94
+    },
+    "20": {
+      "correct": 99,
+      "rows": 99
+    },
+    "21": {
+      "correct": 11,
+      "rows": 11
+    },
+    "22": {
+      "correct": 129,
+      "rows": 129
+    },
+    "24": {
+      "correct": 71,
+      "rows": 71
+    },
+    "25": {
+      "correct": 85,
+      "rows": 85
+    },
+    "26": {
+      "correct": 96,
+      "rows": 96
+    },
+    "27": {
+      "correct": 91,
+      "rows": 91
+    },
+    "28": {
+      "correct": 88,
+      "rows": 88
+    },
+    "30": {
+      "correct": 106,
+      "rows": 106
+    },
+    "32": {
+      "correct": 84,
+      "rows": 84
+    },
+    "33": {
+      "correct": 50,
+      "rows": 50
+    },
+    "36": {
+      "correct": 20,
+      "rows": 20
+    },
+    "40": {
+      "correct": 54,
+      "rows": 54
+    },
+    "48": {
+      "correct": 23,
+      "rows": 23
+    }
+  }
+}

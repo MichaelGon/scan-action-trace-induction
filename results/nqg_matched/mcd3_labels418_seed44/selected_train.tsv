@@ -1,0 +1,418 @@
+walk after look	I_LOOK I_WALK
+jump and look	I_JUMP I_LOOK
+look after run	I_RUN I_LOOK
+run and walk	I_RUN I_WALK
+look and jump	I_LOOK I_JUMP
+run after look twice	I_LOOK I_LOOK I_RUN
+walk and look thrice	I_WALK I_LOOK I_LOOK I_LOOK
+jump after walk	I_WALK I_JUMP
+look after turn left	I_TURN_LEFT I_LOOK
+jump and run	I_JUMP I_RUN
+walk after jump	I_JUMP I_WALK
+run and turn right	I_RUN I_TURN_RIGHT
+look and look	I_LOOK I_LOOK
+jump after look	I_LOOK I_JUMP
+run after walk twice	I_WALK I_WALK I_RUN
+walk and run thrice	I_WALK I_RUN I_RUN I_RUN
+look after look thrice	I_LOOK I_LOOK I_LOOK I_LOOK
+run and look twice	I_RUN I_LOOK I_LOOK
+jump after run twice	I_RUN I_RUN I_JUMP
+run after jump thrice	I_JUMP I_JUMP I_JUMP I_RUN
+walk and jump twice	I_WALK I_JUMP I_JUMP
+look and walk thrice	I_LOOK I_WALK I_WALK I_WALK
+turn right and look left thrice	I_TURN_RIGHT I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+jump and walk left	I_JUMP I_TURN_LEFT I_WALK
+walk after run right	I_TURN_RIGHT I_RUN I_WALK
+look after jump left	I_TURN_LEFT I_JUMP I_LOOK
+run and jump right	I_RUN I_TURN_RIGHT I_JUMP
+look and run left	I_LOOK I_TURN_LEFT I_RUN
+walk after walk right	I_TURN_RIGHT I_WALK I_WALK
+jump after jump twice	I_JUMP I_JUMP I_JUMP
+run after run thrice	I_RUN I_RUN I_RUN I_RUN
+walk and walk twice	I_WALK I_WALK I_WALK
+jump and jump thrice	I_JUMP I_JUMP I_JUMP I_JUMP
+look after walk thrice	I_WALK I_WALK I_WALK I_LOOK
+run and run twice	I_RUN I_RUN I_RUN
+look and turn left	I_LOOK I_TURN_LEFT
+walk after turn around right	I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_WALK
+jump after turn right	I_TURN_RIGHT I_JUMP
+walk left after look	I_LOOK I_TURN_LEFT I_WALK
+run left and look	I_TURN_LEFT I_RUN I_LOOK
+jump and turn around left	I_JUMP I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+walk right after look	I_LOOK I_TURN_RIGHT I_WALK
+run after turn opposite right twice	I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_RUN
+walk and turn right thrice	I_WALK I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+look twice after jump	I_JUMP I_LOOK I_LOOK
+walk twice and run	I_WALK I_WALK I_RUN
+jump left after walk	I_WALK I_TURN_LEFT I_JUMP
+look thrice after run	I_RUN I_LOOK I_LOOK I_LOOK
+run right and jump	I_TURN_RIGHT I_RUN I_JUMP
+turn left and walk	I_TURN_LEFT I_WALK
+jump right after run left	I_TURN_LEFT I_RUN I_TURN_RIGHT I_JUMP
+run thrice and jump left	I_RUN I_RUN I_RUN I_TURN_LEFT I_JUMP
+jump twice after walk left	I_TURN_LEFT I_WALK I_JUMP I_JUMP
+walk thrice after jump right	I_TURN_RIGHT I_JUMP I_WALK I_WALK I_WALK
+run twice and walk right	I_RUN I_RUN I_TURN_RIGHT I_WALK
+jump thrice and run right	I_JUMP I_JUMP I_JUMP I_TURN_RIGHT I_RUN
+look opposite left twice after look left thrice	I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK
+turn left after run around left	I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT
+turn right after walk around right	I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT
+walk left and jump around left	I_TURN_LEFT I_WALK I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP
+jump right and run	I_TURN_RIGHT I_JUMP I_RUN
+run left after jump	I_JUMP I_TURN_LEFT I_RUN
+walk right and walk	I_TURN_RIGHT I_WALK I_WALK
+jump left and run	I_TURN_LEFT I_JUMP I_RUN
+run right after jump	I_JUMP I_TURN_RIGHT I_RUN
+look twice and look	I_LOOK I_LOOK I_LOOK
+run thrice after look	I_LOOK I_RUN I_RUN I_RUN
+look thrice and look	I_LOOK I_LOOK I_LOOK I_LOOK
+walk twice after run opposite left twice	I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN I_WALK I_WALK
+jump thrice after walk opposite right thrice	I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK I_JUMP I_JUMP I_JUMP
+jump twice and jump	I_JUMP I_JUMP I_JUMP
+walk thrice and walk around left	I_WALK I_WALK I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+run around right and turn opposite left thrice	I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+jump around right after turn left thrice	I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP
+run twice after turn right	I_TURN_RIGHT I_RUN I_RUN
+look left thrice after jump opposite right twice	I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+turn around left and turn left	I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+walk around left after turn left	I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+look after look opposite right thrice	I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_LOOK
+walk after look twice	I_LOOK I_LOOK I_WALK
+run after look thrice	I_LOOK I_LOOK I_LOOK I_RUN
+walk and look	I_WALK I_LOOK
+look and look twice	I_LOOK I_LOOK I_LOOK
+jump and look thrice	I_JUMP I_LOOK I_LOOK I_LOOK
+run and look	I_RUN I_LOOK
+look and walk opposite left twice	I_LOOK I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK
+jump and run opposite right twice	I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN
+walk and jump opposite left thrice	I_WALK I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP
+jump after walk right thrice	I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_JUMP
+run right thrice and turn right	I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT
+look after run left thrice	I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_LOOK
+walk after jump right thrice	I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_WALK
+run after walk left thrice	I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_RUN
+run and jump left thrice	I_RUN I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP
+jump after jump around left twice	I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_JUMP
+look and run around right	I_LOOK I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN
+jump after look twice	I_LOOK I_LOOK I_JUMP
+look after walk	I_WALK I_LOOK
+walk after run	I_RUN I_WALK
+run after run twice	I_RUN I_RUN I_RUN
+jump and walk twice	I_JUMP I_WALK I_WALK
+run and walk thrice	I_RUN I_WALK I_WALK I_WALK
+look after jump twice	I_JUMP I_JUMP I_LOOK
+jump after run thrice	I_RUN I_RUN I_RUN I_JUMP
+look and jump thrice	I_LOOK I_JUMP I_JUMP I_JUMP
+walk and run twice	I_WALK I_RUN I_RUN
+walk after walk twice	I_WALK I_WALK I_WALK
+jump and jump twice	I_JUMP I_JUMP I_JUMP
+run and run thrice	I_RUN I_RUN I_RUN I_RUN
+turn opposite right twice and turn left	I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_LEFT
+walk and walk	I_WALK I_WALK
+walk opposite right thrice after turn right	I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK
+run after jump left	I_TURN_LEFT I_JUMP I_RUN
+look left thrice and look opposite left twice	I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK
+look after turn around right twice	I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+jump opposite right twice after look left thrice	I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP
+run opposite left twice and walk left	I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_WALK
+look and turn right	I_LOOK I_TURN_RIGHT
+walk after turn left	I_TURN_LEFT I_WALK
+jump and turn left	I_JUMP I_TURN_LEFT
+run after turn right	I_TURN_RIGHT I_RUN
+run left after walk thrice	I_WALK I_WALK I_WALK I_TURN_LEFT I_RUN
+walk right after jump thrice	I_JUMP I_JUMP I_JUMP I_TURN_RIGHT I_WALK
+turn left and look left thrice	I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+walk and turn right	I_WALK I_TURN_RIGHT
+jump after turn left	I_TURN_LEFT I_JUMP
+run and turn around right	I_RUN I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+jump right after look	I_LOOK I_TURN_RIGHT I_JUMP
+walk left after run right	I_TURN_RIGHT I_RUN I_TURN_LEFT I_WALK
+jump left and run left	I_TURN_LEFT I_JUMP I_TURN_LEFT I_RUN
+turn right and jump right	I_TURN_RIGHT I_TURN_RIGHT I_JUMP
+run right and walk right	I_TURN_RIGHT I_RUN I_TURN_RIGHT I_WALK
+jump left after look	I_LOOK I_TURN_LEFT I_JUMP
+walk right and look	I_TURN_RIGHT I_WALK I_LOOK
+jump right and run right	I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_RUN
+walk left and jump	I_TURN_LEFT I_WALK I_JUMP
+turn right after walk	I_WALK I_TURN_RIGHT
+run right after run	I_RUN I_TURN_RIGHT I_RUN
+run left and walk	I_TURN_LEFT I_RUN I_WALK
+turn left after jump	I_JUMP I_TURN_LEFT
+walk twice and look thrice	I_WALK I_WALK I_LOOK I_LOOK I_LOOK
+jump thrice after look	I_LOOK I_JUMP I_JUMP I_JUMP
+jump twice after run	I_RUN I_JUMP I_JUMP
+run twice after walk	I_WALK I_RUN I_RUN
+look twice and run	I_LOOK I_LOOK I_RUN
+walk thrice and jump	I_WALK I_WALK I_WALK I_JUMP
+walk after look thrice	I_LOOK I_LOOK I_LOOK I_WALK
+look after look	I_LOOK I_LOOK
+jump and look twice	I_JUMP I_LOOK I_LOOK
+run after look	I_LOOK I_RUN
+run thrice after walk	I_WALK I_RUN I_RUN I_RUN
+look thrice and run	I_LOOK I_LOOK I_LOOK I_RUN
+walk twice after jump twice	I_JUMP I_JUMP I_WALK I_WALK
+walk thrice after run twice	I_RUN I_RUN I_WALK I_WALK I_WALK
+run twice and jump thrice	I_RUN I_RUN I_JUMP I_JUMP I_JUMP
+run thrice and walk twice	I_RUN I_RUN I_RUN I_WALK I_WALK
+jump after look thrice	I_LOOK I_LOOK I_LOOK I_JUMP
+walk and look twice	I_WALK I_LOOK I_LOOK
+look and look thrice	I_LOOK I_LOOK I_LOOK I_LOOK
+run and look thrice	I_RUN I_LOOK I_LOOK I_LOOK
+look twice after run around left	I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_LOOK I_LOOK
+jump twice and walk around right	I_JUMP I_JUMP I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+jump around right after turn right thrice	I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP
+jump thrice and run thrice	I_JUMP I_JUMP I_JUMP I_RUN I_RUN I_RUN
+look thrice after walk thrice	I_WALK I_WALK I_WALK I_LOOK I_LOOK I_LOOK
+look after walk twice	I_WALK I_WALK I_LOOK
+walk after jump thrice	I_JUMP I_JUMP I_JUMP I_WALK
+look and jump twice	I_LOOK I_JUMP I_JUMP
+jump and run twice	I_JUMP I_RUN I_RUN
+walk and walk thrice	I_WALK I_WALK I_WALK I_WALK
+look after run thrice	I_RUN I_RUN I_RUN I_LOOK
+run and jump left	I_RUN I_TURN_LEFT I_JUMP
+jump after walk left	I_TURN_LEFT I_WALK I_JUMP
+run after run left	I_TURN_LEFT I_RUN I_RUN
+look and walk right	I_LOOK I_TURN_RIGHT I_WALK
+run after jump right	I_TURN_RIGHT I_JUMP I_RUN
+walk and jump	I_WALK I_JUMP
+walk around left and turn opposite left thrice	I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+jump after jump	I_JUMP I_JUMP
+jump and walk	I_JUMP I_WALK
+jump after run	I_RUN I_JUMP
+run and run right thrice	I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN
+walk after walk right thrice	I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_WALK
+run around right and turn left thrice	I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+jump and jump right thrice	I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP
+look after jump left thrice	I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_LOOK
+look and run left thrice	I_LOOK I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN
+run and walk left thrice	I_RUN I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+walk and run	I_WALK I_RUN
+run after walk	I_WALK I_RUN
+turn around left after turn left	I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+walk after run opposite right twice	I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN I_WALK
+look after turn opposite left twice	I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_LOOK
+look and look opposite right thrice	I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+jump and turn right	I_JUMP I_TURN_RIGHT
+walk and turn left	I_WALK I_TURN_LEFT
+walk after turn right	I_TURN_RIGHT I_WALK
+jump after turn around left	I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_JUMP
+run and turn left	I_RUN I_TURN_LEFT
+run after turn left	I_TURN_LEFT I_RUN
+look and turn around right	I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+jump opposite left thrice after look left thrice	I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP
+look after look twice	I_LOOK I_LOOK I_LOOK
+walk left and look	I_TURN_LEFT I_WALK I_LOOK
+run left after jump around left	I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_RUN
+jump right and look	I_TURN_RIGHT I_JUMP I_LOOK
+walk right after walk around right	I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+turn right after look	I_LOOK I_TURN_RIGHT
+jump left and run around left twice	I_TURN_LEFT I_JUMP I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN
+walk opposite left twice and look left thrice	I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+turn left and jump around right twice	I_TURN_LEFT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP
+turn left after look	I_LOOK I_TURN_LEFT
+jump left after run right	I_TURN_RIGHT I_RUN I_TURN_LEFT I_JUMP
+run after look opposite right thrice	I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_RUN
+look left thrice and turn right	I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_RIGHT
+walk right and jump	I_TURN_RIGHT I_WALK I_JUMP
+run right and walk	I_TURN_RIGHT I_RUN I_WALK
+jump right after jump	I_JUMP I_TURN_RIGHT I_JUMP
+walk left after walk twice	I_WALK I_WALK I_TURN_LEFT I_WALK
+run left and walk thrice	I_TURN_LEFT I_RUN I_WALK I_WALK I_WALK
+turn right and run twice	I_TURN_RIGHT I_RUN I_RUN
+jump twice after turn right	I_TURN_RIGHT I_JUMP I_JUMP
+run right after run thrice	I_RUN I_RUN I_RUN I_TURN_RIGHT I_RUN
+walk twice and turn left	I_WALK I_WALK I_TURN_LEFT
+jump thrice after turn right	I_TURN_RIGHT I_JUMP I_JUMP I_JUMP
+run twice after look	I_LOOK I_RUN I_RUN
+walk thrice and look	I_WALK I_WALK I_WALK I_LOOK
+look twice after jump twice	I_JUMP I_JUMP I_LOOK I_LOOK
+run thrice after jump thrice	I_JUMP I_JUMP I_JUMP I_RUN I_RUN I_RUN
+walk and jump opposite right twice	I_WALK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP
+jump after walk opposite left thrice	I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK I_JUMP
+look thrice after run twice	I_RUN I_RUN I_LOOK I_LOOK I_LOOK
+jump and run opposite left twice	I_JUMP I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN
+run after run	I_RUN I_RUN
+walk after walk thrice	I_WALK I_WALK I_WALK I_WALK
+run and walk twice	I_RUN I_WALK I_WALK
+run and jump twice	I_RUN I_JUMP I_JUMP
+look and run thrice	I_LOOK I_RUN I_RUN I_RUN
+look after walk left	I_TURN_LEFT I_WALK I_LOOK
+jump and walk opposite right twice	I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK
+walk after jump left	I_TURN_LEFT I_JUMP I_WALK
+walk and run left	I_WALK I_TURN_LEFT I_RUN
+jump after jump right	I_TURN_RIGHT I_JUMP I_JUMP
+walk and walk right	I_WALK I_TURN_RIGHT I_WALK
+look after jump opposite left twice	I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP I_LOOK
+look twice and jump thrice	I_LOOK I_LOOK I_JUMP I_JUMP I_JUMP
+look and walk	I_LOOK I_WALK
+jump and jump	I_JUMP I_JUMP
+run and run	I_RUN I_RUN
+run after jump	I_JUMP I_RUN
+walk after look opposite left thrice	I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK I_WALK
+walk twice after walk	I_WALK I_WALK I_WALK
+jump after run left	I_TURN_LEFT I_RUN I_JUMP
+look and jump left	I_LOOK I_TURN_LEFT I_JUMP
+look after run right	I_TURN_RIGHT I_RUN I_LOOK
+run after walk right	I_TURN_RIGHT I_WALK I_RUN
+jump thrice and walk left	I_JUMP I_JUMP I_JUMP I_TURN_LEFT I_WALK
+run thrice and jump right	I_RUN I_RUN I_RUN I_TURN_RIGHT I_JUMP
+jump twice and run	I_JUMP I_JUMP I_RUN
+walk and look opposite right thrice	I_WALK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+turn opposite right thrice after look left thrice	I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+walk after run twice	I_RUN I_RUN I_WALK
+run twice and look	I_RUN I_RUN I_LOOK
+walk thrice after run	I_RUN I_WALK I_WALK I_WALK
+look thrice and look left thrice	I_LOOK I_LOOK I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+run opposite right twice after look twice	I_LOOK I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN
+jump and turn right thrice	I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+jump after turn left thrice	I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_JUMP
+run and look opposite left twice	I_RUN I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK
+jump after look opposite right twice	I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_JUMP
+look after turn around left	I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_LOOK
+walk and turn around right	I_WALK I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+walk around left after look thrice	I_LOOK I_LOOK I_LOOK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+jump right thrice and run right thrice	I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN
+run around right and look twice	I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_LOOK I_LOOK
+look and turn opposite left thrice	I_LOOK I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+jump around left and look	I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_LOOK
+walk after turn opposite right twice	I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_WALK
+jump and look opposite left twice	I_JUMP I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK
+run after turn right thrice	I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_RUN
+run and turn left thrice	I_RUN I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+look opposite left twice after walk	I_WALK I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK
+run right after look	I_LOOK I_TURN_RIGHT I_RUN
+walk left after turn left	I_TURN_LEFT I_TURN_LEFT I_WALK
+jump left and turn right	I_TURN_LEFT I_JUMP I_TURN_RIGHT
+walk right after turn left	I_TURN_LEFT I_TURN_RIGHT I_WALK
+turn right and turn left	I_TURN_RIGHT I_TURN_LEFT
+turn around right twice and run around left	I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN
+look and walk around right	I_LOOK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+look after walk right thrice	I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_LOOK
+walk after run left thrice	I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_WALK
+run after jump around right	I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_RUN
+walk and jump left thrice	I_WALK I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP
+jump and walk left thrice	I_JUMP I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+jump after walk twice	I_WALK I_WALK I_JUMP
+run and jump thrice	I_RUN I_JUMP I_JUMP I_JUMP
+walk after jump twice	I_JUMP I_JUMP I_WALK
+run after walk thrice	I_WALK I_WALK I_WALK I_RUN
+run left after run thrice	I_RUN I_RUN I_RUN I_TURN_LEFT I_RUN
+look after jump thrice	I_JUMP I_JUMP I_JUMP I_LOOK
+look and run twice	I_LOOK I_RUN I_RUN
+jump and run thrice	I_JUMP I_RUN I_RUN I_RUN
+turn left and walk twice	I_TURN_LEFT I_WALK I_WALK
+jump right and jump twice	I_TURN_RIGHT I_JUMP I_JUMP I_JUMP
+walk right and walk thrice	I_TURN_RIGHT I_WALK I_WALK I_WALK I_WALK
+run left and jump	I_TURN_LEFT I_RUN I_JUMP
+jump left after jump	I_JUMP I_TURN_LEFT I_JUMP
+turn right after run	I_RUN I_TURN_RIGHT
+walk after walk	I_WALK I_WALK
+jump after run around left	I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_JUMP
+walk and run right	I_WALK I_TURN_RIGHT I_RUN
+run and run left	I_RUN I_TURN_LEFT I_RUN
+look and jump around left	I_LOOK I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP
+jump and jump right	I_JUMP I_TURN_RIGHT I_JUMP
+jump after jump left	I_TURN_LEFT I_JUMP I_JUMP
+run and walk right	I_RUN I_TURN_RIGHT I_WALK
+walk left and run	I_TURN_LEFT I_WALK I_RUN
+turn left after walk around right	I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_LEFT
+jump right after walk left	I_TURN_LEFT I_WALK I_TURN_RIGHT I_JUMP
+run after run right	I_TURN_RIGHT I_RUN I_RUN
+run right and run	I_TURN_RIGHT I_RUN I_RUN
+run around right after jump	I_JUMP I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN
+look after run twice	I_RUN I_RUN I_LOOK
+look twice and walk	I_LOOK I_LOOK I_WALK
+walk twice and jump	I_WALK I_WALK I_JUMP
+run twice after run	I_RUN I_RUN I_RUN
+walk and walk left	I_WALK I_TURN_LEFT I_WALK
+look thrice and walk	I_LOOK I_LOOK I_LOOK I_WALK
+look left thrice after turn right	I_TURN_RIGHT I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+jump twice after jump right	I_TURN_RIGHT I_JUMP I_JUMP I_JUMP
+walk thrice after jump	I_JUMP I_WALK I_WALK I_WALK
+jump thrice after walk	I_WALK I_JUMP I_JUMP I_JUMP
+run thrice and jump	I_RUN I_RUN I_RUN I_JUMP
+jump twice and turn right	I_JUMP I_JUMP I_TURN_RIGHT
+look twice after turn left	I_TURN_LEFT I_LOOK I_LOOK
+walk thrice and turn right	I_WALK I_WALK I_WALK I_TURN_RIGHT
+walk twice after look thrice	I_LOOK I_LOOK I_LOOK I_WALK I_WALK
+run twice and look left thrice	I_RUN I_RUN I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+run thrice after look twice	I_LOOK I_LOOK I_RUN I_RUN I_RUN
+walk after look opposite right thrice	I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_WALK
+jump thrice and look thrice	I_JUMP I_JUMP I_JUMP I_LOOK I_LOOK I_LOOK
+look after turn around left twice	I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_LOOK
+look thrice after walk opposite right twice	I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK I_LOOK I_LOOK I_LOOK
+look and turn around left	I_LOOK I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+walk and look opposite left thrice	I_WALK I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK
+jump after look opposite right thrice	I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_JUMP
+run left and look twice	I_TURN_LEFT I_RUN I_LOOK I_LOOK
+jump and turn opposite left twice	I_JUMP I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+walk after turn right thrice	I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_WALK
+jump after turn opposite right twice	I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_JUMP
+walk and turn left thrice	I_WALK I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+run after jump opposite left thrice	I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP I_RUN
+run and run opposite right thrice	I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN
+run after turn around right	I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_RUN
+look after run opposite left twice	I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN I_LOOK
+look and jump opposite right twice	I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP
+jump and walk opposite left twice	I_JUMP I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK
+run and look opposite right twice	I_RUN I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+turn right and look	I_TURN_RIGHT I_LOOK
+look after look opposite left thrice	I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK I_LOOK
+walk around left after look	I_LOOK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+jump after walk thrice	I_WALK I_WALK I_WALK I_JUMP
+walk after run thrice	I_RUN I_RUN I_RUN I_WALK
+look and walk twice	I_LOOK I_WALK I_WALK
+walk and jump thrice	I_WALK I_JUMP I_JUMP I_JUMP
+jump around right after look	I_LOOK I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP
+run and turn around left	I_RUN I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+jump after jump thrice	I_JUMP I_JUMP I_JUMP I_JUMP
+jump and look opposite right thrice	I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+walk right thrice after look left thrice	I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+run after look opposite left twice	I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK I_RUN
+jump and jump left	I_JUMP I_TURN_LEFT I_JUMP
+look after walk right	I_TURN_RIGHT I_WALK I_LOOK
+jump and run left	I_JUMP I_TURN_LEFT I_RUN
+look and run	I_LOOK I_RUN
+run and jump	I_RUN I_JUMP
+look and look opposite right twice	I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+look after jump	I_JUMP I_LOOK
+look left thrice and jump twice	I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_JUMP I_JUMP
+run after run right thrice	I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_RUN
+walk after jump left thrice	I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_WALK
+walk after walk left thrice	I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_WALK
+jump after run left thrice	I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_JUMP
+jump left after walk twice	I_WALK I_WALK I_TURN_LEFT I_JUMP
+walk left after jump twice	I_JUMP I_JUMP I_TURN_LEFT I_WALK
+turn left and run twice	I_TURN_LEFT I_RUN I_RUN
+jump right and walk thrice	I_TURN_RIGHT I_JUMP I_WALK I_WALK I_WALK
+walk right and run thrice	I_TURN_RIGHT I_WALK I_RUN I_RUN I_RUN
+jump left and walk	I_TURN_LEFT I_JUMP I_WALK
+run right after jump right thrice	I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_RUN
+run left after run	I_RUN I_TURN_LEFT I_RUN
+walk and walk around right	I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+walk and run around left	I_WALK I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN
+walk left and turn left	I_TURN_LEFT I_WALK I_TURN_LEFT
+turn left after turn right	I_TURN_RIGHT I_TURN_LEFT
+run after walk around left	I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_RUN
+run and walk left	I_RUN I_TURN_LEFT I_WALK
+turn right after turn left	I_TURN_LEFT I_TURN_RIGHT
+run right and turn right	I_TURN_RIGHT I_RUN I_TURN_RIGHT
+jump right after walk	I_WALK I_TURN_RIGHT I_JUMP
+walk right after run	I_RUN I_TURN_RIGHT I_WALK
+jump opposite right thrice and run right	I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_RUN
+walk opposite left twice after look left thrice	I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK
+run opposite right twice and jump right	I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_JUMP
+turn around right and jump	I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_JUMP
+turn opposite left twice and walk right	I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_RIGHT I_WALK
+look twice after jump around right	I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_LOOK I_LOOK
+run thrice and walk	I_RUN I_RUN I_RUN I_WALK
+jump around left and look thrice	I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_LOOK I_LOOK I_LOOK
+walk twice after run around right	I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_WALK I_WALK
+jump twice after walk	I_WALK I_JUMP I_JUMP
+jump thrice after run	I_RUN I_JUMP I_JUMP I_JUMP
+walk thrice after jump twice	I_JUMP I_JUMP I_WALK I_WALK I_WALK
+run twice and run	I_RUN I_RUN I_RUN
+look thrice and look twice	I_LOOK I_LOOK I_LOOK I_LOOK I_LOOK
+look after turn right	I_TURN_RIGHT I_LOOK
+jump twice and look left thrice	I_JUMP I_JUMP I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+run left after look twice	I_LOOK I_LOOK I_TURN_LEFT I_RUN

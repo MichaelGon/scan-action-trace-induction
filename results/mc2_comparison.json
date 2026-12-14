@@ -1,0 +1,171 @@
+{
+  "paper": "https://aclanthology.org/2025.findings-emnlp.406.pdf#page=6",
+  "data_release": "https://huggingface.co/datasets/xzyxzy/MC2/blob/984352b76ec75e21238ea2464537971708dc7805/dataset.zip",
+  "test_indices_sha256": "2337fe835fbdbe19796c50ebcbd63713efba74d4fef7698470f2128e0d620466",
+  "mc2_published_exact_match_percent": {
+    "DeepSeek-2.5": [
+      76.6,
+      88.4,
+      57.5
+    ],
+    "Qwen-plus": [
+      78.2,
+      94.9,
+      59.4
+    ],
+    "GPT-4o": [
+      82.4,
+      90.8,
+      67.1
+    ]
+  },
+  "comparisons": [
+    {
+      "split": "mcd1",
+      "test_rows": 1000,
+      "trace_labels_per_fit": 64,
+      "trace": [
+        {
+          "seed": 40,
+          "correct": 1000
+        },
+        {
+          "seed": 41,
+          "correct": 1000
+        },
+        {
+          "seed": 42,
+          "correct": 1000
+        },
+        {
+          "seed": 43,
+          "correct": 1000
+        },
+        {
+          "seed": 44,
+          "correct": 1000
+        },
+        {
+          "seed": 60,
+          "correct": 1000
+        },
+        {
+          "seed": 61,
+          "correct": 1000
+        },
+        {
+          "seed": 62,
+          "correct": 1000
+        },
+        {
+          "seed": 63,
+          "correct": 1000
+        },
+        {
+          "seed": 64,
+          "correct": 1000
+        }
+      ],
+      "mc2_distinct_demonstration_pairs": 1696,
+      "mc2_mean_demos_per_query": 6.332
+    },
+    {
+      "split": "mcd2",
+      "test_rows": 1000,
+      "trace_labels_per_fit": 64,
+      "trace": [
+        {
+          "seed": 40,
+          "correct": 1000
+        },
+        {
+          "seed": 41,
+          "correct": 1000
+        },
+        {
+          "seed": 42,
+          "correct": 1000
+        },
+        {
+          "seed": 43,
+          "correct": 1000
+        },
+        {
+          "seed": 44,
+          "correct": 1000
+        },
+        {
+          "seed": 60,
+          "correct": 1000
+        },
+        {
+          "seed": 61,
+          "correct": 1000
+        },
+        {
+          "seed": 62,
+          "correct": 1000
+        },
+        {
+          "seed": 63,
+          "correct": 1000
+        },
+        {
+          "seed": 64,
+          "correct": 1000
+        }
+      ],
+      "mc2_distinct_demonstration_pairs": 1805,
+      "mc2_mean_demos_per_query": 6.682
+    },
+    {
+      "split": "mcd3",
+      "test_rows": 1000,
+      "trace_labels_per_fit": 64,
+      "trace": [
+        {
+          "seed": 40,
+          "correct": 1000
+        },
+        {
+          "seed": 41,
+          "correct": 1000
+        },
+        {
+          "seed": 42,
+          "correct": 1000
+        },
+        {
+          "seed": 43,
+          "correct": 1000
+        },
+        {
+          "seed": 44,
+          "correct": 1000
+        },
+        {
+          "seed": 60,
+          "correct": 1000
+        },
+        {
+          "seed": 61,
+          "correct": 1000
+        },
+        {
+          "seed": 62,
+          "correct": 1000
+        },
+        {
+          "seed": 63,
+          "correct": 1000
+        },
+        {
+          "seed": 64,
+          "correct": 1000
+        }
+      ],
+      "mc2_distinct_demonstration_pairs": 1698,
+      "mc2_mean_demos_per_query": 6.193
+    }
+  ]
+}

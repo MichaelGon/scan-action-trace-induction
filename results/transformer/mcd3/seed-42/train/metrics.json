@@ -1,0 +1,44 @@
+{
+  "best_epoch": 8,
+  "validation": {
+    "rows": 1046,
+    "labeled": 1046,
+    "correct": 54,
+    "accuracy": 0.05162523900573614,
+    "loss": 0.5895593395033906,
+    "truncated": 146
+  },
+  "train_rows": 8365,
+  "train_input": {
+    "path": "data/mcd/mcd3_train.txt",
+    "sha256": "7600c9cdd829b62fd420b77f40ccda28cbb36f5e3541ce50b95a77439b52fea4"
+  },
+  "validation_input": {
+    "mode": "file",
+    "path": "data/mcd/mcd3_dev.txt",
+    "sha256": "6a3d775de4004c2c9c894954c1210bedeeaae78c18215b157fd3c7561756e428"
+  },
+  "parameters": 170058,
+  "config": {
+    "width": 64,
+    "heads": 4,
+    "encoder_layers": 2,
+    "decoder_layers": 2,
+    "ff_width": 128,
+    "dropout": 0.1
+  },
+  "seed": 42,
+  "threads": 2,
+  "epochs": 9,
+  "steps": 594,
+  "lr": 0.002,
+  "warmup_steps": 100,
+  "batch_size": 128,
+  "eval_batch_size": 128,
+  "max_actions": 64,
+  "minutes": 1.1679348513833334,
+  "checkpoint": {
+    "path": "results/transformer/mcd3/seed-42/train/checkpoint.pt",
+    "sha256": "7677ab7a4d00f3ab0aac40a6ec2f17d4e1ea4be646138faba64d1dd3c7881046"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "split": "mcd2",
+  "data": {
+    "train_rows": 8365,
+    "unique_train_commands": 8365,
+    "test_rows": 1045,
+    "unique_test_commands": 1045,
+    "train_max_actions": 48,
+    "test_max_actions": 32,
+    "train_sha256": "806f80f2cb6a38d6e3c0dff789bb44a5982f5474f1367b37f9888345234939a1",
+    "test_sha256": "04fcfa7cf7432535b58be50469cd79d5c043ef98bc9a4feb84b78cb20e1247f1",
+    "command_overlap": 0
+  },
+  "metrics": {
+    "trace": {
+      "correct": 1045,
+      "count": 1045,
+      "em": 1.0,
+      "coverage": 1.0,
+      "length_matches": 1045
+    },
+    "flat_templates": {
+      "correct": 0,
+      "count": 1045,
+      "em": 0.0,
+      "coverage": 0.0,
+      "length_matches": 0
+    },
+    "without_projection": {
+      "correct": 1045,
+      "count": 1045,
+      "em": 1.0,
+      "coverage": 1.0,
+      "length_matches": 1045
+    },
+    "induced_sync_grammar": {
+      "correct": 1045,
+      "count": 1045,
+      "em": 1.0,
+      "coverage": 1.0,
+      "length_matches": 1045
+    },
+    "ngram_retrieval": {
+      "correct": 4,
+      "count": 1045,
+      "em": 0.003827751196172249,
+      "coverage": 1.0,
+      "length_matches": 52
+    },
+    "renamed_trace": {
+      "correct": 1045,
+      "count": 1045,
+      "em": 1.0,
+      "coverage": 1.0,
+      "length_matches": 1045
+    }
+  },
+  "fit_seconds": {
+    "trace": 0.385431374999996,
+    "without_projection": 0.3527226659999769,
+    "induced_sync_grammar": 3.380774291999984,
+    "ngram_retrieval": 0.09045095799999103
+  },
+  "trace_rules": {
+    "lexicon": {
+      "left": "I_TURN_LEFT",
+      "right": "I_TURN_RIGHT",
+      "look": "I_LOOK",
+      "jump": "I_JUMP",
+      "walk": "I_WALK",
+      "run": "I_RUN"
+    },
+    "template_count": 373,
+    "new_projected_templates": 0,
+    "conflicting_templates": 0,
+    "infix": {
+      "and": {
+        "reverse": false,
+        "support": 4068
+      },
+      "after": {
+        "reverse": true,
+        "support": 4116
+      }
+    },
+    "repetition": [
+      {
+        "token": "thrice",
+        "prefix": false,
+        "count": 3,
+        "support": 22
+      },
+      {
+        "token": "twice",
+        "prefix": false,
+        "count": 2,
+        "support": 14
+      }
+    ],
+    "silent_slots": {
+      "turn": 10
+    }
+  },
+  "grammar_rules": 10,
+  "grammar_facts": 10,
+  "by_output_length": {
+    "3": {
+      "correct": 4,
+      "rows": 4
+    },
+    "4": {
+      "correct": 10,
+      "rows": 10
+    },
+    "5": {
+      "correct": 24,
+      "rows": 24
+    },
+    "6": {
+      "correct": 72,
+      "rows": 72
+    },
+    "7": {
+      "correct": 32,
+      "rows": 32
+    },
+    "8": {
+      "correct": 38,
+      "rows": 38
+    },
+    "9": {
+      "correct": 21,
+      "rows": 21
+    },
+    "10": {
+      "correct": 25,
+      "rows": 25
+    },
+    "11": {
+      "correct": 28,
+      "rows": 28
+    },
+    "12": {
+      "correct": 92,
+      "rows": 92
+    },
+    "13": {
+      "correct": 87,
+      "rows": 87
+    },
+    "14": {
+      "correct": 9,
+      "rows": 9
+    },
+    "15": {
+      "correct": 30,
+      "rows": 30
+    },
+    "16": {
+      "correct": 2,
+      "rows": 2
+    },
+    "17": {
+      "correct": 44,
+      "rows": 44
+    },
+    "18": {
+      "correct": 125,
+      "rows": 125
+    },
+    "19": {
+      "correct": 35,
+      "rows": 35
+    },
+    "20": {
+      "correct": 130,
+      "rows": 130
+    },
+    "22": {
+      "correct": 34,
+      "rows": 34
+    },
+    "24": {
+      "correct": 31,
+      "rows": 31
+    },
+    "25": {
+      "correct": 103,
+      "rows": 103
+    },
+    "32": {
+      "correct": 69,
+      "rows": 69
+    }
+  }
+}

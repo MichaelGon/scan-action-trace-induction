@@ -1,0 +1,25 @@
+{
+  "metrics": {
+    "compiled": {
+      "correct": 1045,
+      "rows": 1045,
+      "exact_match": 1.0,
+      "length_correct": 1045
+    },
+    "given_length": {
+      "correct": 260,
+      "rows": 1045,
+      "exact_match": 0.24880382775119617,
+      "length_correct": 1045
+    },
+    "free": {
+      "correct": 74,
+      "rows": 1045,
+      "exact_match": 0.0708133971291866,
+      "length_correct": 199
+    }
+  },
+  "test_sha256": "8fb88a6fb2ecd6ebeed9c91ecdbf80830d76448f441296cd699f20b8eaa144e0",
+  "checkpoint_sha256": "a1ad2fdbd863442a3120ae6a247c314c96ae25ca45d31213b2bfb30d02aee8a7",
+  "selected_epoch": 37
+}

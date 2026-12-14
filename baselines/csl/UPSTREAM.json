@@ -1,0 +1,23 @@
+{
+  "revision": "81f9869d0b94dc8496e5b4f303e870fed395bf5e",
+  "files": {
+    "vendor/language/compgen/csl/induction/action_utils.py": "08598c0be06fae545bc21310969c1cdc101853c29214e289bddcd4d3dc9f4f7f",
+    "vendor/language/compgen/csl/induction/derivation_utils.py": "01431a827b1b32a4b9e325c088fa458a925b822086b7a80efd406bc50d5740e7",
+    "vendor/language/compgen/csl/induction/greedy_policy.py": "58f090addf0dc92f4bef34a907bfad1ed29d3485656d7d17e64aee6c0ff13532",
+    "vendor/language/compgen/csl/induction/induction_utils.py": "98a4097f7c22b41c72e2ac9b2b5b848818fcdc1d19bf04c98ede26afc9e2c202",
+    "vendor/language/compgen/csl/induction/objective_utils.py": "f9c8df77a5a887d16e0a6ce608d161a88590a8aae0f7f4678e6ea1e99ccede67",
+    "vendor/language/compgen/csl/induction/rule_utils.py": "9f5bb92927e05da4a3ecbeddb6fce6cacbf433fccd35d37ed0d272e249ae4443",
+    "vendor/language/compgen/csl/induction/unification_utils.py": "66e174d4f2c60ac7e513513e9d2399a0a4d0068808d0ce66456fcbc4fe3b7850",
+    "vendor/language/compgen/csl/qcfg/qcfg_file.py": "35e088464ffbf0208fb260ffb9a8b7ba1c0d5755248886948d0332491d78695b",
+    "vendor/language/compgen/csl/qcfg/qcfg_parser.py": "47f0bdeebc6d5f30b9eb29d8efeee2814d6cdf434541e84a63219d997ccc3bcd",
+    "vendor/language/compgen/csl/qcfg/qcfg_rule.py": "cd1c98f6d36db608187052e81f3cfaba34714b80c3634fc6e47a6c3f30964b6e",
+    "vendor/language/compgen/csl/qcfg/qcfg_target_parser.py": "50b6596b876cb85b4d84707c3c5e57c6ca51822428b9000606e5d03602181255",
+    "vendor/language/compgen/csl/targets/target_grammar.py": "80af28ead7731a71f150da8a55511afc2b8136b3a1ebfd89f60465cc51e3353a",
+    "vendor/language/compgen/csl/cky/cfg_converter.py": "e69a3285038a9a9301366590dab1f9b1e049a8e700c2f27fec2c3723729d803a",
+    "vendor/language/compgen/csl/cky/cfg_parser.py": "de72c1cba05946ede49ffba6578f312a9531cd586e6440c209dfa6cceb0462b1",
+    "vendor/language/compgen/csl/cky/cfg_rule.py": "01f477c611916507ee173017749f5fcb3539a9bb6920ff743f7b13d85e4dc221",
+    "vendor/language/compgen/csl/tasks/scan/induction_config.json": "e81cee9cafb0bcde1c462d3a67dd23f72ced133e0744422ba520134b2785d671",
+    "vendor/language/compgen/csl/tasks/scan/model_config_t2.json": "d8e5c1fdcf20f689f395e2200dc7e08fd1f3c0a226efc612dbceec0376439096",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  }
+}

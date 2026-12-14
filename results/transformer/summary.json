@@ -1,0 +1,1115 @@
+{
+  "python": "3.9.6",
+  "platform": "macOS-26.2-arm64-arm-64bit",
+  "torch": "2.8.0",
+  "extra_seed_decision": {
+    "mode": "approved_wall_budget",
+    "included": true,
+    "projected_wall_seconds": 799.1394484356,
+    "projected_cpu_seconds": 1044.0501496,
+    "earlier_preflight_cpu_seconds": 26.05,
+    "eval_waiting_for_replication_seconds": 142.055795041
+  },
+  "runs": [
+    {
+      "split": "jump",
+      "seed": 42,
+      "directory": "results/transformer/jump/seed-42",
+      "train_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "train",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--width",
+          "64",
+          "--heads",
+          "4",
+          "--encoder-layers",
+          "2",
+          "--decoder-layers",
+          "2",
+          "--ff-width",
+          "128",
+          "--dropout",
+          "0.1",
+          "--lr",
+          "0.002",
+          "--warmup-steps",
+          "100",
+          "--batch-size",
+          "128",
+          "--max-actions",
+          "64",
+          "--epochs",
+          "9",
+          "--seed",
+          "42",
+          "--holdout-seed",
+          "1729",
+          "--holdout-fraction",
+          "0.1",
+          "--train",
+          "data/scan/add_prim_split/tasks_train_addprim_jump.txt",
+          "--output",
+          "results/transformer/jump/seed-42/train"
+        ],
+        "wall_seconds": 95.55692070799999,
+        "cpu_seconds": 122.515557
+      },
+      "train": {
+        "best_epoch": 9,
+        "validation": {
+          "rows": 1320,
+          "labeled": 1320,
+          "correct": 498,
+          "accuracy": 0.37727272727272726,
+          "loss": 0.12465858343477401,
+          "truncated": 36
+        },
+        "train_rows": 13350,
+        "train_input": {
+          "path": "data/scan/add_prim_split/tasks_train_addprim_jump.txt",
+          "sha256": "e3c78485692e028eed4205e1b8b3fd0e785ef2c12d45b5b89204dadf5b239e23"
+        },
+        "validation_input": {
+          "mode": "holdout",
+          "seed": 1729,
+          "fraction": 0.1
+        },
+        "parameters": 170058,
+        "config": {
+          "width": 64,
+          "heads": 4,
+          "encoder_layers": 2,
+          "decoder_layers": 2,
+          "ff_width": 128,
+          "dropout": 0.1
+        },
+        "seed": 42,
+        "threads": 2,
+        "epochs": 9,
+        "steps": 945,
+        "lr": 0.002,
+        "warmup_steps": 100,
+        "batch_size": 128,
+        "eval_batch_size": 128,
+        "max_actions": 64,
+        "minutes": 1.56984922985,
+        "checkpoint": {
+          "path": "results/transformer/jump/seed-42/train/checkpoint.pt",
+          "sha256": "1af0b9b8dc5d598a512409c3dceb7af0d71c7432119d188b1f89e078247de6d3"
+        }
+      },
+      "eval_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "eval",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--checkpoint",
+          "results/transformer/jump/seed-42/train/checkpoint.pt",
+          "--test",
+          "data/scan/add_prim_split/tasks_test_addprim_jump.txt",
+          "--output",
+          "results/transformer/jump/seed-42/test"
+        ],
+        "wall_seconds": 10.356610792999959,
+        "cpu_seconds": 12.315020000000118
+      },
+      "test": {
+        "rows": 7706,
+        "labeled": 7706,
+        "correct": 111,
+        "accuracy": 0.01440436023877498,
+        "loss": null,
+        "truncated": 212,
+        "seed": 42,
+        "best_epoch": 9,
+        "parameters": 170058,
+        "minutes": 0.14622232499999985,
+        "threads": 2,
+        "max_actions": 64,
+        "eval_batch_size": 128,
+        "checkpoint": {
+          "path": "results/transformer/jump/seed-42/train/checkpoint.pt",
+          "sha256": "1af0b9b8dc5d598a512409c3dceb7af0d71c7432119d188b1f89e078247de6d3"
+        },
+        "test_input": {
+          "path": "data/scan/add_prim_split/tasks_test_addprim_jump.txt",
+          "sha256": "8147ae2651422c701162e174d9d66158daa57858a26b30317ac61797118ac7a5"
+        }
+      }
+    },
+    {
+      "split": "mcd2",
+      "seed": 42,
+      "directory": "results/transformer/mcd2/seed-42",
+      "train_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "train",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--width",
+          "64",
+          "--heads",
+          "4",
+          "--encoder-layers",
+          "2",
+          "--decoder-layers",
+          "2",
+          "--ff-width",
+          "128",
+          "--dropout",
+          "0.1",
+          "--lr",
+          "0.002",
+          "--warmup-steps",
+          "100",
+          "--batch-size",
+          "128",
+          "--max-actions",
+          "64",
+          "--epochs",
+          "9",
+          "--seed",
+          "42",
+          "--holdout-seed",
+          "1729",
+          "--holdout-fraction",
+          "0.1",
+          "--train",
+          "data/mcd/mcd2_train.txt",
+          "--output",
+          "results/transformer/mcd2/seed-42/train",
+          "--validation",
+          "data/mcd/mcd2_dev.txt"
+        ],
+        "wall_seconds": 76.024237334,
+        "cpu_seconds": 101.91457400000002
+      },
+      "train": {
+        "best_epoch": 7,
+        "validation": {
+          "rows": 1046,
+          "labeled": 1046,
+          "correct": 59,
+          "accuracy": 0.05640535372848948,
+          "loss": 0.4301191418986606,
+          "truncated": 60
+        },
+        "train_rows": 8365,
+        "train_input": {
+          "path": "data/mcd/mcd2_train.txt",
+          "sha256": "806f80f2cb6a38d6e3c0dff789bb44a5982f5474f1367b37f9888345234939a1"
+        },
+        "validation_input": {
+          "mode": "file",
+          "path": "data/mcd/mcd2_dev.txt",
+          "sha256": "e523f5b2611a44c138c485d1048242453f92dddcafc356756d28ce703b16b06f"
+        },
+        "parameters": 170058,
+        "config": {
+          "width": 64,
+          "heads": 4,
+          "encoder_layers": 2,
+          "decoder_layers": 2,
+          "ff_width": 128,
+          "dropout": 0.1
+        },
+        "seed": 42,
+        "threads": 2,
+        "epochs": 9,
+        "steps": 594,
+        "lr": 0.002,
+        "warmup_steps": 100,
+        "batch_size": 128,
+        "eval_batch_size": 128,
+        "max_actions": 64,
+        "minutes": 1.2453535722166664,
+        "checkpoint": {
+          "path": "results/transformer/mcd2/seed-42/train/checkpoint.pt",
+          "sha256": "cc8d3e7d31f0bfca06e10aa062de7cedcfbdf7b84538259a47d460c5fce312d1"
+        }
+      },
+      "eval_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "eval",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--checkpoint",
+          "results/transformer/mcd2/seed-42/train/checkpoint.pt",
+          "--test",
+          "data/mcd/mcd2_test.txt",
+          "--output",
+          "results/transformer/mcd2/seed-42/test"
+        ],
+        "wall_seconds": 2.781446874999915,
+        "cpu_seconds": 3.1339199999998755
+      },
+      "test": {
+        "rows": 1045,
+        "labeled": 1045,
+        "correct": 45,
+        "accuracy": 0.0430622009569378,
+        "loss": null,
+        "truncated": 55,
+        "seed": 42,
+        "best_epoch": 7,
+        "parameters": 170058,
+        "minutes": 0.02740690486666667,
+        "threads": 2,
+        "max_actions": 64,
+        "eval_batch_size": 128,
+        "checkpoint": {
+          "path": "results/transformer/mcd2/seed-42/train/checkpoint.pt",
+          "sha256": "cc8d3e7d31f0bfca06e10aa062de7cedcfbdf7b84538259a47d460c5fce312d1"
+        },
+        "test_input": {
+          "path": "data/mcd/mcd2_test.txt",
+          "sha256": "04fcfa7cf7432535b58be50469cd79d5c043ef98bc9a4feb84b78cb20e1247f1"
+        }
+      }
+    },
+    {
+      "split": "simple",
+      "seed": 42,
+      "directory": "results/transformer/simple/seed-42",
+      "train_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "train",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--width",
+          "64",
+          "--heads",
+          "4",
+          "--encoder-layers",
+          "2",
+          "--decoder-layers",
+          "2",
+          "--ff-width",
+          "128",
+          "--dropout",
+          "0.1",
+          "--lr",
+          "0.002",
+          "--warmup-steps",
+          "100",
+          "--batch-size",
+          "128",
+          "--max-actions",
+          "64",
+          "--epochs",
+          "9",
+          "--seed",
+          "42",
+          "--holdout-seed",
+          "1729",
+          "--holdout-fraction",
+          "0.1",
+          "--train",
+          "data/scan/simple_split/tasks_train_simple.txt",
+          "--output",
+          "results/transformer/simple/seed-42/train"
+        ],
+        "wall_seconds": 114.24159650000001,
+        "cpu_seconds": 140.38936599999994
+      },
+      "train": {
+        "best_epoch": 9,
+        "validation": {
+          "rows": 1672,
+          "labeled": 1672,
+          "correct": 915,
+          "accuracy": 0.5472488038277512,
+          "loss": 0.09562293870264035,
+          "truncated": 116
+        },
+        "train_rows": 15056,
+        "train_input": {
+          "path": "data/scan/simple_split/tasks_train_simple.txt",
+          "sha256": "941bb8a088c5f53ceff12fde902dc008933cf0c4203cc672c47b5f79d73262dd"
+        },
+        "validation_input": {
+          "mode": "holdout",
+          "seed": 1729,
+          "fraction": 0.1
+        },
+        "parameters": 170058,
+        "config": {
+          "width": 64,
+          "heads": 4,
+          "encoder_layers": 2,
+          "decoder_layers": 2,
+          "ff_width": 128,
+          "dropout": 0.1
+        },
+        "seed": 42,
+        "threads": 2,
+        "epochs": 9,
+        "steps": 1062,
+        "lr": 0.002,
+        "warmup_steps": 100,
+        "batch_size": 128,
+        "eval_batch_size": 128,
+        "max_actions": 64,
+        "minutes": 1.8820653180666664,
+        "checkpoint": {
+          "path": "results/transformer/simple/seed-42/train/checkpoint.pt",
+          "sha256": "8c2c0320e488ccb96973dacef8a666b233915b128b4c54fc35b1a93b9e48fa31"
+        }
+      },
+      "eval_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "eval",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--checkpoint",
+          "results/transformer/simple/seed-42/train/checkpoint.pt",
+          "--test",
+          "data/scan/simple_split/tasks_test_simple.txt",
+          "--output",
+          "results/transformer/simple/seed-42/test"
+        ],
+        "wall_seconds": 7.337234707999983,
+        "cpu_seconds": 9.415114000000017
+      },
+      "test": {
+        "rows": 4182,
+        "labeled": 4182,
+        "correct": 2206,
+        "accuracy": 0.5274988043998087,
+        "loss": null,
+        "truncated": 260,
+        "seed": 42,
+        "best_epoch": 9,
+        "parameters": 170058,
+        "minutes": 0.10523400833333334,
+        "threads": 2,
+        "max_actions": 64,
+        "eval_batch_size": 128,
+        "checkpoint": {
+          "path": "results/transformer/simple/seed-42/train/checkpoint.pt",
+          "sha256": "8c2c0320e488ccb96973dacef8a666b233915b128b4c54fc35b1a93b9e48fa31"
+        },
+        "test_input": {
+          "path": "data/scan/simple_split/tasks_test_simple.txt",
+          "sha256": "1fe1c8f5a19d0dc40e41bab94278f45f66f3dc415a978bd29855a23440610fc6"
+        }
+      }
+    },
+    {
+      "split": "length",
+      "seed": 42,
+      "directory": "results/transformer/length/seed-42",
+      "train_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "train",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--width",
+          "64",
+          "--heads",
+          "4",
+          "--encoder-layers",
+          "2",
+          "--decoder-layers",
+          "2",
+          "--ff-width",
+          "128",
+          "--dropout",
+          "0.1",
+          "--lr",
+          "0.002",
+          "--warmup-steps",
+          "100",
+          "--batch-size",
+          "128",
+          "--max-actions",
+          "64",
+          "--epochs",
+          "9",
+          "--seed",
+          "42",
+          "--holdout-seed",
+          "1729",
+          "--holdout-fraction",
+          "0.1",
+          "--train",
+          "data/scan/length_split/tasks_train_length.txt",
+          "--output",
+          "results/transformer/length/seed-42/train"
+        ],
+        "wall_seconds": 85.66318108299998,
+        "cpu_seconds": 101.07974999999999
+      },
+      "train": {
+        "best_epoch": 8,
+        "validation": {
+          "rows": 1699,
+          "labeled": 1699,
+          "correct": 1160,
+          "accuracy": 0.6827545615067687,
+          "loss": 0.08492096536128324,
+          "truncated": 49
+        },
+        "train_rows": 15291,
+        "train_input": {
+          "path": "data/scan/length_split/tasks_train_length.txt",
+          "sha256": "b034212dc7cf87ce62f3a067dd6ad49c4d5cd18d51d615d13825516bcb1ebbc2"
+        },
+        "validation_input": {
+          "mode": "holdout",
+          "seed": 1729,
+          "fraction": 0.1
+        },
+        "parameters": 170058,
+        "config": {
+          "width": 64,
+          "heads": 4,
+          "encoder_layers": 2,
+          "decoder_layers": 2,
+          "ff_width": 128,
+          "dropout": 0.1
+        },
+        "seed": 42,
+        "threads": 2,
+        "epochs": 9,
+        "steps": 1080,
+        "lr": 0.002,
+        "warmup_steps": 100,
+        "batch_size": 128,
+        "eval_batch_size": 128,
+        "max_actions": 64,
+        "minutes": 1.4032330770833332,
+        "checkpoint": {
+          "path": "results/transformer/length/seed-42/train/checkpoint.pt",
+          "sha256": "6df198ebb2deae22ed54738daa6984b8df741e39f9434f5a0a68d85b92c34f08"
+        }
+      },
+      "eval_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "eval",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--checkpoint",
+          "results/transformer/length/seed-42/train/checkpoint.pt",
+          "--test",
+          "data/scan/length_split/tasks_test_length.txt",
+          "--output",
+          "results/transformer/length/seed-42/test"
+        ],
+        "wall_seconds": 18.09853104199999,
+        "cpu_seconds": 25.963127999999983
+      },
+      "test": {
+        "rows": 3920,
+        "labeled": 3920,
+        "correct": 4,
+        "accuracy": 0.0010204081632653062,
+        "loss": null,
+        "truncated": 1713,
+        "seed": 42,
+        "best_epoch": 8,
+        "parameters": 170058,
+        "minutes": 0.28323101041666665,
+        "threads": 2,
+        "max_actions": 64,
+        "eval_batch_size": 128,
+        "checkpoint": {
+          "path": "results/transformer/length/seed-42/train/checkpoint.pt",
+          "sha256": "6df198ebb2deae22ed54738daa6984b8df741e39f9434f5a0a68d85b92c34f08"
+        },
+        "test_input": {
+          "path": "data/scan/length_split/tasks_test_length.txt",
+          "sha256": "0760752ed34a75116ae11dcc1ee17526b7500060da1366540730fa24894d7db3"
+        }
+      }
+    },
+    {
+      "split": "mcd1",
+      "seed": 42,
+      "directory": "results/transformer/mcd1/seed-42",
+      "train_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "train",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--width",
+          "64",
+          "--heads",
+          "4",
+          "--encoder-layers",
+          "2",
+          "--decoder-layers",
+          "2",
+          "--ff-width",
+          "128",
+          "--dropout",
+          "0.1",
+          "--lr",
+          "0.002",
+          "--warmup-steps",
+          "100",
+          "--batch-size",
+          "128",
+          "--max-actions",
+          "64",
+          "--epochs",
+          "9",
+          "--seed",
+          "42",
+          "--holdout-seed",
+          "1729",
+          "--holdout-fraction",
+          "0.1",
+          "--train",
+          "data/mcd/mcd1_train.txt",
+          "--output",
+          "results/transformer/mcd1/seed-42/train",
+          "--validation",
+          "data/mcd/mcd1_dev.txt"
+        ],
+        "wall_seconds": 83.99866337499998,
+        "cpu_seconds": 105.34665400000006
+      },
+      "train": {
+        "best_epoch": 9,
+        "validation": {
+          "rows": 1046,
+          "labeled": 1046,
+          "correct": 70,
+          "accuracy": 0.06692160611854685,
+          "loss": 0.6167222674180952,
+          "truncated": 28
+        },
+        "train_rows": 8365,
+        "train_input": {
+          "path": "data/mcd/mcd1_train.txt",
+          "sha256": "45308b9f65cca718891c09da057c6187a9398199110723b22c62979a631a18c9"
+        },
+        "validation_input": {
+          "mode": "file",
+          "path": "data/mcd/mcd1_dev.txt",
+          "sha256": "3c0281a6820769c78a080dc66f05275151c42af9f61bcb400991d99d554a358b"
+        },
+        "parameters": 170058,
+        "config": {
+          "width": 64,
+          "heads": 4,
+          "encoder_layers": 2,
+          "decoder_layers": 2,
+          "ff_width": 128,
+          "dropout": 0.1
+        },
+        "seed": 42,
+        "threads": 2,
+        "epochs": 9,
+        "steps": 594,
+        "lr": 0.002,
+        "warmup_steps": 100,
+        "batch_size": 128,
+        "eval_batch_size": 128,
+        "max_actions": 64,
+        "minutes": 1.3794055298666665,
+        "checkpoint": {
+          "path": "results/transformer/mcd1/seed-42/train/checkpoint.pt",
+          "sha256": "55e71d5bd91456e5e5f0c957acde859db3a48343ee5078c05e73a8b441cd8696"
+        }
+      },
+      "eval_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "eval",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--checkpoint",
+          "results/transformer/mcd1/seed-42/train/checkpoint.pt",
+          "--test",
+          "data/mcd/mcd1_test.txt",
+          "--output",
+          "results/transformer/mcd1/seed-42/test"
+        ],
+        "wall_seconds": 2.854806499999995,
+        "cpu_seconds": 3.170692000000031
+      },
+      "test": {
+        "rows": 1045,
+        "labeled": 1045,
+        "correct": 53,
+        "accuracy": 0.05071770334928229,
+        "loss": null,
+        "truncated": 34,
+        "seed": 42,
+        "best_epoch": 9,
+        "parameters": 170058,
+        "minutes": 0.029259585416666668,
+        "threads": 2,
+        "max_actions": 64,
+        "eval_batch_size": 128,
+        "checkpoint": {
+          "path": "results/transformer/mcd1/seed-42/train/checkpoint.pt",
+          "sha256": "55e71d5bd91456e5e5f0c957acde859db3a48343ee5078c05e73a8b441cd8696"
+        },
+        "test_input": {
+          "path": "data/mcd/mcd1_test.txt",
+          "sha256": "8fb88a6fb2ecd6ebeed9c91ecdbf80830d76448f441296cd699f20b8eaa144e0"
+        }
+      }
+    },
+    {
+      "split": "mcd3",
+      "seed": 42,
+      "directory": "results/transformer/mcd3/seed-42",
+      "train_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "train",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--width",
+          "64",
+          "--heads",
+          "4",
+          "--encoder-layers",
+          "2",
+          "--decoder-layers",
+          "2",
+          "--ff-width",
+          "128",
+          "--dropout",
+          "0.1",
+          "--lr",
+          "0.002",
+          "--warmup-steps",
+          "100",
+          "--batch-size",
+          "128",
+          "--max-actions",
+          "64",
+          "--epochs",
+          "9",
+          "--seed",
+          "42",
+          "--holdout-seed",
+          "1729",
+          "--holdout-fraction",
+          "0.1",
+          "--train",
+          "data/mcd/mcd3_train.txt",
+          "--output",
+          "results/transformer/mcd3/seed-42/train",
+          "--validation",
+          "data/mcd/mcd3_dev.txt"
+        ],
+        "wall_seconds": 71.19130037500003,
+        "cpu_seconds": 92.15927099999999
+      },
+      "train": {
+        "best_epoch": 8,
+        "validation": {
+          "rows": 1046,
+          "labeled": 1046,
+          "correct": 54,
+          "accuracy": 0.05162523900573614,
+          "loss": 0.5895593395033906,
+          "truncated": 146
+        },
+        "train_rows": 8365,
+        "train_input": {
+          "path": "data/mcd/mcd3_train.txt",
+          "sha256": "7600c9cdd829b62fd420b77f40ccda28cbb36f5e3541ce50b95a77439b52fea4"
+        },
+        "validation_input": {
+          "mode": "file",
+          "path": "data/mcd/mcd3_dev.txt",
+          "sha256": "6a3d775de4004c2c9c894954c1210bedeeaae78c18215b157fd3c7561756e428"
+        },
+        "parameters": 170058,
+        "config": {
+          "width": 64,
+          "heads": 4,
+          "encoder_layers": 2,
+          "decoder_layers": 2,
+          "ff_width": 128,
+          "dropout": 0.1
+        },
+        "seed": 42,
+        "threads": 2,
+        "epochs": 9,
+        "steps": 594,
+        "lr": 0.002,
+        "warmup_steps": 100,
+        "batch_size": 128,
+        "eval_batch_size": 128,
+        "max_actions": 64,
+        "minutes": 1.1679348513833334,
+        "checkpoint": {
+          "path": "results/transformer/mcd3/seed-42/train/checkpoint.pt",
+          "sha256": "7677ab7a4d00f3ab0aac40a6ec2f17d4e1ea4be646138faba64d1dd3c7881046"
+        }
+      },
+      "eval_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "eval",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--checkpoint",
+          "results/transformer/mcd3/seed-42/train/checkpoint.pt",
+          "--test",
+          "data/mcd/mcd3_test.txt",
+          "--output",
+          "results/transformer/mcd3/seed-42/test"
+        ],
+        "wall_seconds": 2.938506375000088,
+        "cpu_seconds": 3.5905420000000277
+      },
+      "test": {
+        "rows": 1045,
+        "labeled": 1045,
+        "correct": 51,
+        "accuracy": 0.04880382775119617,
+        "loss": null,
+        "truncated": 133,
+        "seed": 42,
+        "best_epoch": 8,
+        "parameters": 170058,
+        "minutes": 0.03251760138333334,
+        "threads": 2,
+        "max_actions": 64,
+        "eval_batch_size": 128,
+        "checkpoint": {
+          "path": "results/transformer/mcd3/seed-42/train/checkpoint.pt",
+          "sha256": "7677ab7a4d00f3ab0aac40a6ec2f17d4e1ea4be646138faba64d1dd3c7881046"
+        },
+        "test_input": {
+          "path": "data/mcd/mcd3_test.txt",
+          "sha256": "e17a3c01ed71c5f51b280cdad2785fcc6ce089b2c235f2e4a97a3191dc2517e0"
+        }
+      }
+    },
+    {
+      "split": "mcd2",
+      "seed": 43,
+      "directory": "results/transformer/mcd2/seed-43",
+      "train_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "train",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--width",
+          "64",
+          "--heads",
+          "4",
+          "--encoder-layers",
+          "2",
+          "--decoder-layers",
+          "2",
+          "--ff-width",
+          "128",
+          "--dropout",
+          "0.1",
+          "--lr",
+          "0.002",
+          "--warmup-steps",
+          "100",
+          "--batch-size",
+          "128",
+          "--max-actions",
+          "64",
+          "--epochs",
+          "9",
+          "--seed",
+          "43",
+          "--holdout-seed",
+          "1729",
+          "--holdout-fraction",
+          "0.1",
+          "--train",
+          "data/mcd/mcd2_train.txt",
+          "--output",
+          "results/transformer/mcd2/seed-43/train",
+          "--validation",
+          "data/mcd/mcd2_dev.txt"
+        ],
+        "wall_seconds": 73.52643125,
+        "cpu_seconds": 95.233661
+      },
+      "train": {
+        "best_epoch": 8,
+        "validation": {
+          "rows": 1046,
+          "labeled": 1046,
+          "correct": 74,
+          "accuracy": 0.07074569789674952,
+          "loss": 0.44252919129524043,
+          "truncated": 96
+        },
+        "train_rows": 8365,
+        "train_input": {
+          "path": "data/mcd/mcd2_train.txt",
+          "sha256": "806f80f2cb6a38d6e3c0dff789bb44a5982f5474f1367b37f9888345234939a1"
+        },
+        "validation_input": {
+          "mode": "file",
+          "path": "data/mcd/mcd2_dev.txt",
+          "sha256": "e523f5b2611a44c138c485d1048242453f92dddcafc356756d28ce703b16b06f"
+        },
+        "parameters": 170058,
+        "config": {
+          "width": 64,
+          "heads": 4,
+          "encoder_layers": 2,
+          "decoder_layers": 2,
+          "ff_width": 128,
+          "dropout": 0.1
+        },
+        "seed": 43,
+        "threads": 2,
+        "epochs": 9,
+        "steps": 594,
+        "lr": 0.002,
+        "warmup_steps": 100,
+        "batch_size": 128,
+        "eval_batch_size": 128,
+        "max_actions": 64,
+        "minutes": 1.2068473763833334,
+        "checkpoint": {
+          "path": "results/transformer/mcd2/seed-43/train/checkpoint.pt",
+          "sha256": "0d672d4b0753cdd4826bcee1f59d2d86172a750a92e45781195e11933c94646a"
+        }
+      },
+      "eval_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "eval",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--checkpoint",
+          "results/transformer/mcd2/seed-43/train/checkpoint.pt",
+          "--test",
+          "data/mcd/mcd2_test.txt",
+          "--output",
+          "results/transformer/mcd2/seed-43/test"
+        ],
+        "wall_seconds": 3.0628452500000094,
+        "cpu_seconds": 3.751770000000022
+      },
+      "test": {
+        "rows": 1045,
+        "labeled": 1045,
+        "correct": 69,
+        "accuracy": 0.0660287081339713,
+        "loss": null,
+        "truncated": 98,
+        "seed": 43,
+        "best_epoch": 8,
+        "parameters": 170058,
+        "minutes": 0.03410641943333334,
+        "threads": 2,
+        "max_actions": 64,
+        "eval_batch_size": 128,
+        "checkpoint": {
+          "path": "results/transformer/mcd2/seed-43/train/checkpoint.pt",
+          "sha256": "0d672d4b0753cdd4826bcee1f59d2d86172a750a92e45781195e11933c94646a"
+        },
+        "test_input": {
+          "path": "data/mcd/mcd2_test.txt",
+          "sha256": "04fcfa7cf7432535b58be50469cd79d5c043ef98bc9a4feb84b78cb20e1247f1"
+        }
+      }
+    },
+    {
+      "split": "mcd2",
+      "seed": 44,
+      "directory": "results/transformer/mcd2/seed-44",
+      "train_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "train",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--width",
+          "64",
+          "--heads",
+          "4",
+          "--encoder-layers",
+          "2",
+          "--decoder-layers",
+          "2",
+          "--ff-width",
+          "128",
+          "--dropout",
+          "0.1",
+          "--lr",
+          "0.002",
+          "--warmup-steps",
+          "100",
+          "--batch-size",
+          "128",
+          "--max-actions",
+          "64",
+          "--epochs",
+          "9",
+          "--seed",
+          "44",
+          "--holdout-seed",
+          "1729",
+          "--holdout-fraction",
+          "0.1",
+          "--train",
+          "data/mcd/mcd2_train.txt",
+          "--output",
+          "results/transformer/mcd2/seed-44/train",
+          "--validation",
+          "data/mcd/mcd2_dev.txt"
+        ],
+        "wall_seconds": 68.527326209,
+        "cpu_seconds": 89.32996899999999
+      },
+      "train": {
+        "best_epoch": 9,
+        "validation": {
+          "rows": 1046,
+          "labeled": 1046,
+          "correct": 89,
+          "accuracy": 0.08508604206500955,
+          "loss": 0.4464356708893208,
+          "truncated": 334
+        },
+        "train_rows": 8365,
+        "train_input": {
+          "path": "data/mcd/mcd2_train.txt",
+          "sha256": "806f80f2cb6a38d6e3c0dff789bb44a5982f5474f1367b37f9888345234939a1"
+        },
+        "validation_input": {
+          "mode": "file",
+          "path": "data/mcd/mcd2_dev.txt",
+          "sha256": "e523f5b2611a44c138c485d1048242453f92dddcafc356756d28ce703b16b06f"
+        },
+        "parameters": 170058,
+        "config": {
+          "width": 64,
+          "heads": 4,
+          "encoder_layers": 2,
+          "decoder_layers": 2,
+          "ff_width": 128,
+          "dropout": 0.1
+        },
+        "seed": 44,
+        "threads": 2,
+        "epochs": 9,
+        "steps": 594,
+        "lr": 0.002,
+        "warmup_steps": 100,
+        "batch_size": 128,
+        "eval_batch_size": 128,
+        "max_actions": 64,
+        "minutes": 1.12138775555,
+        "checkpoint": {
+          "path": "results/transformer/mcd2/seed-44/train/checkpoint.pt",
+          "sha256": "66f42a2e3aed05d7d4c760376570c4fa806583d013456a11c236bf7e7606770e"
+        }
+      },
+      "eval_execution": {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "neural_baseline.py",
+          "eval",
+          "--threads",
+          "2",
+          "--eval-batch-size",
+          "128",
+          "--checkpoint",
+          "results/transformer/mcd2/seed-44/train/checkpoint.pt",
+          "--test",
+          "data/mcd/mcd2_test.txt",
+          "--output",
+          "results/transformer/mcd2/seed-44/test"
+        ],
+        "wall_seconds": 4.45405758299998,
+        "cpu_seconds": 5.924207999999993
+      },
+      "test": {
+        "rows": 1045,
+        "labeled": 1045,
+        "correct": 88,
+        "accuracy": 0.08421052631578947,
+        "loss": null,
+        "truncated": 326,
+        "seed": 44,
+        "best_epoch": 9,
+        "parameters": 170058,
+        "minutes": 0.0574206493,
+        "threads": 2,
+        "max_actions": 64,
+        "eval_batch_size": 128,
+        "checkpoint": {
+          "path": "results/transformer/mcd2/seed-44/train/checkpoint.pt",
+          "sha256": "66f42a2e3aed05d7d4c760376570c4fa806583d013456a11c236bf7e7606770e"
+        },
+        "test_input": {
+          "path": "data/mcd/mcd2_test.txt",
+          "sha256": "04fcfa7cf7432535b58be50469cd79d5c043ef98bc9a4feb84b78cb20e1247f1"
+        }
+      }
+    }
+  ],
+  "pipeline_wall_seconds": 720.673380917,
+  "pipeline_cpu_seconds": 915.245319
+}

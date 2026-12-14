@@ -1,0 +1,20 @@
+NT_1 after NT_2 ### NT_2 NT_1
+NT_1 after turn around ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1
+NT_1 and NT_2 ### NT_1 NT_2
+NT_1 around ### NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1
+NT_1 around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1
+NT_1 left ### I_TURN_LEFT NT_1
+NT_1 opposite ### I_TURN_LEFT NT_1
+NT_1 opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1
+NT_1 right ### I_TURN_RIGHT NT_1
+NT_1 thrice ### NT_1 NT_1 NT_1
+NT_1 twice ### NT_1 NT_1
+jump ### I_JUMP
+look ### I_LOOK
+run ### I_RUN
+turn around ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+turn left ### I_TURN_LEFT
+turn opposite ### I_TURN_LEFT
+turn right ### I_TURN_RIGHT
+walk ### I_WALK
+walk opposite ### I_TURN_RIGHT I_WALK

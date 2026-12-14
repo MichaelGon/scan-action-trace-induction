@@ -1,0 +1,152 @@
+{
+  "split": "length",
+  "data": {
+    "train_rows": 16990,
+    "unique_train_commands": 16990,
+    "test_rows": 3920,
+    "unique_test_commands": 3920,
+    "train_max_actions": 22,
+    "test_max_actions": 48,
+    "train_sha256": "b034212dc7cf87ce62f3a067dd6ad49c4d5cd18d51d615d13825516bcb1ebbc2",
+    "test_sha256": "0760752ed34a75116ae11dcc1ee17526b7500060da1366540730fa24894d7db3",
+    "command_overlap": 0
+  },
+  "metrics": {
+    "trace": {
+      "correct": 3920,
+      "count": 3920,
+      "em": 1.0,
+      "coverage": 1.0,
+      "length_matches": 3920
+    },
+    "flat_templates": {
+      "correct": 0,
+      "count": 3920,
+      "em": 0.0,
+      "coverage": 0.0,
+      "length_matches": 0
+    },
+    "without_projection": {
+      "correct": 3920,
+      "count": 3920,
+      "em": 1.0,
+      "coverage": 1.0,
+      "length_matches": 3920
+    },
+    "induced_sync_grammar": {
+      "correct": 3920,
+      "count": 3920,
+      "em": 1.0,
+      "coverage": 1.0,
+      "length_matches": 3920
+    },
+    "ngram_retrieval": {
+      "correct": 0,
+      "count": 3920,
+      "em": 0.0,
+      "coverage": 1.0,
+      "length_matches": 0
+    },
+    "renamed_trace": {
+      "correct": 3920,
+      "count": 3920,
+      "em": 1.0,
+      "coverage": 1.0,
+      "length_matches": 3920
+    }
+  },
+  "fit_seconds": {
+    "trace": 0.7054308749999976,
+    "without_projection": 0.6698766250000006,
+    "induced_sync_grammar": 8.433820999999995,
+    "ngram_retrieval": 0.23903366599999742
+  },
+  "trace_rules": {
+    "lexicon": {
+      "walk": "I_WALK",
+      "jump": "I_JUMP",
+      "look": "I_LOOK",
+      "right": "I_TURN_RIGHT",
+      "run": "I_RUN",
+      "left": "I_TURN_LEFT"
+    },
+    "template_count": 800,
+    "new_projected_templates": 0,
+    "conflicting_templates": 0,
+    "infix": {
+      "after": {
+        "reverse": true,
+        "support": 8356
+      },
+      "and": {
+        "reverse": false,
+        "support": 8356
+      }
+    },
+    "repetition": [
+      {
+        "token": "twice",
+        "prefix": false,
+        "count": 2,
+        "support": 34
+      },
+      {
+        "token": "thrice",
+        "prefix": false,
+        "count": 3,
+        "support": 26
+      }
+    ],
+    "silent_slots": {
+      "turn": 12
+    }
+  },
+  "grammar_rules": 10,
+  "grammar_facts": 10,
+  "by_output_length": {
+    "24": {
+      "correct": 336,
+      "rows": 336
+    },
+    "25": {
+      "correct": 448,
+      "rows": 448
+    },
+    "26": {
+      "correct": 512,
+      "rows": 512
+    },
+    "27": {
+      "correct": 448,
+      "rows": 448
+    },
+    "28": {
+      "correct": 448,
+      "rows": 448
+    },
+    "30": {
+      "correct": 576,
+      "rows": 576
+    },
+    "32": {
+      "correct": 448,
+      "rows": 448
+    },
+    "33": {
+      "correct": 256,
+      "rows": 256
+    },
+    "36": {
+      "correct": 64,
+      "rows": 64
+    },
+    "40": {
+      "correct": 256,
+      "rows": 256
+    },
+    "48": {
+      "correct": 128,
+      "rows": 128
+    }
+  }
+}

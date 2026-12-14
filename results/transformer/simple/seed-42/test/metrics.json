@@ -1,0 +1,23 @@
+{
+  "rows": 4182,
+  "labeled": 4182,
+  "correct": 2206,
+  "accuracy": 0.5274988043998087,
+  "loss": null,
+  "truncated": 260,
+  "seed": 42,
+  "best_epoch": 9,
+  "parameters": 170058,
+  "minutes": 0.10523400833333334,
+  "threads": 2,
+  "max_actions": 64,
+  "eval_batch_size": 128,
+  "checkpoint": {
+    "path": "results/transformer/simple/seed-42/train/checkpoint.pt",
+    "sha256": "8c2c0320e488ccb96973dacef8a666b233915b128b4c54fc35b1a93b9e48fa31"
+  },
+  "test_input": {
+    "path": "data/scan/simple_split/tasks_test_simple.txt",
+    "sha256": "1fe1c8f5a19d0dc40e41bab94278f45f66f3dc415a978bd29855a23440610fc6"
+  }
+}

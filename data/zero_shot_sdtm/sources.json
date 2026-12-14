@@ -1,0 +1,77 @@
+{
+  "author_sha256": {
+    "data.py": "1fae1726886503c69976e681e416eeda2779e5fc193e30fe131560399c7f2ecf",
+    "hyperparameter_search/scan_hparams.yaml": "ca5c9fe9cd160889e95fccfa1e97e59d16bc5043bca52690560d363ae6dca78f",
+    "node.py": "28059dd630a1643eed9d02542826f1fad9d3d6e743af6b3d4d1ba34fb07b0e79",
+    "preprocessing/preprocess_scan.py": "58e8ff42b8184df6796f92ab9ea722505042a4c71910c0b2934c19a382def523",
+    "trainer.py": "9f54d8884e33607b4ac0a88c55b68c30f0e33d77ddc3f2aaf231e7d1a5dcbf39"
+  },
+  "files": {
+    "test": {
+      "flat_sha256": "c856c7898245dd1237d875bffcb11a1c1d69075098cca1934792523507047879",
+      "laud_gold_sha256": "256f77b425076dfd7c95f1a2ae1371f35ce1960166ff6e6bcacdac3fae7b27ac",
+      "max_tree_depth_with_unary_eob": {
+        "laud": 7,
+        "parsed": 7
+      },
+      "reconstructed_tree_jsonl_sha256": "9445301010127e5d1763e291ddd1346f703e79a42704785071d9c44dc6ab3219",
+      "rows": 7706
+    },
+    "train": {
+      "flat_sha256": "4ede4744cef372384eb7b90ecf5da8e8c544ccfefefe21d710fb30be6dd4a654",
+      "max_tree_depth_with_unary_eob": {
+        "laud": 7,
+        "parsed": 7
+      },
+      "reconstructed_tree_jsonl_sha256": "390d5b2530a0042964784b76b4202c60ef4b4a464dc8154c2a0902474c602b1f",
+      "rows": 9903
+    },
+    "validation": {
+      "flat_sha256": "5eeb3d5435b2d79bc1f6db6d32f8309d4382fbf2667b639c36a20374074054a0",
+      "max_tree_depth_with_unary_eob": {
+        "laud": 7,
+        "parsed": 7
+      },
+      "reconstructed_tree_jsonl_sha256": "446a054acd88b40c5f7fce84845f49bb5d4a776a6523ecd6fc752e2fa90f71ed",
+      "rows": 3300
+    }
+  },
+  "laud_encoding": "separate_to_leaves with shared action symbols and push_single_output_node_down=True, verified against released IID",
+  "raw_addprim_sha256": {
+    "test": "8147ae2651422c701162e174d9d66158daa57858a26b30317ac61797118ac7a5",
+    "train": "e3c78485692e028eed4205e1b8b3fd0e785ef2c12d45b5b89204dadf5b239e23"
+  },
+  "raw_train_rows": 14670,
+  "released_iid_tree_audit": {
+    "files": {
+      "test": {
+        "laud_sha256": "a1de8beb07e409b1783247dd9c8a4096ffa42bfc13167c80b419988a70ecdadd",
+        "parsed_sha256": "1972dc1273e1e150bf31eac98e6b625ce09a1752a4a1c3d492dafde04f102f84",
+        "rows": 4182
+      },
+      "train": {
+        "laud_sha256": "f728c9c55ef7ea5725240bdac00e032c634363b25942dc3d192768c174bcc68d",
+        "parsed_sha256": "d3a97700198b81f67eec4845ecbe1f5a5a0f7ce1508443c99528e51dd16cb6a5",
+        "rows": 16728
+      },
+      "validation": {
+        "laud_sha256": "f728c9c55ef7ea5725240bdac00e032c634363b25942dc3d192768c174bcc68d",
+        "parsed_sha256": "d3a97700198b81f67eec4845ecbe1f5a5a0f7ce1508443c99528e51dd16cb6a5",
+        "rows": 16728
+      }
+    },
+    "validation_is_train_copy": true
+  },
+  "removed_copies": 1467,
+  "removed_input": [
+    "jump"
+  ],
+  "scan_revision": "c4b756cbc010d75c912f16c42c8f15dc6b7e6c8f",
+  "sdtm_archive_sha256": "025572179fa15a8b71024ecadb34db4939a1f513d631b7d36f6758a3e5bda819",
+  "sdtm_revision": "de132183849256d76a31c6e1af25208402de2c1c",
+  "status": "reconstructed; pinned release contains IID trees, no zero_split files",
+  "tree_encoding": "separate_to_parsed, lowercase=True, default singleton handling",
+  "validation_fraction": 0.25,
+  "validation_seed": 42,
+  "zero_shot_pool_rows": 13203
+}

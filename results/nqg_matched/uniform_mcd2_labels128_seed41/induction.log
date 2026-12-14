@@ -1,0 +1,2012 @@
+REVISION='81f9869d0b94dc8496e5b4f303e870fed395bf5e' seed=41 HASH_SEED='0' CONFIG=InductionConfig(sample_size=500, max_iterations=10000, min_delta=0, terminal_codelength=32, non_terminal_codelength=1, parse_sample=10, allow_repeated_target_nts=True, seed_exact_match=True, balance_parens=True) memoize=True
+Added 128 seed rules for examples.
+Seed rules after adding exact match rules for sampled examples: 128.
+Updating rule 1 of 128.
+Updating rule 11 of 128.
+Updating rule 21 of 128.
+Updating rule 31 of 128.
+Updating rule 41 of 128.
+Updating rule 51 of 128.
+Updating rule 61 of 128.
+Updating rule 71 of 128.
+Updating rule 81 of 128.
+Updating rule 91 of 128.
+Updating rule 101 of 128.
+Updating rule 111 of 128.
+Updating rule 121 of 128.
+Updates complete.
+Iteration 0.
+Candidate rules:
+NT_1 around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 (990.0)
+NT_1 around right thrice ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT NT_1 (990.0)
+NT_1 after jump ### I_JUMP NT_1 (894.0)
+walk right thrice after NT_1 ### NT_1 I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (894.0)
+NT_1 and run around right ### NT_1 I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (126.0)
+Targets encoding delta for NT_1 around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1: -0.0
+Adding rule: NT_1 around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1
+Removing rule: walk around right thrice after look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 10.
+Updates complete.
+Iteration 1.
+Candidate rules:
+NT_1 around right thrice ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT NT_1 (990.0)
+NT_1 after jump ### I_JUMP NT_1 (894.0)
+walk right thrice after NT_1 ### NT_1 I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (894.0)
+jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP (288.0)
+NT_1 and run around right ### NT_1 I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (126.0)
+Targets encoding delta for NT_1 around right thrice ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT NT_1: -0.0
+Adding rule: NT_1 around right thrice ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT NT_1
+Removing rule: look around left thrice after jump around right thrice ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+Number of current_rules: 128
+Updating rule 1 of 3.
+Updates complete.
+Iteration 2.
+Candidate rules:
+NT_1 after jump ### I_JUMP NT_1 (894.0)
+walk right thrice after NT_1 ### NT_1 I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (894.0)
+walk opposite left twice after jump ### I_JUMP I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK (832.0)
+jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP (288.0)
+NT_1 and run around right ### NT_1 I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (126.0)
+Targets encoding delta for NT_1 after jump ### I_JUMP NT_1: -0.0
+Adding rule: NT_1 after jump ### I_JUMP NT_1
+Removing rule: walk around left thrice after jump ### I_JUMP I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 9.
+Updates complete.
+Iteration 3.
+Candidate rules:
+walk opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK (928.0)
+walk right thrice after NT_1 ### NT_1 I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (894.0)
+walk opposite left twice after jump ### I_JUMP I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK (832.0)
+jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP (288.0)
+NT_1 and run around right ### NT_1 I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (126.0)
+look around left thrice ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (96.0)
+Targets encoding delta for walk opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK: -0.0
+Adding rule: walk opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK
+Removing rule: walk opposite left twice after jump around right thrice ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 4.
+Updates complete.
+Iteration 4.
+Candidate rules:
+walk right thrice after NT_1 ### NT_1 I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (894.0)
+NT_1 after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (318.0)
+run left and NT_1 ### I_TURN_LEFT I_RUN NT_1 (318.0)
+walk opposite left and NT_1 ### NT_1 I_TURN_LEFT I_TURN_LEFT I_WALK (318.0)
+jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP (288.0)
+NT_1 and run around right ### NT_1 I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (126.0)
+look around left thrice ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (96.0)
+Targets encoding delta for walk right thrice after NT_1 ### NT_1 I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK: -0.0
+Adding rule: walk right thrice after NT_1 ### NT_1 I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+Removing rule: walk right thrice after walk around left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 2.
+Updates complete.
+Iteration 5.
+Candidate rules:
+jump around left ### I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP (320.0)
+NT_1 after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (318.0)
+run left and NT_1 ### I_TURN_LEFT I_RUN NT_1 (318.0)
+walk opposite left and NT_1 ### NT_1 I_TURN_LEFT I_TURN_LEFT I_WALK (318.0)
+jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP (288.0)
+NT_1 and run around right ### NT_1 I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (126.0)
+look around left thrice ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (96.0)
+Targets encoding delta for jump around left ### I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP: -0.0
+Adding rule: jump around left ### I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP
+Removing rule: walk right thrice after jump around left ### I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 4.
+Updates complete.
+Iteration 6.
+Candidate rules:
+look after NT_1 thrice ### NT_1 NT_1 NT_1 I_LOOK (860.0)
+run left thrice and NT_1 ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (350.0)
+NT_1 after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (318.0)
+run left and NT_1 ### I_TURN_LEFT I_RUN NT_1 (318.0)
+walk opposite left and NT_1 ### NT_1 I_TURN_LEFT I_TURN_LEFT I_WALK (318.0)
+jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP (288.0)
+NT_1 and run around right ### NT_1 I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (126.0)
+look around left thrice ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (96.0)
+Targets encoding delta for look after NT_1 thrice ### NT_1 NT_1 NT_1 I_LOOK: -0.0
+Adding rule: look after NT_1 thrice ### NT_1 NT_1 NT_1 I_LOOK
+Removing rule: look after jump around left thrice ### I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_LOOK
+Number of current_rules: 128
+Updating rule 1 of 2.
+Updates complete.
+Iteration 7.
+Candidate rules:
+run left thrice and NT_1 ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (350.0)
+NT_1 after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (318.0)
+run left and NT_1 ### I_TURN_LEFT I_RUN NT_1 (318.0)
+walk opposite left and NT_1 ### NT_1 I_TURN_LEFT I_TURN_LEFT I_WALK (318.0)
+jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP (288.0)
+look left ### I_TURN_LEFT I_LOOK (256.0)
+NT_1 and run around right ### NT_1 I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (126.0)
+look around left thrice ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (96.0)
+Targets encoding delta for run left thrice and NT_1 ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1: -0.0
+Adding rule: run left thrice and NT_1 ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1
+Removing rule: run left thrice and jump around left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP
+Number of current_rules: 128
+Updating rule 1 of 3.
+Updates complete.
+Iteration 8.
+Candidate rules:
+look opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_LOOK (320.0)
+walk left ### I_TURN_LEFT I_WALK (320.0)
+NT_1 after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (318.0)
+run left and NT_1 ### I_TURN_LEFT I_RUN NT_1 (318.0)
+walk opposite left and NT_1 ### NT_1 I_TURN_LEFT I_TURN_LEFT I_WALK (318.0)
+jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP (288.0)
+look left ### I_TURN_LEFT I_LOOK (256.0)
+NT_1 and run around right ### NT_1 I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (126.0)
+look around left thrice ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (96.0)
+Targets encoding delta for look opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_LOOK: -0.0
+Adding rule: look opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+Removing rule: run left thrice and look opposite right ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+Number of current_rules: 128
+Updating rule 1 of 8.
+Updates complete.
+Iteration 9.
+Candidate rules:
+walk left ### I_TURN_LEFT I_WALK (320.0)
+NT_1 after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (318.0)
+run left and NT_1 ### I_TURN_LEFT I_RUN NT_1 (318.0)
+walk opposite left and NT_1 ### NT_1 I_TURN_LEFT I_TURN_LEFT I_WALK (318.0)
+jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP (288.0)
+NT_1 opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 (286.0)
+NT_1 twice after look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK NT_1 NT_1 (285.0)
+NT_1 twice and run opposite left twice ### NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN (285.0)
+NT_1 twice and run opposite right ### NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_RUN (285.0)
+look left ### I_TURN_LEFT I_LOOK (256.0)
+NT_1 after jump opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_JUMP NT_1 (190.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+NT_1 and run around right ### NT_1 I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (126.0)
+Targets encoding delta for walk left ### I_TURN_LEFT I_WALK: -0.0
+Adding rule: walk left ### I_TURN_LEFT I_WALK
+Removing rule: run left thrice and walk left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 4.
+Updates complete.
+Iteration 10.
+Candidate rules:
+NT_1 after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (318.0)
+run left and NT_1 ### I_TURN_LEFT I_RUN NT_1 (318.0)
+walk opposite left and NT_1 ### NT_1 I_TURN_LEFT I_TURN_LEFT I_WALK (318.0)
+jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP (288.0)
+NT_1 opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 (286.0)
+NT_1 twice after look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK NT_1 NT_1 (285.0)
+NT_1 twice and run opposite left twice ### NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN (285.0)
+NT_1 twice and run opposite right ### NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_RUN (285.0)
+look left ### I_TURN_LEFT I_LOOK (256.0)
+NT_1 thrice after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn around left and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 after jump opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_JUMP NT_1 (190.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+Targets encoding delta for NT_1 after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1: -0.0
+Adding rule: NT_1 after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1
+Removing rule: walk opposite left twice after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 2.
+Updates complete.
+Iteration 11.
+Candidate rules:
+run left and NT_1 ### I_TURN_LEFT I_RUN NT_1 (318.0)
+walk opposite left and NT_1 ### NT_1 I_TURN_LEFT I_TURN_LEFT I_WALK (318.0)
+jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP (288.0)
+NT_1 opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 (286.0)
+NT_1 twice after look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK NT_1 NT_1 (285.0)
+NT_1 twice and run opposite left twice ### NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN (285.0)
+NT_1 twice and run opposite right ### NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_RUN (285.0)
+look left ### I_TURN_LEFT I_LOOK (256.0)
+walk left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (256.0)
+NT_1 thrice after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn around left and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 after jump opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_JUMP NT_1 (190.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+Targets encoding delta for run left and NT_1 ### I_TURN_LEFT I_RUN NT_1: -0.0
+Adding rule: run left and NT_1 ### I_TURN_LEFT I_RUN NT_1
+Removing rule: run left and walk opposite left twice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 2.
+Updates complete.
+Iteration 12.
+Candidate rules:
+walk opposite left and NT_1 ### NT_1 I_TURN_LEFT I_TURN_LEFT I_WALK (318.0)
+jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP (288.0)
+NT_1 opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 (286.0)
+NT_1 twice after look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK NT_1 NT_1 (285.0)
+NT_1 twice and run opposite left twice ### NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN (285.0)
+NT_1 twice and run opposite right ### NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_RUN (285.0)
+look left ### I_TURN_LEFT I_LOOK (256.0)
+walk left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (256.0)
+NT_1 thrice after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn around left and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 after jump opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_JUMP NT_1 (190.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+Targets encoding delta for walk opposite left and NT_1 ### NT_1 I_TURN_LEFT I_TURN_LEFT I_WALK: -0.0
+Adding rule: walk opposite left and NT_1 ### NT_1 I_TURN_LEFT I_TURN_LEFT I_WALK
+Removing rule: walk opposite left and walk opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 1.
+Updates complete.
+Iteration 13.
+Candidate rules:
+jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP (288.0)
+NT_1 opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 (286.0)
+NT_1 twice after look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK NT_1 NT_1 (285.0)
+NT_1 twice and run opposite left twice ### NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN (285.0)
+NT_1 twice and run opposite right ### NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_RUN (285.0)
+look left ### I_TURN_LEFT I_LOOK (256.0)
+walk left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (256.0)
+NT_1 thrice after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn around left and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 after jump opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_JUMP NT_1 (190.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+NT_1 and jump opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_JUMP (126.0)
+Targets encoding delta for jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP: -0.0
+Adding rule: jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP
+Removing rule: jump opposite right twice after look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP
+Number of current_rules: 128
+Updating rule 1 of 1.
+Updates complete.
+Iteration 14.
+Candidate rules:
+NT_1 opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 (286.0)
+NT_1 twice after look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK NT_1 NT_1 (285.0)
+NT_1 twice and run opposite left twice ### NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN (285.0)
+NT_1 twice and run opposite right ### NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_RUN (285.0)
+look left ### I_TURN_LEFT I_LOOK (256.0)
+walk left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (256.0)
+NT_1 thrice after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn around left and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 after jump opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_JUMP NT_1 (190.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+NT_1 and jump opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_JUMP (126.0)
+NT_1 and run around right ### NT_1 I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (126.0)
+Targets encoding delta for NT_1 opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1: -0.0
+Adding rule: NT_1 opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1
+Removing rule: look opposite right after jump opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+Number of current_rules: 128
+Updating rule 1 of 32.
+Updating rule 11 of 32.
+Updating rule 21 of 32.
+Updating rule 31 of 32.
+Updates complete.
+Iteration 15.
+Candidate rules:
+NT_1 twice after look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK NT_1 NT_1 (285.0)
+NT_1 twice and run opposite left twice ### NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN (285.0)
+NT_1 twice and run opposite right ### NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_RUN (285.0)
+look left ### I_TURN_LEFT I_LOOK (256.0)
+walk left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (256.0)
+NT_1 thrice after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn around left and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+jump right thrice after turn ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (128.0)
+look ### I_LOOK (128.0)
+look left thrice after turn ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (128.0)
+look opposite right and walk ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+Targets encoding delta for NT_1 twice after look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK NT_1 NT_1: -0.0
+Adding rule: NT_1 twice after look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK NT_1 NT_1
+Removing rule: look opposite right twice after look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+Number of current_rules: 128
+Updating rule 1 of 3.
+Updates complete.
+Iteration 16.
+Candidate rules:
+turn opposite left ### I_TURN_LEFT I_TURN_LEFT (480.0)
+NT_1 twice and run opposite left twice ### NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN (285.0)
+NT_1 twice and run opposite right ### NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_RUN (285.0)
+look left ### I_TURN_LEFT I_LOOK (256.0)
+walk left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (256.0)
+NT_1 thrice after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn around left and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+jump right thrice after turn ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (128.0)
+look ### I_LOOK (128.0)
+look left thrice after turn ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (128.0)
+look opposite right and walk ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_WALK (128.0)
+Targets encoding delta for turn opposite left ### I_TURN_LEFT I_TURN_LEFT: -0.0
+Adding rule: turn opposite left ### I_TURN_LEFT I_TURN_LEFT
+Removing rule: turn opposite left twice after look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+Number of current_rules: 128
+Updating rule 1 of 6.
+Updates complete.
+Iteration 17.
+Candidate rules:
+NT_1 twice and run opposite left twice ### NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN (285.0)
+NT_1 twice and run opposite right ### NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_RUN (285.0)
+look left ### I_TURN_LEFT I_LOOK (256.0)
+walk left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (256.0)
+NT_1 thrice after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn around left and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 twice after look thrice ### I_LOOK I_LOOK I_LOOK NT_1 NT_1 (221.0)
+NT_1 twice and look left thrice ### NT_1 NT_1 I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (221.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN NT_1 (158.0)
+turn left after NT_1 ### NT_1 I_TURN_LEFT (158.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (158.0)
+Targets encoding delta for NT_1 twice and run opposite left twice ### NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN: -0.0
+Adding rule: NT_1 twice and run opposite left twice ### NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN
+Removing rule: look opposite right twice and run opposite left twice ### I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN
+Number of current_rules: 128
+Updating rule 1 of 1.
+Updates complete.
+Iteration 18.
+Candidate rules:
+NT_1 twice and run opposite right ### NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_RUN (285.0)
+look left ### I_TURN_LEFT I_LOOK (256.0)
+walk left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (256.0)
+NT_1 thrice after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn around left and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 twice after look thrice ### I_LOOK I_LOOK I_LOOK NT_1 NT_1 (221.0)
+NT_1 twice and look left thrice ### NT_1 NT_1 I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (221.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN NT_1 (158.0)
+turn left after NT_1 ### NT_1 I_TURN_LEFT (158.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (158.0)
+jump right thrice after turn ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (128.0)
+Targets encoding delta for NT_1 twice and run opposite right ### NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_RUN: -0.0
+Adding rule: NT_1 twice and run opposite right ### NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_RUN
+Removing rule: look opposite right twice and run opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_RUN
+Number of current_rules: 128
+Updating rule 1 of 1.
+Updates complete.
+Iteration 19.
+Candidate rules:
+look left ### I_TURN_LEFT I_LOOK (256.0)
+walk left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (256.0)
+NT_1 thrice after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn around left and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 twice after look thrice ### I_LOOK I_LOOK I_LOOK NT_1 NT_1 (221.0)
+NT_1 twice and look left thrice ### NT_1 NT_1 I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (221.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN NT_1 (158.0)
+turn left after NT_1 ### NT_1 I_TURN_LEFT (158.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (158.0)
+jump right thrice after turn ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (128.0)
+look ### I_LOOK (128.0)
+Targets encoding delta for look left ### I_TURN_LEFT I_LOOK: -0.0
+Adding rule: look left ### I_TURN_LEFT I_LOOK
+Removing rule: look after look left thrice ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_LOOK
+Number of current_rules: 128
+Updating rule 1 of 11.
+Updating rule 11 of 11.
+Updates complete.
+Iteration 20.
+Candidate rules:
+look opposite left after NT_1 thrice ### NT_1 NT_1 NT_1 I_TURN_LEFT NT_1 (315.0)
+walk left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (256.0)
+NT_1 thrice after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+NT_1 thrice after turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn around left and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+turn opposite left twice and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 twice after look thrice ### I_LOOK I_LOOK I_LOOK NT_1 NT_1 (221.0)
+NT_1 twice and look left thrice ### NT_1 NT_1 I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (221.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN NT_1 (158.0)
+turn left after NT_1 ### NT_1 I_TURN_LEFT (158.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (158.0)
+Targets encoding delta for look opposite left after NT_1 thrice ### NT_1 NT_1 NT_1 I_TURN_LEFT NT_1: -0.0
+Adding rule: look opposite left after NT_1 thrice ### NT_1 NT_1 NT_1 I_TURN_LEFT NT_1
+Removing rule: look opposite left after look left thrice ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK
+Number of current_rules: 128
+Updating rule 1 of 1.
+Updates complete.
+Iteration 21.
+Candidate rules:
+walk left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (256.0)
+NT_1 thrice after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+NT_1 thrice after turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn around left and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+turn opposite left twice and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 twice after look thrice ### I_LOOK I_LOOK I_LOOK NT_1 NT_1 (221.0)
+NT_1 twice and look left thrice ### NT_1 NT_1 I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (221.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN NT_1 (158.0)
+turn left after NT_1 ### NT_1 I_TURN_LEFT (158.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (158.0)
+jump right thrice after turn ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (128.0)
+Targets encoding delta for walk left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK: -0.0
+Adding rule: walk left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+Removing rule: walk left thrice after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 2.
+Updates complete.
+Iteration 22.
+Candidate rules:
+turn around left and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 (286.0)
+NT_1 thrice ### NT_1 NT_1 NT_1 (252.0)
+NT_1 thrice after turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn around left and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+turn opposite left twice and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 twice after look thrice ### I_LOOK I_LOOK I_LOOK NT_1 NT_1 (221.0)
+NT_1 twice and look left thrice ### NT_1 NT_1 I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (221.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN NT_1 (158.0)
+turn left after NT_1 ### NT_1 I_TURN_LEFT (158.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (158.0)
+jump right thrice after turn ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (128.0)
+Targets encoding delta for turn around left and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1: -0.0
+Adding rule: turn around left and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1
+Removing rule: turn around left and walk left thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 3.
+Updates complete.
+Iteration 23.
+Candidate rules:
+walk around right thrice ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (256.0)
+NT_1 thrice ### NT_1 NT_1 NT_1 (252.0)
+NT_1 thrice after turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn opposite left twice and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 twice after look thrice ### I_LOOK I_LOOK I_LOOK NT_1 NT_1 (221.0)
+NT_1 twice and look left thrice ### NT_1 NT_1 I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (221.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN NT_1 (158.0)
+turn left after NT_1 ### NT_1 I_TURN_LEFT (158.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (158.0)
+jump right thrice after turn ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (128.0)
+look ### I_LOOK (128.0)
+Targets encoding delta for walk around right thrice ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK: -0.0
+Adding rule: walk around right thrice ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+Removing rule: turn around left and walk around right thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 4.
+Updates complete.
+Iteration 24.
+Candidate rules:
+NT_1 after look ### I_LOOK NT_1 (894.0)
+NT_1 and jump ### NT_1 I_JUMP (894.0)
+run thrice after NT_1 ### NT_1 I_RUN I_RUN I_RUN (894.0)
+NT_1 thrice ### NT_1 NT_1 NT_1 (252.0)
+NT_1 thrice after turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn opposite left twice and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 twice after look thrice ### I_LOOK I_LOOK I_LOOK NT_1 NT_1 (221.0)
+NT_1 twice and look left thrice ### NT_1 NT_1 I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (221.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN NT_1 (158.0)
+turn left after NT_1 ### NT_1 I_TURN_LEFT (158.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (158.0)
+Targets encoding delta for NT_1 after look ### I_LOOK NT_1: -0.0
+Adding rule: NT_1 after look ### I_LOOK NT_1
+Removing rule: walk around right thrice after look ### I_LOOK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+Number of current_rules: 128
+Updating rule 1 of 9.
+Updates complete.
+Iteration 25.
+Candidate rules:
+NT_1 and jump ### NT_1 I_JUMP (894.0)
+run thrice after NT_1 ### NT_1 I_RUN I_RUN I_RUN (894.0)
+NT_1 thrice ### NT_1 NT_1 NT_1 (252.0)
+NT_1 thrice after turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn opposite left twice and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 twice after look thrice ### I_LOOK I_LOOK I_LOOK NT_1 NT_1 (221.0)
+NT_1 twice and look left thrice ### NT_1 NT_1 I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (221.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN NT_1 (158.0)
+turn left after NT_1 ### NT_1 I_TURN_LEFT (158.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (158.0)
+jump right thrice after turn ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (128.0)
+Targets encoding delta for NT_1 and jump ### NT_1 I_JUMP: -1.3
+Targets encoding delta for run thrice after NT_1 ### NT_1 I_RUN I_RUN I_RUN: -0.0
+Adding rule: run thrice after NT_1 ### NT_1 I_RUN I_RUN I_RUN
+Removing rule: run thrice after walk around right thrice ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_RUN I_RUN I_RUN
+Number of current_rules: 128
+Updating rule 1 of 3.
+Updates complete.
+Iteration 26.
+Candidate rules:
+NT_1 and jump ### NT_1 I_JUMP (894.0)
+NT_1 thrice ### NT_1 NT_1 NT_1 (252.0)
+NT_1 thrice after turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn opposite left twice and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 twice after look thrice ### I_LOOK I_LOOK I_LOOK NT_1 NT_1 (221.0)
+NT_1 twice and look left thrice ### NT_1 NT_1 I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (221.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (192.0)
+turn left thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (192.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN NT_1 (158.0)
+turn left after NT_1 ### NT_1 I_TURN_LEFT (158.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (158.0)
+Targets encoding delta for NT_1 and jump ### NT_1 I_JUMP: -1.3
+Adding rule: NT_1 and jump ### NT_1 I_JUMP
+Removing rule: walk around right thrice and jump ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_JUMP
+Number of current_rules: 128
+Updating rule 1 of 12.
+Updating rule 11 of 12.
+Updates complete.
+Iteration 27.
+Candidate rules:
+NT_1 thrice ### NT_1 NT_1 NT_1 (252.0)
+NT_1 thrice after turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1 (252.0)
+turn opposite left twice and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 twice after look thrice ### I_LOOK I_LOOK I_LOOK NT_1 NT_1 (221.0)
+NT_1 twice and look left thrice ### NT_1 NT_1 I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (221.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (192.0)
+turn left thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (192.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN NT_1 (158.0)
+turn left after NT_1 ### NT_1 I_TURN_LEFT (158.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (158.0)
+jump right thrice after turn ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (128.0)
+Targets encoding delta for NT_1 thrice ### NT_1 NT_1 NT_1: -5.9
+Targets encoding delta for NT_1 thrice after turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1: -0.0
+Adding rule: NT_1 thrice after turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1
+Removing rule: look left thrice after turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+Number of current_rules: 128
+Updating rule 1 of 2.
+Updates complete.
+Iteration 28.
+Candidate rules:
+jump right ### I_TURN_RIGHT I_JUMP (352.0)
+NT_1 thrice ### NT_1 NT_1 NT_1 (252.0)
+turn opposite left twice and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 twice after look thrice ### I_LOOK I_LOOK I_LOOK NT_1 NT_1 (221.0)
+NT_1 twice and look left thrice ### NT_1 NT_1 I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (221.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (192.0)
+turn left thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (192.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN NT_1 (158.0)
+turn left after NT_1 ### NT_1 I_TURN_LEFT (158.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (158.0)
+NT_1 thrice after turn ### NT_1 NT_1 NT_1 (128.0)
+Targets encoding delta for jump right ### I_TURN_RIGHT I_JUMP: -0.0
+Adding rule: jump right ### I_TURN_RIGHT I_JUMP
+Removing rule: jump right thrice after turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP
+Number of current_rules: 128
+Updating rule 1 of 4.
+Updates complete.
+Iteration 29.
+Candidate rules:
+jump left after NT_1 ### NT_1 I_TURN_LEFT I_JUMP (414.0)
+NT_1 thrice ### NT_1 NT_1 NT_1 (252.0)
+NT_1 thrice after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 NT_1 NT_1 (252.0)
+run twice after NT_1 thrice ### NT_1 NT_1 NT_1 I_RUN I_RUN (252.0)
+turn opposite left twice and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 twice after look thrice ### I_LOOK I_LOOK I_LOOK NT_1 NT_1 (221.0)
+NT_1 twice and look left thrice ### NT_1 NT_1 I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (221.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (192.0)
+turn left thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (192.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN NT_1 (158.0)
+turn left after NT_1 ### NT_1 I_TURN_LEFT (158.0)
+Targets encoding delta for jump left after NT_1 ### NT_1 I_TURN_LEFT I_JUMP: -0.0
+Adding rule: jump left after NT_1 ### NT_1 I_TURN_LEFT I_JUMP
+Removing rule: jump left after look left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_JUMP
+Removing rule: jump left after jump right ### I_TURN_RIGHT I_JUMP I_TURN_LEFT I_JUMP
+Number of current_rules: 127
+Updating rule 1 of 2.
+Updates complete.
+Iteration 30.
+Candidate rules:
+NT_1 thrice ### NT_1 NT_1 NT_1 (252.0)
+NT_1 thrice after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 NT_1 NT_1 (252.0)
+run twice after NT_1 thrice ### NT_1 NT_1 NT_1 I_RUN I_RUN (252.0)
+turn opposite left twice and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 NT_1 NT_1 (252.0)
+NT_1 twice after look thrice ### I_LOOK I_LOOK I_LOOK NT_1 NT_1 (221.0)
+NT_1 twice and look left thrice ### NT_1 NT_1 I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (221.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (192.0)
+turn left thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (192.0)
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (190.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (190.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (190.0)
+jump thrice ### I_JUMP I_JUMP I_JUMP (160.0)
+run right thrice ### I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (160.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN NT_1 (158.0)
+turn left after NT_1 ### NT_1 I_TURN_LEFT (158.0)
+Targets encoding delta for NT_1 thrice ### NT_1 NT_1 NT_1: -0.0
+Adding rule: NT_1 thrice ### NT_1 NT_1 NT_1
+Removing rule: walk left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+Number of current_rules: 127
+Updating rule 1 of 48.
+Updating rule 11 of 48.
+Updating rule 21 of 48.
+Updating rule 31 of 48.
+Updating rule 41 of 48.
+Updates complete.
+Iteration 31.
+Candidate rules:
+NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (1406.0)
+NT_1 and jump around left ### NT_1 I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP (894.0)
+look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (640.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+run right ### I_TURN_RIGHT I_RUN (320.0)
+run left thrice after run left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (288.0)
+turn left ### I_TURN_LEFT (288.0)
+NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK (286.0)
+run twice after NT_1 ### NT_1 I_RUN I_RUN (286.0)
+turn opposite left twice and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 (286.0)
+jump ### I_JUMP (256.0)
+NT_1 thrice after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 NT_1 NT_1 (252.0)
+run twice after NT_1 thrice ### NT_1 NT_1 NT_1 I_RUN I_RUN (252.0)
+Targets encoding delta for NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1: -0.0
+Adding rule: NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1
+Removing rule: look opposite right after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+Removing rule: jump right thrice after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP
+Number of current_rules: 126
+Updating rule 1 of 4.
+Updates complete.
+Iteration 32.
+Candidate rules:
+jump ### I_JUMP (1376.0)
+turn left thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (1312.0)
+look right ### I_TURN_RIGHT I_LOOK (1088.0)
+jump opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_JUMP (928.0)
+look right thrice ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (928.0)
+NT_1 and jump around left ### NT_1 I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP (894.0)
+look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (640.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+run right ### I_TURN_RIGHT I_RUN (320.0)
+run left thrice after run left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (288.0)
+turn left ### I_TURN_LEFT (288.0)
+NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK (286.0)
+run twice after NT_1 ### NT_1 I_RUN I_RUN (286.0)
+Targets encoding delta for jump ### I_JUMP: -4.2
+Adding rule: jump ### I_JUMP
+Removing rule: run left and jump thrice ### I_TURN_LEFT I_RUN I_JUMP I_JUMP I_JUMP
+Removing rule: jump opposite right after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_JUMP
+Number of current_rules: 125
+Updating rule 1 of 34.
+Updating rule 11 of 34.
+Updating rule 21 of 34.
+Updating rule 31 of 34.
+Updates complete.
+Iteration 33.
+Candidate rules:
+turn left thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (1312.0)
+look right ### I_TURN_RIGHT I_LOOK (1088.0)
+look right thrice ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (928.0)
+NT_1 and jump around left ### NT_1 I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP (894.0)
+NT_1 and jump around right ### NT_1 I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (894.0)
+look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (640.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+run right ### I_TURN_RIGHT I_RUN (320.0)
+run left thrice after run left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (288.0)
+turn left ### I_TURN_LEFT (288.0)
+NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK (286.0)
+run twice after NT_1 ### NT_1 I_RUN I_RUN (286.0)
+Targets encoding delta for turn left thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT: -0.0
+Adding rule: turn left thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+Removing rule: run thrice after turn left thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_RUN I_RUN I_RUN
+Removing rule: turn left thrice after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+Number of current_rules: 124
+Updating rule 1 of 2.
+Updates complete.
+Iteration 34.
+Candidate rules:
+look right ### I_TURN_RIGHT I_LOOK (1088.0)
+look right thrice ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (928.0)
+NT_1 and jump around left ### NT_1 I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP (894.0)
+NT_1 and jump around right ### NT_1 I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (894.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (734.0)
+look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (640.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+run right ### I_TURN_RIGHT I_RUN (320.0)
+run left thrice after run left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (288.0)
+NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK (286.0)
+run twice after NT_1 ### NT_1 I_RUN I_RUN (286.0)
+turn opposite left twice and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 (286.0)
+Targets encoding delta for look right ### I_TURN_RIGHT I_LOOK: -0.0
+Adding rule: look right ### I_TURN_RIGHT I_LOOK
+Removing rule: look right thrice after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK
+Number of current_rules: 124
+Updating rule 1 of 7.
+Updates complete.
+Iteration 35.
+Candidate rules:
+run around left thrice and NT_1 ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (1182.0)
+NT_1 and jump around left ### NT_1 I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP (894.0)
+NT_1 and jump around right ### NT_1 I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (894.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (734.0)
+look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (640.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+run right ### I_TURN_RIGHT I_RUN (320.0)
+run left thrice after run left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (288.0)
+NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK (286.0)
+run twice after NT_1 ### NT_1 I_RUN I_RUN (286.0)
+turn opposite left twice and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 (286.0)
+NT_1 twice after look ### I_LOOK NT_1 NT_1 (285.0)
+Targets encoding delta for run around left thrice and NT_1 ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1: -0.0
+Adding rule: run around left thrice and NT_1 ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1
+Removing rule: run around left thrice and look left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_LOOK
+Removing rule: run around left thrice and look right ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_LOOK
+Number of current_rules: 123
+Updating rule 1 of 1.
+Updates complete.
+Iteration 36.
+Candidate rules:
+NT_1 and jump around left ### NT_1 I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP (894.0)
+NT_1 and jump around right ### NT_1 I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (894.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (734.0)
+look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (640.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+run right ### I_TURN_RIGHT I_RUN (320.0)
+run left thrice after run left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (288.0)
+NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK (286.0)
+run twice after NT_1 ### NT_1 I_RUN I_RUN (286.0)
+turn opposite left twice and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 (286.0)
+NT_1 twice after look ### I_LOOK NT_1 NT_1 (285.0)
+NT_1 twice and turn around left ### NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (285.0)
+Targets encoding delta for NT_1 and jump around left ### NT_1 I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP: -0.4150374992788439
+Targets encoding delta for NT_1 and jump around right ### NT_1 I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP: -0.0
+Adding rule: NT_1 and jump around right ### NT_1 I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP
+Removing rule: jump around right thrice and jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP
+Number of current_rules: 123
+Updating rule 1 of 3.
+Updates complete.
+Iteration 37.
+Candidate rules:
+NT_1 and jump around left ### NT_1 I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP (894.0)
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (734.0)
+look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (640.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (384.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+run right ### I_TURN_RIGHT I_RUN (320.0)
+run left thrice after run left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (288.0)
+NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK (286.0)
+run twice after NT_1 ### NT_1 I_RUN I_RUN (286.0)
+turn opposite left twice and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 (286.0)
+NT_1 twice after look ### I_LOOK NT_1 NT_1 (285.0)
+Targets encoding delta for NT_1 and jump around left ### NT_1 I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP: -0.4150374992788439
+Adding rule: NT_1 and jump around left ### NT_1 I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP
+Removing rule: jump around left thrice and jump around left ### I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP
+Number of current_rules: 123
+Updating rule 1 of 1.
+Updates complete.
+Iteration 38.
+Candidate rules:
+walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1 (734.0)
+look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (640.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+NT_1 and NT_2 ### NT_1 NT_2 (448.0)
+look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (384.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+run right ### I_TURN_RIGHT I_RUN (320.0)
+run left thrice after run left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (288.0)
+NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK (286.0)
+run twice after NT_1 ### NT_1 I_RUN I_RUN (286.0)
+turn opposite left twice and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 (286.0)
+NT_1 twice after look ### I_LOOK NT_1 NT_1 (285.0)
+Targets encoding delta for walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1: -0.0
+Adding rule: walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1
+Removing rule: walk opposite right twice and turn left thrice ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+Removing rule: walk opposite right twice and look opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+Number of current_rules: 122
+Updating rule 1 of 2.
+Updates complete.
+Iteration 39.
+Candidate rules:
+run right ### I_TURN_RIGHT I_RUN (800.0)
+look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (640.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+NT_1 and NT_2 ### NT_1 NT_2 (448.0)
+look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (384.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+run left thrice after run left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (288.0)
+NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK (286.0)
+run twice after NT_1 ### NT_1 I_RUN I_RUN (286.0)
+turn opposite left twice and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 (286.0)
+NT_1 twice after look ### I_LOOK NT_1 NT_1 (285.0)
+NT_1 twice and turn around left ### NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (285.0)
+Targets encoding delta for run right ### I_TURN_RIGHT I_RUN: -1.0
+Adding rule: run right ### I_TURN_RIGHT I_RUN
+Removing rule: walk opposite right twice and run right ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_RUN
+Removing rule: jump left after run right thrice ### I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_LEFT I_JUMP
+Number of current_rules: 121
+Updating rule 1 of 9.
+Updates complete.
+Iteration 40.
+Candidate rules:
+look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK (640.0)
+NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK (574.0)
+walk right after NT_1 ### NT_1 I_TURN_RIGHT I_WALK (574.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+NT_1 and NT_2 ### NT_1 NT_2 (448.0)
+look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (384.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+run left thrice after run left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (288.0)
+look left and NT_1 ### I_TURN_LEFT I_LOOK NT_1 (286.0)
+run twice after NT_1 ### NT_1 I_RUN I_RUN (286.0)
+turn opposite left twice and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 (286.0)
+NT_1 twice after look ### I_LOOK NT_1 NT_1 (285.0)
+Targets encoding delta for look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK: -0.0
+Adding rule: look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+Removing rule: look around left thrice after jump ### I_JUMP I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+Number of current_rules: 121
+Updating rule 1 of 7.
+Updates complete.
+Iteration 41.
+Candidate rules:
+NT_1 and turn right ### NT_1 I_TURN_RIGHT (894.0)
+look opposite left twice and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 I_TURN_LEFT I_LOOK (894.0)
+walk after NT_1 ### NT_1 I_WALK (894.0)
+NT_1 thrice and turn right ### NT_1 NT_1 NT_1 I_TURN_RIGHT (860.0)
+look opposite left twice and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 NT_1 NT_1 I_TURN_LEFT I_LOOK (860.0)
+walk after NT_1 thrice ### NT_1 NT_1 NT_1 I_WALK (860.0)
+NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK (574.0)
+walk right after NT_1 ### NT_1 I_TURN_RIGHT I_WALK (574.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+NT_1 and NT_2 ### NT_1 NT_2 (448.0)
+look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (384.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+Targets encoding delta for NT_1 and turn right ### NT_1 I_TURN_RIGHT: -0.0
+Adding rule: NT_1 and turn right ### NT_1 I_TURN_RIGHT
+Removing rule: look around left thrice and turn right ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_RIGHT
+Number of current_rules: 121
+Updating rule 1 of 1.
+Updates complete.
+Iteration 42.
+Candidate rules:
+look opposite left twice and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 I_TURN_LEFT I_LOOK (894.0)
+walk after NT_1 ### NT_1 I_WALK (894.0)
+look opposite left twice and NT_1 thrice ### I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 NT_1 NT_1 I_TURN_LEFT I_LOOK (860.0)
+walk after NT_1 thrice ### NT_1 NT_1 NT_1 I_WALK (860.0)
+NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK (574.0)
+walk right after NT_1 ### NT_1 I_TURN_RIGHT I_WALK (574.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+NT_1 and NT_2 ### NT_1 NT_2 (448.0)
+look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (384.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+NT_1 and look ### NT_1 I_LOOK (350.0)
+jump opposite left and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_JUMP NT_1 (350.0)
+Targets encoding delta for look opposite left twice and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 I_TURN_LEFT I_LOOK: -1.0
+Targets encoding delta for walk after NT_1 ### NT_1 I_WALK: -1.0
+Adding rule: look opposite left twice and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 I_TURN_LEFT I_LOOK
+Removing rule: look opposite left twice and look around left thrice ### I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+Number of current_rules: 121
+Updating rule 1 of 2.
+Updates complete.
+Iteration 43.
+Candidate rules:
+walk after NT_1 ### NT_1 I_WALK (894.0)
+walk after NT_1 thrice ### NT_1 NT_1 NT_1 I_WALK (860.0)
+NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK (574.0)
+walk right after NT_1 ### NT_1 I_TURN_RIGHT I_WALK (574.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+NT_1 and NT_2 ### NT_1 NT_2 (448.0)
+look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (384.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+NT_1 and look ### NT_1 I_LOOK (350.0)
+jump opposite left and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_JUMP NT_1 (350.0)
+run around left and NT_1 ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (350.0)
+run left thrice after run left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (288.0)
+Targets encoding delta for walk after NT_1 ### NT_1 I_WALK: -1.0
+Adding rule: walk after NT_1 ### NT_1 I_WALK
+Removing rule: walk after look around left thrice ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_WALK
+Number of current_rules: 121
+Updating rule 1 of 1.
+Updates complete.
+Iteration 44.
+Candidate rules:
+NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK (574.0)
+walk right after NT_1 ### NT_1 I_TURN_RIGHT I_WALK (574.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+NT_1 and NT_2 ### NT_1 NT_2 (448.0)
+look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (384.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+NT_1 and look ### NT_1 I_LOOK (350.0)
+jump opposite left and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_JUMP NT_1 (350.0)
+run around left and NT_1 ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (350.0)
+run left thrice after run left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (288.0)
+look left and NT_1 ### I_TURN_LEFT I_LOOK NT_1 (286.0)
+run twice after NT_1 ### NT_1 I_RUN I_RUN (286.0)
+Targets encoding delta for NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK: -0.0
+Adding rule: NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK
+Removing rule: run right and look left ### I_TURN_RIGHT I_RUN I_TURN_LEFT I_LOOK
+Removing rule: look left thrice and look left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+Number of current_rules: 120
+Updating rule 1 of 2.
+Updates complete.
+Iteration 45.
+Candidate rules:
+NT_1 and NT_2 ### NT_1 NT_2 (610.0)
+walk right after NT_1 ### NT_1 I_TURN_RIGHT I_WALK (574.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (384.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+NT_1 and look ### NT_1 I_LOOK (350.0)
+jump opposite left and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_JUMP NT_1 (350.0)
+run around left and NT_1 ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1 (350.0)
+run left thrice after run left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (288.0)
+look left and NT_1 ### I_TURN_LEFT I_LOOK NT_1 (286.0)
+run twice after NT_1 ### NT_1 I_RUN I_RUN (286.0)
+turn opposite left twice and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1 (286.0)
+Targets encoding delta for NT_1 and NT_2 ### NT_1 NT_2: -0.0
+Adding rule: NT_1 and NT_2 ### NT_1 NT_2
+Removing rule: NT_1 and jump around left ### NT_1 I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP
+Removing rule: NT_1 and jump ### NT_1 I_JUMP
+Removing rule: NT_1 and look left ### NT_1 I_TURN_LEFT I_LOOK
+Number of current_rules: 118
+Updating rule 1 of 63.
+Can now generate: look right and run right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_RUN.
+Updating rule 11 of 63.
+Updating rule 21 of 63.
+Can now generate: walk left and jump opposite right ### I_TURN_LEFT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_JUMP.
+Updating rule 31 of 63.
+Can now generate: look left and run right thrice ### I_TURN_LEFT I_LOOK I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN.
+Updating rule 41 of 63.
+Updating rule 51 of 63.
+Updating rule 61 of 63.
+Can now generate: jump and look right ### I_JUMP I_TURN_RIGHT I_LOOK.
+Updates complete.
+Iteration 46.
+Candidate rules:
+run around left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (1314.0)
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (1056.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+walk ### I_WALK (576.0)
+walk right after NT_1 ### NT_1 I_TURN_RIGHT I_WALK (574.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk right ### I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+turn around left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (482.0)
+jump opposite left ### I_TURN_LEFT I_TURN_LEFT I_JUMP (384.0)
+look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (384.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (384.0)
+run left ### I_TURN_LEFT I_RUN (356.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+NT_1 and look ### NT_1 I_LOOK (350.0)
+Targets encoding delta for run around left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN: -0.0
+Adding rule: run around left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN
+Removing rule: run around left thrice and NT_1 ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1
+Removing rule: run around left and look around left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+Number of current_rules: 113
+Updating rule 1 of 4.
+Updates complete.
+Iteration 47.
+Candidate rules:
+walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (1792.0)
+NT_1 after NT_2 ### NT_2 NT_1 (992.0)
+NT_1 and walk around right ### NT_1 I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK (862.0)
+NT_1 after NT_2 thrice ### NT_2 NT_2 NT_2 NT_1 (860.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+walk ### I_WALK (576.0)
+walk right after NT_1 ### NT_1 I_TURN_RIGHT I_WALK (574.0)
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (544.0)
+walk right ### I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+turn around left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (482.0)
+jump opposite left ### I_TURN_LEFT I_TURN_LEFT I_JUMP (384.0)
+look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (384.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (384.0)
+run left ### I_TURN_LEFT I_RUN (356.0)
+Targets encoding delta for walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK: -2.0
+Adding rule: walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+Removing rule: look left and walk around right ### I_TURN_LEFT I_LOOK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+Removing rule: run around left and walk around right ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+Removing rule: walk around right thrice ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+Number of current_rules: 111
+Updating rule 1 of 3.
+Updates complete.
+Iteration 48.
+Candidate rules:
+walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK (1280.0)
+look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (1120.0)
+NT_1 after NT_2 ### NT_2 NT_1 (992.0)
+NT_1 after NT_2 thrice ### NT_2 NT_2 NT_2 NT_1 (860.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+walk ### I_WALK (576.0)
+walk right after NT_1 ### NT_1 I_TURN_RIGHT I_WALK (574.0)
+walk right ### I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+turn around left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (482.0)
+jump opposite left ### I_TURN_LEFT I_TURN_LEFT I_JUMP (384.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (384.0)
+run left ### I_TURN_LEFT I_RUN (356.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+NT_1 and look ### NT_1 I_LOOK (350.0)
+Targets encoding delta for walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK: -1.0
+Adding rule: walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+Removing rule: walk around right and walk around left ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+Removing rule: walk around left thrice ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+Number of current_rules: 110
+Updating rule 1 of 5.
+Updates complete.
+Iteration 49.
+Candidate rules:
+look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (1120.0)
+NT_1 after NT_2 ### NT_2 NT_1 (992.0)
+jump opposite left ### I_TURN_LEFT I_TURN_LEFT I_JUMP (960.0)
+jump opposite left and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_JUMP NT_1 (926.0)
+NT_1 after NT_2 thrice ### NT_2 NT_2 NT_2 NT_1 (860.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+walk ### I_WALK (576.0)
+walk right after NT_1 ### NT_1 I_TURN_RIGHT I_WALK (574.0)
+walk right ### I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+turn around left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (482.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (384.0)
+run left ### I_TURN_LEFT I_RUN (356.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+NT_1 after walk opposite left ### I_TURN_LEFT NT_1 I_TURN_LEFT I_WALK (350.0)
+Targets encoding delta for look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK: -0.0
+Adding rule: look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK
+Removing rule: look around right and jump around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP
+Removing rule: walk around right and look around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK
+Number of current_rules: 109
+Updating rule 1 of 8.
+Updates complete.
+Iteration 50.
+Candidate rules:
+NT_1 after NT_2 ### NT_2 NT_1 (992.0)
+jump opposite left ### I_TURN_LEFT I_TURN_LEFT I_JUMP (960.0)
+jump opposite left and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_JUMP NT_1 (926.0)
+jump after NT_1 ### NT_1 I_JUMP (894.0)
+run opposite left twice after NT_1 ### NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN (894.0)
+NT_1 after NT_2 thrice ### NT_2 NT_2 NT_2 NT_1 (860.0)
+jump after NT_1 thrice ### NT_1 NT_1 NT_1 I_JUMP (860.0)
+run opposite left twice after NT_1 thrice ### NT_1 NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN (860.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+walk ### I_WALK (576.0)
+walk right after NT_1 ### NT_1 I_TURN_RIGHT I_WALK (574.0)
+walk right ### I_TURN_RIGHT I_WALK (544.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+turn around left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (482.0)
+Targets encoding delta for NT_1 after NT_2 ### NT_2 NT_1: -0.0
+Adding rule: NT_1 after NT_2 ### NT_2 NT_1
+Removing rule: NT_1 after run around left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1
+Removing rule: NT_1 after jump ### I_JUMP NT_1
+Number of current_rules: 108
+Updating rule 1 of 35.
+Updating rule 11 of 35.
+Updating rule 21 of 35.
+Updating rule 31 of 35.
+Can now generate: jump thrice after walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_JUMP I_JUMP I_JUMP.
+Can now generate: jump after look around right thrice ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_JUMP.
+Updates complete.
+Iteration 51.
+Candidate rules:
+run opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN (1632.0)
+walk right ### I_TURN_RIGHT I_WALK (1602.0)
+jump opposite left ### I_TURN_LEFT I_TURN_LEFT I_JUMP (1536.0)
+run around right ### I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (1440.0)
+jump opposite left and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_JUMP NT_1 (926.0)
+run opposite left twice after NT_1 ### NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN (894.0)
+run opposite left twice after NT_1 thrice ### NT_1 NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN (860.0)
+walk ### I_WALK (674.0)
+run twice ### I_RUN I_RUN (608.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+walk right after NT_1 ### NT_1 I_TURN_RIGHT I_WALK (574.0)
+NT_1 twice ### NT_1 NT_1 (512.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (512.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+Targets encoding delta for run opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN: -1.584962500721156
+Adding rule: run opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN
+Removing rule: look around right and run opposite left twice ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN
+Removing rule: run opposite left twice after look around right thrice ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN
+Number of current_rules: 105
+Updating rule 1 of 3.
+Updates complete.
+Iteration 52.
+Candidate rules:
+walk right ### I_TURN_RIGHT I_WALK (1602.0)
+jump opposite left ### I_TURN_LEFT I_TURN_LEFT I_JUMP (1536.0)
+run around right ### I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (1440.0)
+jump opposite left and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_JUMP NT_1 (926.0)
+NT_1 twice ### NT_1 NT_1 (899.0)
+walk opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK (706.0)
+walk ### I_WALK (674.0)
+run twice ### I_RUN I_RUN (608.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+walk right after NT_1 ### NT_1 I_TURN_RIGHT I_WALK (574.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (512.0)
+walk right and NT_1 ### I_TURN_RIGHT I_WALK NT_1 (510.0)
+turn around left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (482.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (418.0)
+Targets encoding delta for walk right ### I_TURN_RIGHT I_WALK: -2.0
+Adding rule: walk right ### I_TURN_RIGHT I_WALK
+Removing rule: walk right after look right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_WALK
+Removing rule: walk right and turn opposite left ### I_TURN_RIGHT I_WALK I_TURN_LEFT I_TURN_LEFT
+Removing rule: walk right after run right thrice ### I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_WALK
+Removing rule: walk right thrice after NT_1 ### NT_1 I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+Removing rule: walk right and jump opposite right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_JUMP
+Number of current_rules: 101
+Updating rule 1 of 4.
+Updates complete.
+Iteration 53.
+Candidate rules:
+jump opposite left ### I_TURN_LEFT I_TURN_LEFT I_JUMP (1536.0)
+run around right ### I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (1440.0)
+jump opposite left and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_JUMP NT_1 (926.0)
+NT_1 twice ### NT_1 NT_1 (899.0)
+run left ### I_TURN_LEFT I_RUN (804.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+walk opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK (706.0)
+walk ### I_WALK (674.0)
+run twice ### I_RUN I_RUN (608.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (512.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+run left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (482.0)
+turn around left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (482.0)
+Targets encoding delta for jump opposite left ### I_TURN_LEFT I_TURN_LEFT I_JUMP: -0.0
+Adding rule: jump opposite left ### I_TURN_LEFT I_TURN_LEFT I_JUMP
+Removing rule: jump opposite left and look around left ### I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK
+Removing rule: jump opposite left and walk around left ### I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+Removing rule: jump opposite left after run around left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_JUMP
+Number of current_rules: 99
+Updating rule 1 of 5.
+Updates complete.
+Iteration 54.
+Candidate rules:
+run around right ### I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN (1440.0)
+walk ### I_WALK (1058.0)
+NT_1 twice ### NT_1 NT_1 (899.0)
+run left ### I_TURN_LEFT I_RUN (804.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+walk opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK (706.0)
+run twice ### I_RUN I_RUN (608.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (512.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+run left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (482.0)
+turn around left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (482.0)
+turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT (388.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (384.0)
+Targets encoding delta for run around right ### I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN: -0.0
+Adding rule: run around right ### I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN
+Removing rule: jump twice and run around right ### I_JUMP I_JUMP I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN
+Removing rule: run around right thrice after walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN
+Number of current_rules: 98
+Updating rule 1 of 3.
+Updates complete.
+Iteration 55.
+Candidate rules:
+run opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN (1440.0)
+walk ### I_WALK (1058.0)
+NT_1 twice ### NT_1 NT_1 (899.0)
+run opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT NT_1 I_TURN_RIGHT I_RUN (894.0)
+jump opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP (864.0)
+run opposite right twice and NT_1 thrice ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT NT_1 NT_1 NT_1 I_TURN_RIGHT I_RUN (860.0)
+run left ### I_TURN_LEFT I_RUN (804.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+walk opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK (706.0)
+run twice ### I_RUN I_RUN (608.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+NT_1 twice ### NT_1 I_TURN_LEFT I_TURN_LEFT I_JUMP (574.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (512.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+Targets encoding delta for run opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN: -1.0
+Adding rule: run opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN
+Removing rule: run opposite right twice and turn opposite left ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_LEFT I_TURN_LEFT
+Removing rule: run opposite right twice and run around right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN
+Number of current_rules: 97
+Updating rule 1 of 3.
+Updates complete.
+Iteration 56.
+Candidate rules:
+walk ### I_WALK (1602.0)
+NT_1 twice ### NT_1 NT_1 (899.0)
+jump opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP (864.0)
+run left ### I_TURN_LEFT I_RUN (804.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+walk opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_WALK (768.0)
+NT_1 and walk opposite right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (734.0)
+walk opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK (706.0)
+run twice ### I_RUN I_RUN (608.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+NT_1 twice ### NT_1 I_TURN_LEFT I_TURN_LEFT I_JUMP (574.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (512.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+run left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN (482.0)
+Targets encoding delta for walk ### I_WALK: -24.534452978042587
+Adding rule: walk ### I_WALK
+Removing rule: look opposite right and walk opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Removing rule: jump opposite left and walk thrice ### I_TURN_LEFT I_TURN_LEFT I_JUMP I_WALK I_WALK I_WALK
+Removing rule: look left and walk ### I_TURN_LEFT I_LOOK I_WALK
+Removing rule: walk after NT_1 ### NT_1 I_WALK
+Removing rule: run opposite right twice and walk opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Number of current_rules: 93
+Updating rule 1 of 22.
+Updating rule 11 of 22.
+Can now generate: walk and walk ### I_WALK I_WALK.
+Updating rule 21 of 22.
+Updates complete.
+Iteration 57.
+Candidate rules:
+walk opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK (1122.0)
+NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1 (1054.0)
+NT_1 twice ### NT_1 NT_1 (899.0)
+jump opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP (864.0)
+run left ### I_TURN_LEFT I_RUN (804.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+walk opposite left ### I_TURN_LEFT I_TURN_LEFT I_WALK (800.0)
+NT_1 twice and NT_2 ### NT_1 NT_1 NT_2 (672.0)
+run twice ### I_RUN I_RUN (608.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+NT_1 twice ### NT_1 I_TURN_LEFT I_TURN_LEFT I_JUMP (574.0)
+NT_1 twice after run left ### I_TURN_LEFT I_RUN NT_1 NT_1 (573.0)
+NT_1 twice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_WALK (542.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (512.0)
+Targets encoding delta for walk opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK: -0.0
+Adding rule: walk opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Removing rule: run opposite left twice and walk opposite right twice ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Removing rule: walk opposite right twice after walk ### I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Removing rule: walk opposite right twice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK NT_1
+Number of current_rules: 90
+Updating rule 1 of 3.
+Updates complete.
+Iteration 58.
+Candidate rules:
+run left ### I_TURN_LEFT I_RUN (1284.0)
+NT_1 twice ### NT_1 NT_1 (1219.0)
+NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1 (1054.0)
+jump opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP (864.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+walk opposite left ### I_TURN_LEFT I_TURN_LEFT I_WALK (800.0)
+run ### I_RUN (706.0)
+run twice ### I_RUN I_RUN (608.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+NT_1 twice ### NT_1 I_TURN_LEFT I_TURN_LEFT I_JUMP (574.0)
+NT_1 twice after run left ### I_TURN_LEFT I_RUN NT_1 NT_1 (573.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (512.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 around left ### I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (507.0)
+Targets encoding delta for run left ### I_TURN_LEFT I_RUN: -3.169925001442312
+Adding rule: run left ### I_TURN_LEFT I_RUN
+Removing rule: run left thrice and NT_1 ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN NT_1
+Removing rule: walk opposite right twice after run left ### I_TURN_LEFT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Removing rule: walk right after run left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_RIGHT I_WALK
+Removing rule: run left and NT_1 ### I_TURN_LEFT I_RUN NT_1
+Number of current_rules: 87
+Updating rule 1 of 4.
+Can now generate: run left thrice after run left thrice ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN.
+Updates complete.
+Iteration 59.
+Candidate rules:
+NT_1 twice ### NT_1 NT_1 (1219.0)
+NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1 (1054.0)
+jump opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP (864.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+walk opposite left ### I_TURN_LEFT I_TURN_LEFT I_WALK (800.0)
+run ### I_RUN (706.0)
+walk twice ### I_WALK I_WALK (672.0)
+run twice ### I_RUN I_RUN (608.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+NT_1 twice ### NT_1 I_TURN_LEFT I_TURN_LEFT I_JUMP (574.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (512.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 around left ### I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (507.0)
+turn around left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (482.0)
+Targets encoding delta for NT_1 twice ### NT_1 NT_1: -3.9
+Adding rule: NT_1 twice ### NT_1 NT_1
+Removing rule: NT_1 twice and run opposite left twice ### NT_1 NT_1 I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN
+Removing rule: NT_1 twice after look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK NT_1 NT_1
+Removing rule: jump twice ### I_JUMP I_JUMP
+Removing rule: walk opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Number of current_rules: 83
+Updating rule 1 of 23.
+Can now generate: jump opposite left twice after walk right ### I_TURN_RIGHT I_WALK I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP.
+Can now generate: walk twice and look around right ### I_WALK I_WALK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK.
+Can now generate: run around right and jump opposite left twice ### I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_LEFT I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP.
+Can now generate: walk twice after run left ### I_TURN_LEFT I_RUN I_WALK I_WALK.
+Can now generate: turn opposite left twice and look left thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK.
+Can now generate: jump opposite right twice after look ### I_LOOK I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP.
+Updating rule 11 of 23.
+Updating rule 21 of 23.
+Updates complete.
+Iteration 60.
+Candidate rules:
+run ### I_RUN (2021.0)
+walk opposite left ### I_TURN_LEFT I_TURN_LEFT I_WALK (1664.0)
+look ### I_LOOK (1094.0)
+turn around left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (1058.0)
+NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1 (1054.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (1024.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (832.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+NT_1 and turn around left ### NT_1 I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (766.0)
+run twice ### I_RUN I_RUN (608.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 around left ### I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (507.0)
+run and NT_1 ### I_RUN NT_1 (478.0)
+Targets encoding delta for run ### I_RUN: -10.6
+Adding rule: run ### I_RUN
+Removing rule: run opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN
+Removing rule: run thrice after NT_1 ### NT_1 I_RUN I_RUN I_RUN
+Removing rule: run and walk ### I_RUN I_WALK
+Removing rule: look right and run twice ### I_TURN_RIGHT I_LOOK I_RUN I_RUN
+Removing rule: run twice after jump right thrice ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_RUN I_RUN
+Removing rule: run and walk opposite right twice ### I_RUN I_TURN_RIGHT I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Removing rule: NT_1 twice and run opposite right ### NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_RUN
+Number of current_rules: 71
+Updating rule 1 of 17.
+Updating rule 11 of 17.
+Updates complete.
+Iteration 61.
+Candidate rules:
+turn around left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (1794.0)
+walk opposite left ### I_TURN_LEFT I_TURN_LEFT I_WALK (1664.0)
+NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1 (1406.0)
+look ### I_LOOK (1094.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (1024.0)
+NT_1 around left ### I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (859.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (832.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+NT_1 and turn around left ### NT_1 I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT (766.0)
+turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT (740.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+turn opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (576.0)
+NT_1 and turn opposite right twice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (542.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+Targets encoding delta for turn around left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT: -1.0
+Adding rule: turn around left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+Removing rule: jump opposite right and turn around left ### I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+Removing rule: turn around left and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT NT_1
+Removing rule: jump opposite right twice and turn around left ### I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+Removing rule: run opposite right and turn around left thrice ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+Number of current_rules: 68
+Updating rule 1 of 3.
+Can now generate: turn around left and turn around left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT.
+Updates complete.
+Iteration 62.
+Candidate rules:
+walk opposite left ### I_TURN_LEFT I_TURN_LEFT I_WALK (1664.0)
+NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1 (1406.0)
+look ### I_LOOK (1094.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (1024.0)
+NT_1 around left ### I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (859.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (832.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT (740.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+turn opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (576.0)
+NT_1 and turn opposite right twice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (542.0)
+NT_1 after turn left ### NT_1 I_TURN_LEFT (510.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (507.0)
+Targets encoding delta for walk opposite left ### I_TURN_LEFT I_TURN_LEFT I_WALK: -3.0
+Adding rule: walk opposite left ### I_TURN_LEFT I_TURN_LEFT I_WALK
+Removing rule: walk around left after walk opposite left ### I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+Removing rule: walk opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_LEFT I_TURN_LEFT I_WALK
+Removing rule: jump opposite right twice and walk opposite left ### I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_TURN_RIGHT I_JUMP I_TURN_LEFT I_TURN_LEFT I_WALK
+Removing rule: walk opposite right after walk opposite left ### I_TURN_LEFT I_TURN_LEFT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_WALK
+Number of current_rules: 64
+Updating rule 1 of 2.
+Updates complete.
+Iteration 63.
+Candidate rules:
+look ### I_LOOK (1094.0)
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (1024.0)
+NT_1 around left ### I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (859.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (832.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT (740.0)
+NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1 (606.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+turn opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (576.0)
+NT_1 and turn opposite right twice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (542.0)
+NT_1 after turn left ### NT_1 I_TURN_LEFT (510.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (507.0)
+NT_1 thrice after turn left ### NT_1 NT_1 NT_1 I_TURN_LEFT (476.0)
+Targets encoding delta for look ### I_LOOK: -3.0418050037500124
+Adding rule: look ### I_LOOK
+Removing rule: turn opposite left twice after look thrice ### I_LOOK I_LOOK I_LOOK I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+Removing rule: NT_1 after look ### I_LOOK NT_1
+Removing rule: look opposite right ### I_TURN_RIGHT I_TURN_RIGHT I_LOOK
+Removing rule: look after NT_1 thrice ### NT_1 NT_1 NT_1 I_LOOK
+Removing rule: run right and look twice ### I_TURN_RIGHT I_RUN I_LOOK I_LOOK
+Number of current_rules: 60
+Updating rule 1 of 13.
+Can now generate: look around left and look ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_LOOK.
+Can now generate: look around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK.
+Updating rule 11 of 13.
+Updates complete.
+Iteration 64.
+Candidate rules:
+look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK (1024.0)
+NT_1 around left ### I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (859.0)
+NT_1 around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (859.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (832.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT (740.0)
+NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1 (606.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+turn opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (576.0)
+NT_1 and turn opposite right twice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (542.0)
+NT_1 after turn left ### NT_1 I_TURN_LEFT (510.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 thrice after turn left ### NT_1 NT_1 NT_1 I_TURN_LEFT (476.0)
+NT_1 right ### I_TURN_RIGHT NT_1 (446.0)
+Targets encoding delta for look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK: -1.0
+Adding rule: look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK
+Removing rule: look opposite left and jump around right ### I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP
+Removing rule: look opposite left twice and run left thrice ### I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN
+Number of current_rules: 57
+Updating rule 1 of 3.
+Updates complete.
+Iteration 65.
+Candidate rules:
+turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT (1124.0)
+NT_1 around left ### I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (859.0)
+NT_1 around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (859.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (832.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1 (798.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+turn opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (576.0)
+NT_1 and turn opposite right twice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (542.0)
+NT_1 after turn left ### NT_1 I_TURN_LEFT (510.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 thrice after turn left ### NT_1 NT_1 NT_1 I_TURN_LEFT (476.0)
+NT_1 right ### I_TURN_RIGHT NT_1 (446.0)
+NT_1 right and turn around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (446.0)
+Targets encoding delta for turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT: -1.584962500721156
+Adding rule: turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT
+Removing rule: NT_1 thrice after turn opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1 NT_1 NT_1
+Removing rule: turn opposite right after run right ### I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT
+Removing rule: run and turn opposite right twice ### I_RUN I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+Removing rule: turn opposite right and look opposite left ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_LEFT I_TURN_LEFT I_LOOK
+Number of current_rules: 54
+Updating rule 1 of 2.
+Can now generate: run opposite right and turn opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT.
+Updates complete.
+Iteration 66.
+Candidate rules:
+NT_1 around left ### I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (859.0)
+NT_1 around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (859.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (832.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1 (798.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+NT_1 after turn left ### NT_1 I_TURN_LEFT (510.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 thrice after turn left ### NT_1 NT_1 NT_1 I_TURN_LEFT (476.0)
+NT_1 right ### I_TURN_RIGHT NT_1 (446.0)
+NT_1 right and turn around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (446.0)
+turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+turn left and NT_1 ### I_TURN_LEFT NT_1 (350.0)
+Targets encoding delta for NT_1 around left ### I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1: -5.153346478856047
+Targets encoding delta for NT_1 around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1: -13.955101678636405
+Adding rule: NT_1 around left ### I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1
+Removing rule: run around left ### I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN I_TURN_LEFT I_RUN
+Removing rule: walk around left ### I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK I_TURN_LEFT I_WALK
+Removing rule: jump around left ### I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP
+Number of current_rules: 51
+Updating rule 1 of 3.
+Updates complete.
+Iteration 67.
+Candidate rules:
+NT_1 around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (859.0)
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (832.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1 (798.0)
+jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+NT_1 after turn left ### NT_1 I_TURN_LEFT (510.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 thrice after turn left ### NT_1 NT_1 NT_1 I_TURN_LEFT (476.0)
+NT_1 right ### I_TURN_RIGHT NT_1 (446.0)
+NT_1 right and turn around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (446.0)
+turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+turn left and NT_1 ### I_TURN_LEFT NT_1 (350.0)
+turn right thrice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (350.0)
+Targets encoding delta for NT_1 around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1: -16.88869834775355
+Adding rule: NT_1 around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1
+Removing rule: look around right ### I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK
+Removing rule: run around right ### I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN I_TURN_RIGHT I_RUN
+Removing rule: walk around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK I_TURN_RIGHT I_WALK
+Number of current_rules: 49
+Updating rule 1 of 8.
+Can now generate: run thrice after jump around right ### I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_RUN I_RUN I_RUN.
+Can now generate: NT_1 and jump around right ### NT_1 I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP I_TURN_RIGHT I_JUMP.
+Updates complete.
+Iteration 68.
+Candidate rules:
+run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN (832.0)
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1 (798.0)
+turn left ### I_TURN_LEFT (576.0)
+NT_1 after turn left ### NT_1 I_TURN_LEFT (510.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 thrice after turn left ### NT_1 NT_1 NT_1 I_TURN_LEFT (476.0)
+NT_1 right ### I_TURN_RIGHT NT_1 (446.0)
+NT_1 right and turn around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (446.0)
+turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+turn left and NT_1 ### I_TURN_LEFT NT_1 (350.0)
+turn right thrice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (350.0)
+NT_1 left ### I_TURN_LEFT NT_1 (318.0)
+turn right and NT_1 ### I_TURN_RIGHT NT_1 (318.0)
+Targets encoding delta for run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN: -2.0
+Adding rule: run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN
+Removing rule: run right after run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_RIGHT I_RUN
+Removing rule: run opposite left and look right ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_RIGHT I_LOOK
+Removing rule: run opposite left twice ### I_TURN_LEFT I_TURN_LEFT I_RUN I_TURN_LEFT I_TURN_LEFT I_RUN
+Number of current_rules: 45
+Updating rule 1 of 1.
+Updates complete.
+Iteration 69.
+Candidate rules:
+turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (802.0)
+NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1 (638.0)
+turn left ### I_TURN_LEFT (576.0)
+NT_1 after turn left ### NT_1 I_TURN_LEFT (510.0)
+NT_1 and turn around right ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 thrice after turn left ### NT_1 NT_1 NT_1 I_TURN_LEFT (476.0)
+NT_1 right ### I_TURN_RIGHT NT_1 (446.0)
+NT_1 right and turn around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (446.0)
+turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+turn left and NT_1 ### I_TURN_LEFT NT_1 (350.0)
+turn right thrice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (350.0)
+NT_1 left ### I_TURN_LEFT NT_1 (318.0)
+turn right and NT_1 ### I_TURN_RIGHT NT_1 (318.0)
+turn right and NT_1 twice ### I_TURN_RIGHT NT_1 NT_1 (285.0)
+Targets encoding delta for turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT: -0.0
+Adding rule: turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+Removing rule: NT_1 after turn around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1
+Removing rule: run right and turn around right ### I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+Removing rule: walk right and turn around right ### I_TURN_RIGHT I_WALK I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+Number of current_rules: 43
+Updating rule 1 of 3.
+Updates complete.
+Iteration 70.
+Candidate rules:
+NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1 (638.0)
+jump left ### I_TURN_LEFT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+NT_1 after turn left ### NT_1 I_TURN_LEFT (510.0)
+NT_1 after turn right thrice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 thrice after turn left ### NT_1 NT_1 NT_1 I_TURN_LEFT (476.0)
+NT_1 thrice after turn right thrice ### NT_1 NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (476.0)
+NT_1 right ### I_TURN_RIGHT NT_1 (446.0)
+turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+turn left and NT_1 ### I_TURN_LEFT NT_1 (350.0)
+turn right thrice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (350.0)
+NT_1 left ### I_TURN_LEFT NT_1 (318.0)
+turn right and NT_1 ### I_TURN_RIGHT NT_1 (318.0)
+turn right and NT_1 twice ### I_TURN_RIGHT NT_1 NT_1 (285.0)
+Targets encoding delta for NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1: -0.0
+Adding rule: NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1
+Removing rule: look opposite left ### I_TURN_LEFT I_TURN_LEFT I_LOOK
+Removing rule: walk opposite left ### I_TURN_LEFT I_TURN_LEFT I_WALK
+Removing rule: run opposite left ### I_TURN_LEFT I_TURN_LEFT I_RUN
+Removing rule: jump opposite left ### I_TURN_LEFT I_TURN_LEFT I_JUMP
+Number of current_rules: 40
+Updating rule 1 of 5.
+Updates complete.
+Iteration 71.
+Candidate rules:
+jump left ### I_TURN_LEFT I_JUMP (578.0)
+turn left ### I_TURN_LEFT (576.0)
+NT_1 after turn left ### NT_1 I_TURN_LEFT (510.0)
+NT_1 after turn right thrice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 thrice after turn left ### NT_1 NT_1 NT_1 I_TURN_LEFT (476.0)
+NT_1 thrice after turn right thrice ### NT_1 NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (476.0)
+NT_1 right ### I_TURN_RIGHT NT_1 (446.0)
+turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+turn left and NT_1 ### I_TURN_LEFT NT_1 (350.0)
+turn right thrice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (350.0)
+NT_1 left ### I_TURN_LEFT NT_1 (318.0)
+turn right and NT_1 ### I_TURN_RIGHT NT_1 (318.0)
+turn right and NT_1 twice ### I_TURN_RIGHT NT_1 NT_1 (285.0)
+jump left thrice ### I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP (256.0)
+Targets encoding delta for jump left ### I_TURN_LEFT I_JUMP: -1.584962500721156
+Adding rule: jump left ### I_TURN_LEFT I_JUMP
+Removing rule: jump left after NT_1 ### NT_1 I_TURN_LEFT I_JUMP
+Removing rule: turn around right and jump left thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP I_TURN_LEFT I_JUMP
+Number of current_rules: 39
+Updating rule 1 of 3.
+Can now generate: jump left and jump opposite left ### I_TURN_LEFT I_JUMP I_TURN_LEFT I_TURN_LEFT I_JUMP.
+Updates complete.
+Iteration 72.
+Candidate rules:
+turn left ### I_TURN_LEFT (576.0)
+turn right and NT_1 ### I_TURN_RIGHT NT_1 (574.0)
+NT_1 after turn left ### NT_1 I_TURN_LEFT (510.0)
+NT_1 after turn right thrice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 thrice after turn left ### NT_1 NT_1 NT_1 I_TURN_LEFT (476.0)
+NT_1 thrice after turn right thrice ### NT_1 NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (476.0)
+NT_1 left ### I_TURN_LEFT NT_1 (446.0)
+NT_1 right ### I_TURN_RIGHT NT_1 (446.0)
+turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+turn left and NT_1 ### I_TURN_LEFT NT_1 (350.0)
+turn right thrice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (350.0)
+turn right ### I_TURN_RIGHT (290.0)
+turn right and NT_1 twice ### I_TURN_RIGHT NT_1 NT_1 (285.0)
+NT_1 and NT_2 ### NT_2 NT_1 (190.0)
+Targets encoding delta for turn left ### I_TURN_LEFT: -3.0
+Targets encoding delta for turn right and NT_1 ### I_TURN_RIGHT NT_1: -1.584962500721156
+Adding rule: turn left ### I_TURN_LEFT
+Removing rule: turn left and look around right ### I_TURN_LEFT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK
+Removing rule: turn left thrice ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT
+Number of current_rules: 37
+Updating rule 1 of 3.
+Can now generate: turn left after turn opposite left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT.
+Can now generate: turn around left thrice after turn left ### I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT I_TURN_LEFT.
+Updates complete.
+Iteration 73.
+Candidate rules:
+turn right and NT_1 ### I_TURN_RIGHT NT_1 (574.0)
+NT_1 after turn right thrice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 thrice after turn right thrice ### NT_1 NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (476.0)
+NT_1 left ### I_TURN_LEFT NT_1 (446.0)
+NT_1 right ### I_TURN_RIGHT NT_1 (446.0)
+turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+turn right thrice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (350.0)
+turn right ### I_TURN_RIGHT (290.0)
+turn right and NT_1 twice ### I_TURN_RIGHT NT_1 NT_1 (285.0)
+NT_1 and NT_2 ### NT_2 NT_1 (190.0)
+NT_1 twice and NT_2 ### NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT I_LOOK (190.0)
+turn right thrice and NT_1 around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (155.0)
+NT_1 opposite left twice and NT_2 ### I_TURN_LEFT I_TURN_LEFT NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT NT_1 (93.0)
+turn right and NT_1 opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 I_TURN_RIGHT I_TURN_RIGHT NT_1 (93.0)
+Targets encoding delta for turn right and NT_1 ### I_TURN_RIGHT NT_1: -1.584962500721156
+Adding rule: turn right and NT_1 ### I_TURN_RIGHT NT_1
+Removing rule: turn right and run opposite right twice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_RUN I_TURN_RIGHT I_TURN_RIGHT I_RUN
+Removing rule: turn right and jump left ### I_TURN_RIGHT I_TURN_LEFT I_JUMP
+Number of current_rules: 34
+Updating rule 1 of 1.
+Updates complete.
+Iteration 74.
+Candidate rules:
+NT_1 after turn right thrice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (510.0)
+NT_1 thrice after turn right thrice ### NT_1 NT_1 NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (476.0)
+NT_1 left ### I_TURN_LEFT NT_1 (446.0)
+NT_1 right ### I_TURN_RIGHT NT_1 (446.0)
+turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (384.0)
+turn around right thrice after turn right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (352.0)
+turn right thrice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (350.0)
+NT_1 and NT_2 ### NT_2 NT_1 (190.0)
+NT_1 twice and NT_2 ### NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT I_LOOK (190.0)
+turn right ### I_TURN_RIGHT (164.0)
+turn right thrice and NT_1 around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (155.0)
+NT_1 opposite left twice and NT_2 ### I_TURN_LEFT I_TURN_LEFT NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT NT_1 (93.0)
+NT_1 opposite left and NT_2 ### NT_2 I_TURN_LEFT I_TURN_LEFT NT_1 (62.0)
+Targets encoding delta for NT_1 after turn right thrice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT: -0.0
+Adding rule: NT_1 after turn right thrice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+Removing rule: turn around right thrice after turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+Number of current_rules: 34
+Updating rule 1 of 1.
+Updates complete.
+Iteration 75.
+Candidate rules:
+NT_1 left ### I_TURN_LEFT NT_1 (446.0)
+NT_1 right ### I_TURN_RIGHT NT_1 (446.0)
+turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (384.0)
+turn right thrice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (350.0)
+NT_1 and NT_2 ### NT_2 NT_1 (190.0)
+NT_1 twice and NT_2 ### NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT I_LOOK (190.0)
+turn right ### I_TURN_RIGHT (164.0)
+turn right thrice and NT_1 around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (155.0)
+NT_1 opposite left twice and NT_2 ### I_TURN_LEFT I_TURN_LEFT NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT NT_1 (93.0)
+NT_1 opposite left and NT_2 ### NT_2 I_TURN_LEFT I_TURN_LEFT NT_1 (62.0)
+Targets encoding delta for NT_1 left ### I_TURN_LEFT NT_1: -0.0
+Adding rule: NT_1 left ### I_TURN_LEFT NT_1
+Removing rule: jump left ### I_TURN_LEFT I_JUMP
+Removing rule: run left ### I_TURN_LEFT I_RUN
+Removing rule: look left ### I_TURN_LEFT I_LOOK
+Removing rule: walk left ### I_TURN_LEFT I_WALK
+Number of current_rules: 31
+Updating rule 1 of 9.
+Updates complete.
+Iteration 76.
+Candidate rules:
+NT_1 right ### I_TURN_RIGHT NT_1 (446.0)
+turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (384.0)
+turn right thrice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (350.0)
+NT_1 and NT_2 ### NT_2 NT_1 (190.0)
+NT_1 twice and NT_2 ### NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT I_LOOK (190.0)
+turn right ### I_TURN_RIGHT (164.0)
+turn right thrice and NT_1 around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (155.0)
+NT_1 opposite left twice and NT_2 ### I_TURN_LEFT I_TURN_LEFT NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT NT_1 (93.0)
+NT_1 around ### I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 (64.0)
+NT_1 around ### NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (64.0)
+NT_1 opposite ### I_TURN_LEFT NT_1 (64.0)
+NT_1 opposite left and NT_2 ### NT_2 I_TURN_LEFT I_TURN_LEFT NT_1 (62.0)
+Targets encoding delta for NT_1 right ### I_TURN_RIGHT NT_1: -0.0
+Adding rule: NT_1 right ### I_TURN_RIGHT NT_1
+Removing rule: look right ### I_TURN_RIGHT I_LOOK
+Removing rule: jump right ### I_TURN_RIGHT I_JUMP
+Removing rule: walk right ### I_TURN_RIGHT I_WALK
+Removing rule: run right ### I_TURN_RIGHT I_RUN
+Number of current_rules: 28
+Updating rule 1 of 9.
+Updates complete.
+Iteration 77.
+Candidate rules:
+turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT (384.0)
+turn right thrice and NT_1 ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 (350.0)
+NT_1 and NT_2 ### NT_2 NT_1 (190.0)
+NT_1 twice and NT_2 ### NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT I_LOOK (190.0)
+turn right ### I_TURN_RIGHT (164.0)
+turn right thrice and NT_1 around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (155.0)
+NT_1 opposite left twice and NT_2 ### I_TURN_LEFT I_TURN_LEFT NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT NT_1 (93.0)
+NT_1 around ### I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 (64.0)
+NT_1 around ### NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (64.0)
+NT_1 around ### NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (64.0)
+NT_1 opposite ### I_TURN_LEFT NT_1 (64.0)
+NT_1 opposite ### I_TURN_RIGHT NT_1 (64.0)
+turn right thrice and look around ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK (64.0)
+NT_1 opposite left and NT_2 ### NT_2 I_TURN_LEFT I_TURN_LEFT NT_1 (62.0)
+Targets encoding delta for turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT: -1.0
+Adding rule: turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+Removing rule: turn right thrice and look around right ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK I_TURN_RIGHT I_LOOK
+Number of current_rules: 28
+Updating rule 1 of 2.
+Updates complete.
+Iteration 78.
+Candidate rules:
+turn right ### I_TURN_RIGHT (356.0)
+NT_1 after NT_2 ### NT_1 NT_2 (190.0)
+NT_1 and NT_2 ### NT_2 NT_1 (190.0)
+NT_1 twice and NT_2 ### NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT I_LOOK (190.0)
+NT_1 opposite left twice and NT_2 ### I_TURN_LEFT I_TURN_LEFT NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT NT_1 (93.0)
+NT_1 around ### I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 (64.0)
+NT_1 around ### NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (64.0)
+NT_1 around ### NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (64.0)
+NT_1 opposite ### I_TURN_LEFT NT_1 (64.0)
+NT_1 opposite ### I_TURN_RIGHT NT_1 (64.0)
+NT_1 opposite left and NT_2 ### NT_2 I_TURN_LEFT I_TURN_LEFT NT_1 (62.0)
+Targets encoding delta for turn right ### I_TURN_RIGHT: -0.5849625007211562
+Adding rule: turn right ### I_TURN_RIGHT
+Removing rule: turn right thrice ### I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+Removing rule: NT_1 and turn right ### NT_1 I_TURN_RIGHT
+Removing rule: turn right and NT_1 ### I_TURN_RIGHT NT_1
+Number of current_rules: 26
+Updating rule 1 of 2.
+Updates complete.
+Iteration 79.
+Candidate rules:
+NT_1 after NT_2 ### NT_1 NT_2 (190.0)
+NT_1 and NT_2 ### NT_2 NT_1 (190.0)
+NT_1 twice and NT_2 ### NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT I_LOOK (190.0)
+NT_1 after NT_2 thrice ### NT_1 NT_2 NT_2 NT_2 (156.0)
+NT_1 opposite left twice and NT_2 ### I_TURN_LEFT I_TURN_LEFT NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT NT_1 (93.0)
+NT_1 around ### I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 (64.0)
+NT_1 around ### NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (64.0)
+NT_1 around ### NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (64.0)
+NT_1 opposite ### I_TURN_LEFT NT_1 (64.0)
+NT_1 opposite ### I_TURN_RIGHT NT_1 (64.0)
+NT_1 opposite left and NT_2 ### NT_2 I_TURN_LEFT I_TURN_LEFT NT_1 (62.0)
+Targets encoding delta for NT_1 after NT_2 ### NT_1 NT_2: -49.89969874617787
+Targets encoding delta for NT_1 and NT_2 ### NT_2 NT_1: -58.4
+Targets encoding delta for NT_1 twice and NT_2 ### NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT I_LOOK: -12.8
+Adding rule: NT_1 twice and NT_2 ### NT_1 I_TURN_LEFT NT_2 I_TURN_LEFT I_LOOK
+Removing rule: look opposite left twice and NT_1 ### I_TURN_LEFT I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 I_TURN_LEFT I_LOOK
+Number of current_rules: 26
+Updating rule 1 of 1.
+Updates complete.
+Iteration 80.
+Candidate rules:
+NT_1 after NT_2 ### NT_1 NT_2 (190.0)
+NT_1 and NT_2 ### NT_2 NT_1 (190.0)
+NT_1 after NT_2 thrice ### NT_1 NT_2 NT_2 NT_2 (156.0)
+NT_1 around ### I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 (64.0)
+NT_1 around ### NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (64.0)
+NT_1 around ### NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (64.0)
+NT_1 opposite ### I_TURN_LEFT NT_1 (64.0)
+NT_1 opposite ### I_TURN_RIGHT NT_1 (64.0)
+NT_1 opposite left and NT_2 ### NT_2 I_TURN_LEFT I_TURN_LEFT NT_1 (62.0)
+Targets encoding delta for NT_1 after NT_2 ### NT_1 NT_2: -51.9789810869053
+Targets encoding delta for NT_1 and NT_2 ### NT_2 NT_1: -51.1
+Targets encoding delta for NT_1 after NT_2 thrice ### NT_1 NT_2 NT_2 NT_2: -8.282889508542157
+Adding rule: NT_1 after NT_2 thrice ### NT_1 NT_2 NT_2 NT_2
+Removing rule: NT_1 after turn right thrice ### NT_1 I_TURN_RIGHT I_TURN_RIGHT I_TURN_RIGHT
+Number of current_rules: 26
+Updating rule 1 of 2.
+Updates complete.
+Iteration 81.
+Candidate rules:
+NT_1 and NT_2 ### NT_2 NT_1 (190.0)
+NT_1 around ### I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 (64.0)
+NT_1 around ### NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (64.0)
+NT_1 around ### NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (64.0)
+NT_1 opposite ### I_TURN_LEFT NT_1 (64.0)
+NT_1 opposite ### I_TURN_RIGHT NT_1 (64.0)
+NT_1 opposite left and NT_2 ### NT_2 I_TURN_LEFT I_TURN_LEFT NT_1 (62.0)
+NT_1 after NT_2 ### NT_1 NT_2 (34.0)
+Targets encoding delta for NT_1 and NT_2 ### NT_2 NT_1: -60.88090502105776
+Adding rule: NT_1 and NT_2 ### NT_2 NT_1
+Removing rule: walk opposite left and NT_1 ### NT_1 I_TURN_LEFT I_TURN_LEFT I_WALK
+Number of current_rules: 26
+Updating rule 1 of 3.
+Updates complete.
+Iteration 82.
+Candidate rules:
+NT_1 around ### I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 (64.0)
+NT_1 around ### NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 (64.0)
+NT_1 around ### NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (64.0)
+NT_1 opposite ### I_TURN_LEFT NT_1 (64.0)
+NT_1 opposite ### I_TURN_RIGHT NT_1 (64.0)
+NT_1 after NT_2 ### NT_1 NT_2 (34.0)
+Targets encoding delta for NT_1 around ### I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1: -37.85573736904425
+Targets encoding delta for NT_1 around ### NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1: -18.0671755932143
+Targets encoding delta for NT_1 around ### NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1: -30.334362503495147
+Targets encoding delta for NT_1 opposite ### I_TURN_LEFT NT_1: -59.0914248947915
+Targets encoding delta for NT_1 opposite ### I_TURN_RIGHT NT_1: -32.7343659006934
+Adding rule: NT_1 around ### NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1
+Removing rule: NT_1 around left ### I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1 I_TURN_LEFT NT_1
+Number of current_rules: 26
+Updating rule 1 of 2.
+Updates complete.
+Iteration 83.
+Candidate rules:
+NT_1 around ### I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 (64.0)
+NT_1 around ### NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 (64.0)
+NT_1 opposite ### I_TURN_LEFT NT_1 (64.0)
+NT_1 opposite ### I_TURN_RIGHT NT_1 (64.0)
+NT_1 after NT_2 ### NT_1 NT_2 (34.0)
+Targets encoding delta for NT_1 around ### I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1: -28.576007147313426
+Targets encoding delta for NT_1 around ### NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1: -9.347187050204264
+Targets encoding delta for NT_1 opposite ### I_TURN_LEFT NT_1: -38.6696281312542
+Targets encoding delta for NT_1 opposite ### I_TURN_RIGHT NT_1: -36.26241063543689
+Adding rule: NT_1 around ### NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1
+Removing rule: NT_1 around right ### I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1 I_TURN_RIGHT NT_1
+Number of current_rules: 26
+Updating rule 1 of 2.
+Updates complete.
+Iteration 84.
+Candidate rules:
+NT_1 around ### I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1 (64.0)
+NT_1 opposite ### I_TURN_LEFT NT_1 (64.0)
+NT_1 opposite ### I_TURN_RIGHT NT_1 (64.0)
+NT_1 after NT_2 ### NT_1 NT_2 (34.0)
+Targets encoding delta for NT_1 around ### I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1: -16.918748656669717
+Targets encoding delta for NT_1 opposite ### I_TURN_LEFT NT_1: -22.082658547934102
+Targets encoding delta for NT_1 opposite ### I_TURN_RIGHT NT_1: -53.358099600050906
+Adding rule: NT_1 around ### I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1
+Removing rule: NT_1 around left ### I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT I_LOOK I_TURN_LEFT NT_1
+Number of current_rules: 26
+Updating rule 1 of 1.
+Updates complete.
+Iteration 85.
+Candidate rules:
+NT_1 opposite ### I_TURN_LEFT NT_1 (64.0)
+NT_1 opposite ### I_TURN_RIGHT NT_1 (64.0)
+NT_1 after NT_2 ### NT_1 NT_2 (34.0)
+Targets encoding delta for NT_1 opposite ### I_TURN_LEFT NT_1: -54.408766346857405
+Targets encoding delta for NT_1 opposite ### I_TURN_RIGHT NT_1: -26.934365900693404
+Adding rule: NT_1 opposite ### I_TURN_RIGHT NT_1
+Removing rule: NT_1 opposite right ### I_TURN_RIGHT I_TURN_RIGHT NT_1
+Number of current_rules: 26
+Updating rule 1 of 2.
+Updates complete.
+Iteration 86.
+Candidate rules:
+NT_1 opposite ### I_TURN_LEFT NT_1 (64.0)
+NT_1 after NT_2 ### NT_1 NT_2 (34.0)
+Targets encoding delta for NT_1 opposite ### I_TURN_LEFT NT_1: -26.960282457967793
+Adding rule: NT_1 opposite ### I_TURN_LEFT NT_1
+Removing rule: NT_1 opposite left ### I_TURN_LEFT I_TURN_LEFT NT_1
+Number of current_rules: 26
+Updating rule 1 of 3.
+Updates complete.
+Iteration 87.
+Candidate rules:
+NT_1 after NT_2 ### NT_1 NT_2 (34.0)
+Targets encoding delta for NT_1 after NT_2 ### NT_1 NT_2: -41.59438360474123
+Breaking as no candidate exceeds minimum threshold.
+Induced 26 rules from sample of 128 examples.
+Checking 0 remaining examples.

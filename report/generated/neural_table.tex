@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrrrrr}
+\toprule
+Split & Compiled & Length only & Free & Transformer 9 & Transformer 30\\
+\midrule
+Simple & 100.00 $\pm$ 0.00 & 100.00 $\pm$ 0.00 & 99.37 $\pm$ 0.25 & 52.75 & 91.44\\
+Add Jump & 100.00 $\pm$ 0.00 & 8.40 $\pm$ 5.06 & 4.20 $\pm$ 5.28 & 1.44 & --\\
+Length & 100.00 $\pm$ 0.00 & 0.59 $\pm$ 0.41 & 0.48 $\pm$ 0.41 & 0.10 & --\\
+MCD1 & 100.00 $\pm$ 0.00 & 16.30 $\pm$ 7.76 & 6.99 $\pm$ 0.91 & 5.07 & --\\
+MCD2 & 100.00 $\pm$ 0.00 & 10.21 $\pm$ 1.59 & 5.14 $\pm$ 0.68 & 6.44 $\pm$ 2.06 & 5.36\\
+MCD3 & 100.00 $\pm$ 0.00 & 13.11 $\pm$ 3.56 & 3.83 $\pm$ 0.66 & 4.88 & --\\
+\bottomrule
+\end{tabular}
+\caption{Neural test exact match (\%). The pointer model uses three seeds. The nine-epoch direct Transformer has three seeds on MCD2 and one elsewhere. The longer runs use seed 42. The length hint comes from the compiler.}
+\label{tab:neural}
+\end{table}
